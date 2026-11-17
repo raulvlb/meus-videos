@@ -1,6 +1,6 @@
 ---
 name: "create-video-bloco"
-description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~80%, de 1 a 2 minutos. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro com tags de emoção para o ElevenLabs e, com a narração, produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
+description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~80%, de 1 a 2 minutos. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro, gera a narração sozinha pela Flashloop (voz Fenrir) e produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
 ---
 
 # Create Video Bloco
@@ -10,8 +10,8 @@ description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares bloca
 Fluxo em **quatro etapas**:
 1. **Gênero:** a pessoa chama `/create-video-bloco` e a skill pergunta o gênero.
 2. **Ideias:** a skill sugere 10 ideias (título, gancho, plot twist) e a pessoa escolhe, manda outra, pede mais ou pede para incrementar uma.
-3. **Roteiro:** com a ideia definida, a skill entrega o roteiro com tags de emoção para o ElevenLabs.
-4. **Produção:** a pessoa grava a narração e envia; a skill produz o vídeo 3D, as thumbnails, o título e a descrição.
+3. **Roteiro:** com a ideia definida, a skill mostra o roteiro e **segue sem parar**.
+4. **Narração e produção:** a skill **gera a narração sozinha** pela Flashloop (voz Fenrir, mesmo processo da seção R4 do modo rotina) e produz o vídeo 3D, as thumbnails, o título e a descrição. A pessoa não precisa gravar nem enviar áudio.
 
 Formato padrão: Shorts verticais 1080×1920, de 1 a 2 minutos (alvo de 70 a 90 s), em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
 
@@ -43,6 +43,8 @@ Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o con
 - Nunca revele o plot twist na thumbnail.
 
 **Música:** a trilha padrão (`assets/musica-fundo.mp3`) já vem acelerada 1,5×; não acelere de novo.
+
+**Narração:** sempre gerada automaticamente pela Flashloop (`gemini-3-8-flash-lite-voiceover`, voz `Fenrir`), também no uso manual. Na mixagem, só aplique `volume=1.6` na voz se a média medida for menor que −22 dB; a Fenrir costuma vir em torno de −18 dB, então normalmente use `volume=1.0`.
 
 ---
 
@@ -95,7 +97,7 @@ Grotesco de desenho, **sem sangue nem gore**, porque o público de Roblox inclui
 - Sem diálogo direto e sem frases entre aspas.
 - Números por extenso ("dez", "cinquenta"), para a voz ler certo.
 - Onomatopeias escritas com letras esticadas ("Atchuuuuuum", "Booooom").
-- **Tags de emoção entre colchetes, em inglês**, que é como o ElevenLabs v3 entende melhor, de uma a três por parágrafo, antes da frase a que se referem. Use emoções de energia média ou alta: `[excited]`, `[curious]`, `[nervous]`, `[tense]`, `[urgent]`, `[panicked]`, `[scared]`, `[shocked]`, `[amazed]`, `[confused]`, `[relieved]`, `[sarcastic]`, `[laughs]`, `[dramatic]`, `[ominous]`, `[mysterious]`. **Evite tags que deixam a voz baixa ou fraca**, como `[whispers]`, `[quietly]`, `[softly]`, `[murmuring]` e `[muttering]`: o áudio fica difícil de ouvir e some embaixo dos efeitos.
+- **Sem tags entre colchetes.** A narração é feita pelo Gemini na Flashloop, que **lê o texto literalmente**: a emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` da geração. Use, com moderação, só as marcas `<short pause>`, `<breath>`, `<laugh>` e `<sigh>`.
 
 ### Entrega da etapa 3
 Responda com:
@@ -103,14 +105,17 @@ Responda com:
 2. **Elenco visual**, uma linha por personagem, com as cores de pele, cabelo, roupa e acessório fixo. Isso vira a spec do `avatar()` 3D na etapa 4, então mantenha cada personagem com dois ou três traços inconfundíveis. Para cada monstro ou elemento central, descreva o **presságio** e a **forma revelada**.
 3. **Escada de engajamento**: uma tabela com % do vídeo, o que acontece, a pergunta aberta no fim do clipe e o que fica escondido, terminando no plot twist em ~80%.
 4. **Plano de cenas**: por clipe, de 2 a 3 tomadas curtas, dizendo o que aparece na tela (inclusive o plano curto do gancho em cold open).
-5. **Narração para o ElevenLabs** num único bloco de código, **um parágrafo por clipe** separados por linha em branco, já com as tags.
-6. Uma linha final: "Gere a narração no ElevenLabs (pode ser um arquivo único) e me mande o áudio aqui."
+5. **Narração** num único bloco de código, **um parágrafo por clipe** separados por linha em branco, sem tags entre colchetes.
+6. Uma linha final: "Gerando a narração e o vídeo agora."
 
-Pare aqui e espere o áudio.
+**Não pare para esperar áudio:** siga direto para a etapa 4. Se a pessoa mandar uma narração própria (.mp3/.wav) antes da geração, use a dela no lugar.
 
 ---
 
-## ETAPA 4 — Produção (a pessoa manda a narração .mp3/.wav)
+## ETAPA 4 — Narração automática e produção
+
+### 0. Narração pela Flashloop (automática)
+Gere a narração exatamente como na seção **R4 do MODO ROTINA**: `flashloop_generate_voiceover` com `model_id` `gemini-3-8-flash-lite-voiceover`, `voice_id` `Fenrir`, `text` com todos os parágrafos e um `style` em português adequado ao gênero; depois `flashloop_wait_for_job`, download com `curl` e conversão para `narracao.mp3`. **Gere uma vez só** (cada geração gasta créditos). Se o conector Flashloop não estiver disponível nesta conversa ou o download falhar, avise em uma linha e peça que a pessoa mande o áudio da narração. Se a narração passar de 120 s, encurte pausas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, sem gerar de novo.
 
 Se o roteiro não estiver nesta conversa, peça que a pessoa cole o bloco de narração. Use o gênero, o elenco visual e o plano de cenas definidos na etapa 3. Monte uma lista de tarefas: setup, alinhamento, personagens e cenas, stills, render, áudio, thumbnail, entrega.
 

@@ -2,3 +2,4 @@
 
 | data | slug | gênero | título | gancho | plot twist |
 |---|---|---|---|---|---|
+| 2026-11-17 | nao-pisca | Terror/suspense | NÃO PISCA perto do monstro do armário… 😱 | Eu pisquei… e o monstro do armário já estava no pé da minha cama! | O monstro anda no escuro dos olhos de quem vê; o garoto aponta a lanterna na cara dele, ele pisca e o garoto o tranca no armário (no espelho, a porta está aberta) |

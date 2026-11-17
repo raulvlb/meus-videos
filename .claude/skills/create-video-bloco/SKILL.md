@@ -167,11 +167,11 @@ ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy video.mp4
 ### 6. Áudio
 Escreva `sfx.py` com `from sfxlib import *`, `init(duração_total)`, `drone(times, levels)` (mais alto nas cenas tensas), `alarm(a, b)` se houver emergência, e efeitos sincronizados com os cortes: `boom` nas revelações e batidas, `tick` em números de contagem, `whoosh`, `squelch`, `creak`, `click`, `heart` e `blip`. Termine com `save()`. Veja `examples/museu_sfx.py`.
 
-**Música de fundo (obrigatória em todo vídeo).** A trilha padrão é a instrumental **TEMPOREX – "Numbers" (Perfect intro loop)**, com cerca de 3 min, contínua e sem silêncio no início. Procure o arquivo nesta ordem:
+**Música de fundo (obrigatória em todo vídeo).** A trilha padrão é a instrumental **TEMPOREX – "Numbers" (Perfect intro loop)**, **já acelerada 1,5× sem mudar o tom** (pedido do canal), com cerca de 2 min 03 s, contínua e sem silêncio no início. A versão original, na velocidade normal, fica em `assets/musica-fundo-original.mp3` e só é usada se a pessoa pedir. Não acelere de novo na mixagem. Procure o arquivo nesta ordem:
 1. `assets/musica-fundo.mp3` dentro da pasta desta skill;
 2. um anexo da conversa cujo nome contenha `TEMPOREX` ou `Numbers`;
 3. se não achar, peça à pessoa, em uma linha, que anexe o mp3 da música (uma vez só) e siga com o resto da produção enquanto espera.
-Copie para a pasta do vídeo como `musica.mp3`. Não use outra música nem separe a música de outro vídeo, a não ser que a pessoa peça. A trilha tem 3 min, então use os primeiros DUR segundos direto, sem loop. Se o vídeo passar de 3 min, faça loop com `-stream_loop -1`.
+Copie para a pasta do vídeo como `musica.mp3`. Não use outra música nem separe a música de outro vídeo, a não ser que a pessoa peça. A trilha tem cerca de 2 min 03 s, então use os primeiros DUR segundos direto, sem loop. Se o vídeo passar de 2 min, faça loop com `-stream_loop -1`.
 
 Mixagem: meça com `ffmpeg -i narracao.mp3 -af volumedetect -f null -`. Se a média estiver abaixo de −22 dB, use `volume=1.6` na voz. A música entra com `volume=0.4`, cerca de 8 a 10 dB abaixo da voz. **Não deixe mais baixo que isso:** a pessoa já reprovou a música baixa demais. Ela tem um ducking leve quando a narração fala e um fade de 2 s no fim. Rode, com DUR = último valor de `clips.json`:
 ```bash

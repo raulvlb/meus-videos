@@ -1,0 +1,188 @@
+---
+name: "create-video-bloco"
+description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~70%. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro com tags de emoção para o ElevenLabs e, com a narração, produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
+---
+
+# Create Video Bloco
+
+Fluxo em **quatro etapas**:
+1. **Gênero:** a pessoa chama `/create-video-bloco` e a skill pergunta o gênero.
+2. **Ideias:** a skill sugere 10 ideias (título, gancho, plot twist) e a pessoa escolhe, manda outra, pede mais ou pede para incrementar uma.
+3. **Roteiro:** com a ideia definida, a skill entrega o roteiro com tags de emoção para o ElevenLabs.
+4. **Produção:** a pessoa grava a narração e envia; a skill produz o vídeo 3D, as thumbnails, o título e a descrição.
+
+Formato padrão: Shorts verticais 1080×1920, de 45 a 60 s, em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
+
+O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo precisa ter é um **gancho forte** e um **plot twist muito bom em ~70%**, que mantêm a audiência até o fim e miram os 80% de retenção. Antes de escrever qualquer ideia ou roteiro, leia `references/exemplo-espirro.md`: é o nível de gancho, escalada e plot twist esperado.
+
+---
+
+## ETAPA 1 — Gênero (`/create-video-bloco`)
+
+Quando a pessoa chamar a skill, pergunte **qual gênero de vídeo ela quer produzir**. Se houver a ferramenta de opções tocáveis, use-a com 4 opções (por exemplo: Comédia absurda, Terror/suspense, Mistério, Aventura/ação), lembrando que ela pode digitar outro gênero ou tema. Sem a ferramenta, pergunte em uma linha com esses exemplos. Se a pessoa já tiver dito o gênero ou trazido uma ideia pronta na própria chamada, pule a pergunta (e, com ideia pronta, vá direto à etapa 3).
+
+Não faça outras perguntas agora. Os padrões são: 60 s em 6 clipes de cerca de 10 s e português brasileiro. Se a pessoa pedir um vídeo mais longo, aumente o número de clipes e mantenha o plot twist em ~70%.
+
+---
+
+## ETAPA 2 — 10 ideias
+
+Com o gênero escolhido, entregue **10 ideias**, cada uma com:
+- **Título** curto e curioso;
+- **Gancho:** a primeira frase do vídeo, já como seria falada, contando o resultado mais absurdo ou impactante;
+- **Plot twist:** o que vira o jogo em ~70% e por que surpreende.
+
+Regras para as ideias:
+- Varie a mecânica: regra absurda do mundo, objeto proibido, contagem regressiva, lógica que se vira contra o personagem, solução inesperada, e assim por diante. Não repita a mesma fórmula.
+- O gancho e o plot twist precisam ser compreensíveis em uma frase cada.
+- O plot twist nunca pode ser "era um sonho" nem algo que dê para adivinhar pelo gancho.
+- No terror, os monstros são grotescos de desenho, **sem sangue nem gore** (ver Estilo dos monstros).
+- Formato de lista numerada, com título em negrito e as linhas "Gancho:" e "Plot twist:". Sem enrolação.
+
+Termine com uma linha convidando a pessoa a **escolher um número, mandar uma ideia nova, pedir mais ideias ou pedir para incrementar uma delas**. Depois pare e espere. Se ela pedir mais ideias, gere 10 novas sem repetir as anteriores. Se pedir para incrementar uma, reescreva só aquela com as mudanças e confirme se pode seguir para o roteiro. Se mandar uma ideia própria, aproveite-a e fortaleça o gancho e o plot twist, se necessário.
+
+---
+
+## ETAPA 3 — Roteiro
+
+Quando a ideia estiver escolhida, entregue o roteiro sem fazer mais perguntas.
+
+### Meta: 80% de retenção
+- **Gancho em cold open (0–15%).** A **primeira frase** conta o resultado mais absurdo do vídeo, concreto e visual, em até cerca de 12 palavras ("Eu espirrei e a cidade inteira explodiu!"). Não explique nada nela. Logo depois, **volte** e apresente a regra do mundo ou a situação normal em uma ou duas frases. Pode ser uma regra proibida, uma ameaça com prazo ou uma situação impossível. Nunca comece com "Era uma vez" ou "Hoje vamos…". O gancho é **cumprido de verdade** mais à frente no vídeo.
+- **A regra do mundo aparece cedo** e vale até o fim: o plot twist é bom quando nasce dela.
+- **Escalada.** Cada clipe é mais absurdo, mais perigoso ou mais divertido que o anterior. Use a falsa calma ("ufa, nada explodiu") logo antes de piorar. Nenhum clipe é só de transição, e **cada clipe termina com uma pergunta aberta** que só o próximo responde.
+- **Plot twist em ~70%** (início do clipe 5 num vídeo de 6 clipes). Ele precisa: nascer de algo plantado antes, ser entendido em uma frase, mudar como a pessoa enxerga o que viu e resolver ou virar o problema de um jeito inesperado. Se der para adivinhar pelo gancho, refaça.
+- **Pós-twist curto.** O resto do clipe 5 e o clipe 6 colhem o efeito, com uma piada ou susto final. No terror, a revelação do monstro pode ser o plot twist ou fazer parte dele, com corte seco, flash e tremor.
+- **Final em loop e CTA.** A última imagem ou frase reabre a premissa do gancho. A última frase é uma **ameaça ou piada de like ligada à história** ("Agora deixa o seu like antes que te dê vontade de espirrar também.").
+- A duração alvo é de 45 a 55 s. Quanto mais curto, maior a porcentagem assistida.
+- Não prometa à pessoa que o vídeo vai bater 80%. O roteiro só aplica as alavancas que mais ajudam.
+
+### Estilo dos monstros (quando o gênero tiver criaturas)
+Grotesco de desenho, **sem sangue nem gore**, porque o público de Roblox inclui crianças e o vídeo precisa ficar dentro das regras do YouTube. O grotesco vem da deformação dos blocos: cabeça que racha e abre como mandíbula, pescoço de blocos empilhados e longo demais, dedos com juntas a mais, sorriso largo demais cheio de dentes, olhos vazios brancos ou neon, gengiva roxa, baba e luz interna. Cada monstro tem um **presságio** visível antes da revelação e uma **forma revelada** que só aparece no plot twist. Antes dele, mostre um detalhe parcial e novo por clipe (de costas, silhueta, sombra, uma parte do corpo, um som). Em gêneros sem monstro, o mesmo princípio vale para o elemento central: mostre pistas parciais e revele tudo só no twist.
+
+### Regras de texto
+- **Voz:** primeira pessoa por padrão (como no exemplo), ou segunda pessoa ("você…") quando a ideia pedir. Mantenha a mesma do início ao fim, em português brasileiro.
+- Use de 22 a 30 palavras por clipe de 10 s, em frases curtas e faladas. Reticências (…) marcam suspense e viram pausas na voz.
+- Sem diálogo direto e sem frases entre aspas.
+- Números por extenso ("dez", "cinquenta"), para a voz ler certo.
+- Onomatopeias escritas com letras esticadas ("Atchuuuuuum", "Booooom").
+- **Tags de emoção entre colchetes, em inglês**, que é como o ElevenLabs v3 entende melhor, de uma a três por parágrafo, antes da frase a que se referem. Use emoções de energia média ou alta: `[excited]`, `[curious]`, `[nervous]`, `[tense]`, `[urgent]`, `[panicked]`, `[scared]`, `[shocked]`, `[amazed]`, `[confused]`, `[relieved]`, `[sarcastic]`, `[laughs]`, `[dramatic]`, `[ominous]`, `[mysterious]`. **Evite tags que deixam a voz baixa ou fraca**, como `[whispers]`, `[quietly]`, `[softly]`, `[murmuring]` e `[muttering]`: o áudio fica difícil de ouvir e some embaixo dos efeitos.
+
+### Entrega da etapa 3
+Responda com:
+1. **Título provisório** e um resumo em uma linha.
+2. **Elenco visual**, uma linha por personagem, com as cores de pele, cabelo, roupa e acessório fixo. Isso vira a spec do `avatar()` 3D na etapa 4, então mantenha cada personagem com dois ou três traços inconfundíveis. Para cada monstro ou elemento central, descreva o **presságio** e a **forma revelada**.
+3. **Escada de engajamento**: uma tabela com % do vídeo, o que acontece, a pergunta aberta no fim do clipe e o que fica escondido, terminando no plot twist em ~70%.
+4. **Plano de cenas**: por clipe, de 2 a 3 tomadas curtas, dizendo o que aparece na tela (inclusive o plano curto do gancho em cold open).
+5. **Narração para o ElevenLabs** num único bloco de código, **um parágrafo por clipe** separados por linha em branco, já com as tags.
+6. Uma linha final: "Gere a narração no ElevenLabs (pode ser um arquivo único) e me mande o áudio aqui."
+
+Pare aqui e espere o áudio.
+
+---
+
+## ETAPA 4 — Produção (a pessoa manda a narração .mp3/.wav)
+
+Se o roteiro não estiver nesta conversa, peça que a pessoa cole o bloco de narração. Use o gênero, o elenco visual e o plano de cenas definidos na etapa 3. Monte uma lista de tarefas: setup, alinhamento, personagens e cenas, stills, render, áudio, thumbnail, entrega.
+
+### 1. Setup do kit
+O kit vem **junto com esta skill**: a pasta `kit/` (motor 2D, alinhador, renderizador, efeitos sonoros e o projeto completo do vídeo do museu em `kit/examples/`), a pasta `assets/` (`personagens-3d.html`, o modelo 3D aprovado) e `examples/andar13/` (projeto 3D completo do vídeo "Nunca Aperte o Andar Treze"). Use os caminhos relativos à pasta desta skill.
+1. Copie o kit e instale as dependências:
+```bash
+mkdir -p ~/bloco && cp -r "<pasta da skill>/kit" ~/bloco/kit
+pip install --break-system-packages -q skia-python soundfile numpy playwright
+ls /usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf || fc-list | grep -i bold | head
+which google-chrome chromium || python3 -m playwright install chromium
+```
+2. Se a Poppins não existir, ajuste `FONT_B` em `engine.py` para outra TTF negrito (e use a mesma fonte no `@font-face` da cena 3D).
+3. Crie uma pasta por vídeo (`~/bloco/<slug>/`) e copie para ela `align.py` e `sfxlib.py` (no 3D) ou também `engine.py`, `kit.py` e `render.py` (no 2D).
+4. Leia `examples/museu_clips.py` e `examples/museu_sets.py` antes de escrever as cenas: é o projeto completo do vídeo do museu e o melhor modelo. Os exemplos importam `sets`/`engine` direto; num projeto novo, use `from kit import *`.
+
+Se a pasta `kit/` não estiver junto da skill, avise a pessoa em uma linha e reconstrua um motor equivalente em skia-python a partir da API descrita abaixo, antes de seguir.
+
+### 2. Alinhar a narração (não há ASR disponível)
+Salve o roteiro em `roteiro.txt`, com um parágrafo por clipe (as tags podem ficar, o alinhador ignora) e a narração como `narracao.mp3`. Depois rode:
+```bash
+python3 align.py narracao.mp3 roteiro.txt
+```
+O script detecta as pausas e distribui as palavras por sílabas, gerando `words.json` e `clips.json`. Os limites dos clipes seguem a fala, e o último ganha 1,5 s de cauda. **A duração do vídeo segue a narração, não 60 s fixos.** Confira a lista impressa: se um grupo juntar duas contagens ("Vinte. Dez.") ou estiver claramente errado, corrija os tempos direto em `words.json`. Imprima `palavra:início` de tudo e use esses tempos para sincronizar os cortes com as palavras.
+
+### 3D: personagens, cenas e render (padrão)
+Com o motor 3D, esta seção substitui os passos 3 a 5 abaixo. O kit 2D continua servindo para `align.py` (passo 2) e `sfxlib.py` (passo 6). Use os passos 3 a 5 em 2D só como reserva.
+
+**Base de personagens.** O modelo aprovado pela pessoa é `assets/personagens-3d.html` ("Teste 3D — Andar Treze"). O projeto completo de um vídeo pronto está em `examples/andar13/`: `scene.html` (cenários, elenco, tomadas e `renderAt(t)`), `r3d.py` (stills e render por clipe), `thumb.py`, `sfx.py`, `make_chunks.py` (legendas) e `roteiro.txt`. **Leia `examples/andar13/scene.html` antes de escrever um vídeo novo e parta dele.** Reaproveite, sem reinventar:
+- materiais: `MeshToonMaterial` com `gradientMap` de 3 faixas (70, 150, 255, filtro Nearest) e contorno por casca invertida (`BackSide` preto, espessura absoluta de cerca de 0,028), aplicado por `part()`;
+- `rbox` (RoundedBoxGeometry), `limb` e `avatar(o)`, com os campos `skin`, `top`, `pants`, `foot`, `topMap`, `star`, `dress`, `hair` (`short`, `bun`, `cap`, `flat`), `hairc`, `face`, `neck` (blocos do pescoço), `crookedNeck`, `split` (cabeça que abre), `longFingers` e `scale`;
+- proporções: pernas com 1,0 de altura, tronco 1,0×1,0×0,52, braços 0,45, cabeça 0,82×0,76×0,76;
+- rostos desenhados em `CanvasTexture` como decalque na frente da cabeça, com uma textura por expressão;
+- `glowMat` (`toneMapped:false`, cor ×4) com `UnrealBloomPass`, usando threshold de 0,88 a 0,9 e strength de 0,55 a 0,9;
+- a revelação do Rachado: metades da cabeça girando no eixo z, gengiva roxa, duas fileiras de dentes em cone, fios de baba entre as metades e `PointLight` roxa interna.
+Novos monstros, objetos ou elementos absurdos (lava, rachaduras, explosões toon) seguem a mesma linguagem (Estilo dos monstros, quando o gênero pedir criaturas) e ganham um parâmetro de revelação ou intensidade de 0 a 1 animado pelo tempo.
+
+**Projeto.** Em `~/bloco/<slug>/3d/`, rode `npm i three@0.160.0`. Copie `examples/andar13/scene.html`, `r3d.py` e `thumb.py` para o projeto, copie também a fonte negrito como `3d/Poppins-Bold.ttf`, e troque cenários, elenco e a lista `SHOTS` (tempos absolutos tirados de `words.json`). Ajuste os caminhos `D=` nos scripts Python. Gere as legendas com `make_chunks.py`, trocando `HL_RED`/`HL_YEL`. Lições do vídeo do elevador: em 9:16 o campo horizontal é estreito, então use FOV vertical de 50 a 62° em planos abertos (com 38° tudo vira close extremo); confira se nenhuma parede ou móvel fica entre a câmera e a ação; personagem sentado visto de frente mostra as coxas em primeiro plano; o render sai a cerca de 1,5 a 2,5 s por quadro com 2 núcleos. A página expõe `window.renderAt(t)`, que é **determinística**: toda animação vem do `t` absoluto, sem `Clock`, sem `Math.random` fora de seed e sem amortecimento entre quadros. As legendas são desenhadas na mesma página, num canvas 2D por cima, a partir de `words.json`: fonte negrito 900 com contorno preto, `HL_RED`/`HL_YEL` como no 2D e centro em y≈1390 de 1920.
+
+**Render.** Use Playwright em Python com `/usr/bin/google-chrome` (ou o Chromium do Playwright) e os args `--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist`, com viewport 1080×1920. A rede do shell não alcança o jsdelivr, então sirva o three local com `page.route` (URL `cdn.jsdelivr.net/npm/three@0.160.0/...` → `node_modules/three/...`, `content_type='application/javascript'`). Para cada quadro a 30 fps, rode `page.evaluate('renderAt(t)')` e depois `page.screenshot(type='jpeg', quality=92)`, enviando por pipe para `ffmpeg -f image2pipe -framerate 30 -i - -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p clipN.mp4`. Meça a velocidade em 10 quadros antes. Se passar de cerca de 1 s por quadro, use `pixelRatio` 1, sombra de 1024 e um processo por clipe em paralelo. A concatenação, o áudio e a mixagem seguem os passos 5 e 6.
+
+**Direção 3D.** Use câmera vertical com FOV de 32 a 40° e a ação principal entre 25% e 70% da altura da tela. Antes do plot twist (~70%), esconda o que vai ser revelado pelo enquadramento e pela luz: de costas, cortado pelo quadro, silhueta com contraluz, algo fora de campo. Em gêneros sem monstro, o mesmo vale para o objeto, o lugar ou o fato que vira o jogo. No gancho em cold open, mostre o resultado absurdo em um plano curto e rápido (a cidade explodindo, por exemplo), sem explicar, e volte para a cena normal em seguida. Em comédia e aventura, use paleta mais viva e luz mais aberta; o escuro e o contraluz forte ficam para terror e suspense. A lanterna é uma `SpotLight` com decay 2 e intensidade proporcional à distância ao alvo ao quadrado (cerca de 1,4·d²), para não estourar nos closes. Ambiente escuro usa `FogExp2`, hemisférica fraca e contraluzes coloridas. Faça stills e folha de contato (passo 4) chamando `renderAt` nos momentos-chave e **olhe** antes do render completo.
+
+**Thumbnail 3D.** Renderize na mesma página com viewports 1080×1920 e 1280×720, no momento de *quase* revelação ou de maior tensão antes do plot twist (em terror: olhos neon no escuro, rachadura, dedos longos; em outros gêneros: o personagem diante da consequência absurda, como o nariz coçando antes do espirro), nunca com o plot twist ou a forma revelada. O texto vai no canvas 2D por cima, com 2 a 4 palavras em branco e amarelo e contorno preto.
+
+### 3. Escrever `story.py` (motor 2D, reserva)
+`story.py` deve começar com `from kit import *` e definir:
+- `SPECS.update({...})` com o elenco;
+- os cenários, como funções que desenham em coordenadas de mundo de cerca de 1080×1920;
+- `CLIPS = [clip1, …]`, com uma função `f(c, t)` por parágrafo, onde `t` é o tempo local do clipe;
+- `HL_RED` e `HL_YEL`, conjuntos de palavras minúsculas destacadas nas legendas (números e ameaças em vermelho; personagens, objetos e "like" em amarelo);
+- opcionalmente `END_BLACK`, o segundo absoluto em que começa o fade final para preto.
+
+**API do motor (`engine.py` + `kit.py`)**
+- `SPECS[nome]`, com os campos `skin`, `torso`, `arm`, `hand` e `sleeve` (manga curta), `leg`, `short` + `shortlen`, `foot`, `hair` (`prot`, `jake`, `bro`, `mom`, `sis`, `dad`, `pony`, `loose`, `cap`), `hairc`, `motif` (`star`, `controller`, `robe`, `dots`, `plaid`, `hoodie`, `dress`, `uniform`, `none`), `h` (altura: adulto 1.15–1.2, criança 0.72), `wd` (largura), `head` (escala da cabeça: criança 1.18), e os traços opcionais `mustache`/`mustc`, `headset`, `backpack`, `bear`, `clone`. Personagens prontos: `prot`, `clone`, `jake`, `mom`, `sis`, `dad`, `bro`, `sis2`, `guard` e os figurantes `v1` a `v4`.
+- `Pose(...)` com os campos `view` (`front`, `side` ou `back`), `dir` (±1 na vista lateral), `la`/`ra` (ângulo dos braços em graus), `ll`/`rl` (pernas), `tilt`, `bob`, `eyes` (`normal`, `wide`, `narrow`, `closed`, `glow`), `brows` (`up`, `worried`, `angry`), `mouth` (`line`, `smile`, `creepy`, `frown`, `o`, `talk` + `talk`, `scream`), `blink`, `t` (tempo para animações), `sit`, `crouch`, `prop='controller'`, `light`/`beam`/`beamlen` (lanterna na mão direita), `tears`, `bow`, `alien` (braço com tentáculos) e `holdbear`.
+- `walk_pose(t, vel, amp, **kw)` gera caminhada lateral. `fwalk(t, vel, arms, **kw)` gera caminhada de frente; para vista de costas, crie o pose e faça `po.view='back'`. **Não passe `la`/`ra` como kwargs para esses helpers**, porque dá erro de argumento duplicado: altere depois de criar.
+- `draw_char(c, nome, x_pés, y_pés, escala, pose, alpha)`.
+- Iluminação: `lit(c, fn, tint, amt, lights)` desenha `fn` numa camada, escurece com `tint` e aplica luzes coloridas (`light(x, y, r, cor, a)` ou `(radial(...), a)`). Coisas que emitem luz (olhos neon, glows, janelas, feixes) vão em `emit(c, fn)` e saem **sem** o escurecimento.
+- Primitivas: `box`, `poly`, `line`, `glow`, `radial`, `lingrad`, `star`, `pod` (casulo alienígena), `splash`, `tentacles`, `red_bow`, `draw_bear` e `caption`. Em `kit.py` ficam `cam(c, zoom, cx, cy, shake, t)`, `vignette`, `flash(c, t, t0, dur, cor, a)`, `light`, `emerg(t)` (pisca de emergência), `text` e `stroke_text`.
+- Use `ease`, `eout`, `seg(t, a, b)`, `lerp` e `clamp` para animar.
+- Os exemplos têm cenários prontos para adaptar: corredor em perspectiva com vitrines e escuridão avançando, museu (galeria, hall com porta, placa e piso xadrez, T-Rex, vitrines), fachada noturna com postes, mão de sombra e sombras no chão.
+
+**Regras de direção**
+- Faça de 2 a 3 tomadas por clipe, cada uma com uma ação só. Corte seco nas revelações, com `flash` e `shake` curtos.
+- Enquadramento vertical: a ação principal fica entre y≈450 e y≈1300 na tela, e a legenda fica em y≈1390. O centro da cabeça fica em `y_pés − 290·escala·h`; use isso como `cy` em closes.
+- Tudo o que vai em `emit` é desenhado **por cima** de todo o resto da mesma chamada `lit`. Objetos brilhantes atrás dos personagens (casulos, escuridão, janelas) vão numa chamada `lit` e os personagens em outra, depois. Fundos como "céu visto pela porta" são desenhados direto, sem `emit`, para que as portas fiquem na frente.
+- Preto sobre preto não aparece: escuridão, mãos e sombras precisam de contraluz (glow vermelho ou verde atrás, ou luz da lanterna).
+- O personagem mantém roupa e traços em todas as cenas. Mudanças da história, como perder o laço, valem dali em diante (use uma spec variante, por exemplo `'sis2l'`).
+
+### 4. Conferir antes do render
+`python3 render.py still 2.5 7 ...` gera um still por momento: escolha de 10 a 14 momentos de maior ação, pelo menos um por tomada. Monte uma folha de contato (PIL, 270×480 por quadro) e **olhe**. Corrija enquadramento, sobreposição e personagens cortados antes de renderizar.
+
+### 5. Render
+Rode `python3 render.py clip N` para cada clipe, em dois processos paralelos (por exemplo, pares e ímpares). Cada clipe sai como `clipN.mp4`, H.264 a 30 fps. Depois:
+```bash
+printf "file 'clip%d.mp4'\n" 0 1 2 3 4 5 > list.txt
+ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy video.mp4
+```
+
+### 6. Áudio
+Escreva `sfx.py` com `from sfxlib import *`, `init(duração_total)`, `drone(times, levels)` (mais alto nas cenas tensas), `alarm(a, b)` se houver emergência, e efeitos sincronizados com os cortes: `boom` nas revelações e batidas, `tick` em números de contagem, `whoosh`, `squelch`, `creak`, `click`, `heart` e `blip`. Termine com `save()`. Veja `examples/museu_sfx.py`.
+
+**Música de fundo (obrigatória em todo vídeo).** A trilha padrão é a instrumental **TEMPOREX – "Numbers" (Perfect intro loop)**, com cerca de 3 min, contínua e sem silêncio no início. Procure o arquivo nesta ordem:
+1. `assets/musica-fundo.mp3` dentro da pasta desta skill;
+2. um anexo da conversa cujo nome contenha `TEMPOREX` ou `Numbers`;
+3. se não achar, peça à pessoa, em uma linha, que anexe o mp3 da música (uma vez só) e siga com o resto da produção enquanto espera.
+Copie para a pasta do vídeo como `musica.mp3`. Não use outra música nem separe a música de outro vídeo, a não ser que a pessoa peça. A trilha tem 3 min, então use os primeiros DUR segundos direto, sem loop. Se o vídeo passar de 3 min, faça loop com `-stream_loop -1`.
+
+Mixagem: meça com `ffmpeg -i narracao.mp3 -af volumedetect -f null -`. Se a média estiver abaixo de −22 dB, use `volume=1.6` na voz. A música entra com `volume=0.4`, cerca de 8 a 10 dB abaixo da voz. **Não deixe mais baixo que isso:** a pessoa já reprovou a música baixa demais. Ela tem um ducking leve quando a narração fala e um fade de 2 s no fim. Rode, com DUR = último valor de `clips.json`:
+```bash
+ffmpeg -y -i narracao.mp3 -i sfx.wav -i musica.mp3 -filter_complex "[0:a]aresample=48000,volume=1.6,pan=stereo|c0=c0|c1=c0,apad=whole_dur=DUR,asplit=2[n][sc];[1:a]volume=0.5[s];[2:a]aresample=48000,atrim=0:DUR,volume=0.4,afade=t=out:st=DUR-2:d=2[m0];[m0][sc]sidechaincompress=threshold=0.08:ratio=2:attack=20:release=300[m];[n][s][m]amix=inputs=3:normalize=0:duration=longest,atrim=0:DUR,alimiter=limit=0.95[a]" -map "[a]" -c:a aac -b:a 192k mix.m4a
+ffmpeg -y -i video.mp4 -i mix.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart <slug>.mp4
+```
+(Troque `DUR-2` pelo número calculado, porque o ffmpeg não faz a conta.) Se a pessoa pedir a música mais alta ou mais baixa, ajuste só o `volume` da música, de 0,1 em 0,1.
+Extraia de 10 a 13 quadros do arquivo final e confira.
+
+### 7. Thumbnail, título e descrição
+- Faça duas thumbnails, **vertical 1080×1920** (capa do Short) e **horizontal 1280×720**, com os personagens do vídeo em close e expressão extrema (`eyes='wide'`, `mouth='scream'`, `tears`). Mostre o elemento de curiosidade perto deles (a ameaça, a flor, o botão, o objeto proibido), de 2 a 4 palavras grandes com `stroke_text` (branco + amarelo) e um elemento de tensão ou humor (cronômetro vermelho, placa). Se o gênero for terror, use contraluz forte. Não revele o plot twist. Modelo: `examples/museu_thumb.py`. Olhe o resultado antes de entregar.
+- Título: 3 opções e uma recomendada, com até cerca de 70 caracteres. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox.
+- Descrição: o gancho em uma frase, uma pergunta para comentários ("Você voltaria por ela? 👇"), a piada do like repetida, um pedido de inscrição e de 6 a 8 hashtags (#roblox #historiaroblox #shorts #robloxbrasil mais as do gênero: #terror, #comedia, #misterio …).
+
+### 8. Entrega
+Envie o vídeo (já com a música de fundo) e as duas thumbnails com SendUserFile. No texto, dê o título recomendado, as alternativas, a descrição num bloco de código e as limitações que importam (por exemplo, sincronia aproximada das legendas). Se o vídeo saiu sem música porque o arquivo não estava disponível, avise. Ofereça renderizar de novo só a cena que a pessoa quiser mudar.

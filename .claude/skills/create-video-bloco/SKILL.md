@@ -203,6 +203,7 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 
 ### R3. Roteiro (etapa 3, com estas mudanças)
 - Siga todas as regras da etapa 3 (cold open, escalada, twist em ~70%, CTA de like), com **45 a 55 s** e **6 parágrafos** (um por clipe).
+- **No máximo 150 palavras no total (cerca de 25 por parágrafo).** A voz Fenrir lê mais devagar que o ElevenLabs: 165 palavras deram 59 s e 175 deram 65 s nos testes.
 - A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
 - Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
 
@@ -220,6 +221,9 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 - Faça tudo da etapa 4 (3D, stills, render, sfx, **música de fundo `assets/musica-fundo.mp3`**, mixagem, thumbnails, título, descrição).
 - A conferência visual (stills, folha de contato, quadros finais) continua obrigatória: olhe e corrija antes de seguir.
 - Para caber no tempo, use `pixelRatio` 1, sombra 1024 e dois processos de render em paralelo desde o início.
+- **Volume da voz:** só aplique `volume=1.6` na narração se a média medida for menor que −22 dB; caso contrário use `volume=1.0` no comando de mixagem (a voz Fenrir costuma vir em torno de −18 dB).
+- Se a narração ainda passar de 55 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**.
+- **Produza exatamente um vídeo por execução** e encerre após o push.
 
 ### R6. Entrega no repositório (substitui o SendUserFile)
 1. Crie `videos/AAAA-MM-DD-HHMM-<slug>/` com: `<slug>.mp4` (final, com música), `thumb-vertical.jpg`, `thumb-horizontal.jpg`, `roteiro.txt`, `plano.md` e `info.md`. O `info.md` traz o título recomendado, as 2 alternativas, a descrição pronta para colar, o gênero, o gancho, o plot twist, o `job_id` da narração e os créditos usados.

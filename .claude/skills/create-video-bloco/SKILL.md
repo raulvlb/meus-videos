@@ -5,6 +5,8 @@ description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares bloca
 
 # Create Video Bloco
 
+> **Modo rotina (100% automático).** Se o pedido disser "modo rotina", ou se a sessão for uma tarefa agendada sem ninguém para responder, **não faça nenhuma pergunta e não pare em nenhuma etapa**: siga a seção **MODO ROTINA** no fim deste arquivo, que substitui as paradas das etapas 1 a 4.
+
 Fluxo em **quatro etapas**:
 1. **Gênero:** a pessoa chama `/create-video-bloco` e a skill pergunta o gênero.
 2. **Ideias:** a skill sugere 10 ideias (título, gancho, plot twist) e a pessoa escolhe, manda outra, pede mais ou pede para incrementar uma.
@@ -186,3 +188,42 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
 
 ### 8. Entrega
 Envie o vídeo (já com a música de fundo) e as duas thumbnails com SendUserFile. No texto, dê o título recomendado, as alternativas, a descrição num bloco de código e as limitações que importam (por exemplo, sincronia aproximada das legendas). Se o vídeo saiu sem música porque o arquivo não estava disponível, avise. Ofereça renderizar de novo só a cena que a pessoa quiser mudar.
+---
+
+## MODO ROTINA (tarefa agendada, sem ninguém respondendo)
+
+Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final, e o entrega no repositório. Nunca pergunte nada e nunca pare esperando resposta. Quando houver dúvida, decida pelo que mais favorece retenção e registre a decisão no `info.md` do vídeo.
+
+### R1. Histórico e gênero (substitui a etapa 1)
+1. Leia `videos/historico.md` na raiz do repositório (crie com um cabeçalho se não existir). Cada linha registra: data, slug, gênero, título, gancho e plot twist.
+2. Gire os gêneros nesta ordem, pegando o seguinte ao do último vídeo: **Terror/suspense → Comédia absurda → Mistério → Aventura/ação → Terror/suspense → Drama com reviravolta**. Sem histórico, comece por Terror/suspense.
+
+### R2. Ideia (substitui a etapa 2)
+Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico**, e escolha a de gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
+
+### R3. Roteiro (etapa 3, com estas mudanças)
+- Siga todas as regras da etapa 3 (cold open, escalada, twist em ~70%, CTA de like), com **45 a 55 s** e **6 parágrafos** (um por clipe).
+- A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
+- Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
+
+### R4. Narração automática pela Flashloop (substitui "a pessoa manda o áudio")
+1. Chame `flashloop_generate_voiceover` com:
+   - `model_id`: `gemini-3-8-flash-lite-voiceover`
+   - `voice_id`: `Fenrir`
+   - `text`: os 6 parágrafos juntos, separados por linha em branco (com as marcas `<short pause>` etc., se usadas)
+   - `style`: uma frase em português descrevendo a entrega para o gênero. Base: "Narrador brasileiro de histórias para Shorts, em português do Brasil, ritmo rápido e envolvente, voz sempre alta e clara." Acrescente o tom do gênero (terror: suspense crescente e susto real no clímax; comédia: exagerado e debochado; mistério: intrigante e tenso; aventura: urgente e empolgado; drama: emocionado). Nunca peça sussurro.
+2. Chame `flashloop_wait_for_job` com o `job_id` até `status: completed` (repita a chamada se vier `timeout`). **Não gere de novo para "tentar outra vez"**: cada geração gasta créditos.
+3. Baixe o áudio com `curl -sSL -o narracao.wav "<output.url>"` e converta: `ffmpeg -y -i narracao.wav -ar 44100 -b:a 192k narracao.mp3`. Se o download falhar, tente `flashloop_get_download_url` com essa URL e baixe o `download_url`. Se ainda falhar, registre o erro em `videos/ERROS.md` e encerre.
+4. Siga a etapa 4 normalmente a partir do passo 2 (alinhamento com `align.py`, que não precisa de ASR).
+
+### R5. Produção (etapa 4)
+- Faça tudo da etapa 4 (3D, stills, render, sfx, **música de fundo `assets/musica-fundo.mp3`**, mixagem, thumbnails, título, descrição).
+- A conferência visual (stills, folha de contato, quadros finais) continua obrigatória: olhe e corrija antes de seguir.
+- Para caber no tempo, use `pixelRatio` 1, sombra 1024 e dois processos de render em paralelo desde o início.
+
+### R6. Entrega no repositório (substitui o SendUserFile)
+1. Crie `videos/AAAA-MM-DD-HHMM-<slug>/` com: `<slug>.mp4` (final, com música), `thumb-vertical.jpg`, `thumb-horizontal.jpg`, `roteiro.txt`, `plano.md` e `info.md`. O `info.md` traz o título recomendado, as 2 alternativas, a descrição pronta para colar, o gênero, o gancho, o plot twist, o `job_id` da narração e os créditos usados.
+2. Não versione arquivos de trabalho (quadros, clipes parciais, `node_modules`). O `.mp4` final precisa ficar abaixo de 95 MB; se passar, recodifique com `-crf 23`.
+3. Acrescente uma linha ao `videos/historico.md`.
+4. `git add` só dessa pasta e do histórico, commit "Short: <título>" e `git push` para o branch `main` (se o push for recusado por divergência, `git pull --rebase` e push de novo).
+5. Termine com um resumo de 3 linhas: título, duração e caminho da pasta.

@@ -201,9 +201,11 @@ Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final
 ### R2. Ideia (substitui a etapa 2)
 Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico**, e escolha a de gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
 
-### R3. Roteiro (etapa 3, com estas mudanças)
-- Siga todas as regras da etapa 3 (cold open, escalada, twist em ~70%, CTA de like), com **45 a 55 s** e **6 parágrafos** (um por clipe).
-- **No máximo 150 palavras no total (cerca de 25 por parágrafo).** A voz Fenrir lê mais devagar que o ElevenLabs: 165 palavras deram 59 s e 175 deram 65 s nos testes.
+### R3. Roteiro (etapa 3, com estas mudanças, que valem sobre as regras gerais)
+- **Meta: 80% de engajamento/retenção.** Toda decisão de roteiro, cena e thumbnail serve para a pessoa não sair do vídeo.
+- **Duração: de 1 a 2 minutos** (alvo de 70 a 90 s; nunca abaixo de 60 s nem acima de 120 s). Escreva **de 8 a 12 parágrafos** (um por clipe de cerca de 10 s), com **de 180 a 260 palavras no total** e **nunca mais de 330**: a voz Fenrir lê cerca de 2,8 palavras por segundo.
+- **O plot cozinha até 80%.** A revelação/plot twist acontece **em ~80% do vídeo** (não em 70%). Até lá, a tensão sobe a cada clipe: cada um traz uma pista nova, uma complicação nova ou uma falsa calma, e termina com uma pergunta aberta. Nada de resolver nem explicar antes da hora. Os 20% finais colhem a revelação, com o susto ou a piada final e o CTA de like em loop com o gancho.
+- **Ritmo acelerado:** frases curtas, sem enrolação, sem parágrafo só de transição.
 - A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
 - Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
 
@@ -211,18 +213,33 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 1. Chame `flashloop_generate_voiceover` com:
    - `model_id`: `gemini-3-8-flash-lite-voiceover`
    - `voice_id`: `Fenrir`
-   - `text`: os 6 parágrafos juntos, separados por linha em branco (com as marcas `<short pause>` etc., se usadas)
+   - `text`: todos os parágrafos juntos, separados por linha em branco (com as marcas `<short pause>` etc., se usadas)
    - `style`: uma frase em português descrevendo a entrega para o gênero. Base: "Narrador brasileiro de histórias para Shorts, em português do Brasil, ritmo rápido e envolvente, voz sempre alta e clara." Acrescente o tom do gênero (terror: suspense crescente e susto real no clímax; comédia: exagerado e debochado; mistério: intrigante e tenso; aventura: urgente e empolgado; drama: emocionado). Nunca peça sussurro.
 2. Chame `flashloop_wait_for_job` com o `job_id` até `status: completed` (repita a chamada se vier `timeout`). **Não gere de novo para "tentar outra vez"**: cada geração gasta créditos.
 3. Baixe o áudio com `curl -sSL -o narracao.wav "<output.url>"` e converta: `ffmpeg -y -i narracao.wav -ar 44100 -b:a 192k narracao.mp3`. Se o download falhar, tente `flashloop_get_download_url` com essa URL e baixe o `download_url`. Se ainda falhar, registre o erro em `videos/ERROS.md` e encerre.
 4. Siga a etapa 4 normalmente a partir do passo 2 (alinhamento com `align.py`, que não precisa de ASR).
 
 ### R5. Produção (etapa 4)
+**Padrões visuais obrigatórios (valem sobre as regras gerais da etapa 4):**
+- **Cores quentes em todos os gêneros:** laranja, vermelho, amarelo, dourado, magenta e pôr do sol dominam cenários, luzes e roupas. No terror, troque o azul/roxo frio por escuridão com **contraluz quente** (vermelho, laranja de fogo, âmbar de lanterna); tons frios só como detalhe pequeno de contraste.
+- **Nenhuma cena estática.** Em todo momento algo se mexe na tela: os personagens **andam, correm, gesticulam, viram a cabeça, pulam, se encolhem**, os braços e as pernas se mexem (ciclo de caminhada real, não deslize), e o corpo respira/balança mesmo parado. A câmera também se move (dolly, pan, zoom lento, tremor nos sustos).
+- **Expressões o tempo todo:** troque o rosto conforme a narração (surpresa, medo, raiva, riso, desconfiança, alívio), com piscadas e bocas falando. Cada clipe tem pelo menos duas expressões diferentes.
+- **Mais detalhes nos cenários:** objetos de cena, móveis, plantas, partículas (poeira, faíscas, folhas, fumaça), luzes piscando, figurantes ao fundo. Nada de cenário vazio.
+- **Cortes rápidos:** de 3 a 5 tomadas por clipe de 10 s (uma a cada 2 a 3 s), cada uma com uma ação clara. Cortes secos com flash e tremor nos momentos fortes.
+- Na folha de contato dos stills, reprove e corrija qualquer quadro em que nada esteja em movimento, o personagem esteja sem expressão ou a cena esteja vazia ou fria.
+
+**Thumbnails (vertical e horizontal):**
+- Cores quentes e saturadas, alto contraste, personagem em close com expressão extrema.
+- **Título da thumbnail: um gancho forte de no máximo 4 palavras** (ex.: "NÃO ABRA ESSA PORTA").
+- **A palavra mais forte fica em outra cor (amarelo ou vermelho) e com fonte bem maior** que as demais (cerca de 1,5×); as outras em branco. Todas com contorno preto grosso.
+- Nunca revele o plot twist na thumbnail.
+
+**Produção:**
 - Faça tudo da etapa 4 (3D, stills, render, sfx, **música de fundo `assets/musica-fundo.mp3`**, mixagem, thumbnails, título, descrição).
 - A conferência visual (stills, folha de contato, quadros finais) continua obrigatória: olhe e corrija antes de seguir.
-- Para caber no tempo, use `pixelRatio` 1, sombra 1024 e dois processos de render em paralelo desde o início.
+- Para caber no tempo, use `pixelRatio` 1, sombra 1024 e dois processos de render em paralelo desde o início (um vídeo de 2 min pode levar de 60 a 90 min de render).
 - **Volume da voz:** só aplique `volume=1.6` na narração se a média medida for menor que −22 dB; caso contrário use `volume=1.0` no comando de mixagem (a voz Fenrir costuma vir em torno de −18 dB).
-- Se a narração ainda passar de 55 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**.
+- Se a narração passar de 120 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**. Se ficar abaixo de 60 s, siga assim mesmo e anote no `info.md`.
 - **Produza exatamente um vídeo por execução** e encerre após o push.
 
 ### R6. Entrega no repositório (substitui o SendUserFile)

@@ -1,6 +1,6 @@
 ---
 name: "create-video-bloco"
-description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~70%. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro com tags de emoção para o ElevenLabs e, com a narração, produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
+description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~80%, de 1 a 2 minutos. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro com tags de emoção para o ElevenLabs e, com a narração, produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
 ---
 
 # Create Video Bloco
@@ -13,9 +13,36 @@ Fluxo em **quatro etapas**:
 3. **Roteiro:** com a ideia definida, a skill entrega o roteiro com tags de emoção para o ElevenLabs.
 4. **Produção:** a pessoa grava a narração e envia; a skill produz o vídeo 3D, as thumbnails, o título e a descrição.
 
-Formato padrão: Shorts verticais 1080×1920, de 45 a 60 s, em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
+Formato padrão: Shorts verticais 1080×1920, de 1 a 2 minutos (alvo de 70 a 90 s), em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
 
-O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo precisa ter é um **gancho forte** e um **plot twist muito bom em ~70%**, que mantêm a audiência até o fim e miram os 80% de retenção. Antes de escrever qualquer ideia ou roteiro, leia `references/exemplo-espirro.md`: é o nível de gancho, escalada e plot twist esperado.
+O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo precisa ter é um **gancho forte** e um **plot twist muito bom em ~80%**, que mantêm a audiência até o fim e miram os 80% de retenção. Antes de escrever qualquer ideia ou roteiro, leia `references/exemplo-espirro.md`: é o nível de gancho, escalada e plot twist esperado.
+
+---
+
+## PADRÕES DO CANAL (valem sempre: no uso manual e no modo rotina)
+Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o contrário.
+
+**Roteiro e retenção**
+- **Meta: 80% de engajamento/retenção.** Toda decisão de roteiro, cena e thumbnail serve para a pessoa não sair do vídeo.
+- **Duração: de 1 a 2 minutos** (alvo de 70 a 90 s; nunca abaixo de 60 s nem acima de 120 s). Escreva **de 8 a 12 parágrafos** (um por clipe de cerca de 10 s), com **de 180 a 260 palavras no total** e **nunca mais de 330** (a voz Fenrir lê cerca de 2,8 palavras por segundo).
+- **O plot cozinha até 80%.** A revelação/plot twist acontece **em ~80% do vídeo**. Até lá, a tensão sobe a cada clipe: cada um traz uma pista nova, uma complicação nova ou uma falsa calma, e termina com uma pergunta aberta. Nada de resolver nem explicar antes da hora. Os 20% finais colhem a revelação, com o susto ou a piada final e o CTA de like em loop com o gancho.
+- **Ritmo acelerado:** frases curtas, sem enrolação, sem parágrafo só de transição.
+
+**Visual**
+- **Paleta levemente quente, sem exagero:** base de cores naturais e equilibradas, puxada um pouco para o quente (luz de fim de tarde suave, âmbar, pêssego, dourado claro), com **acentos** laranja, vermelho e amarelo em objetos, roupas e luzes de destaque. **A tela não pode ficar inteira laranja ou vermelha:** mantenha tons neutros (bege, cinza, madeira, verde) e um pouco de azul ou verde frio como contraste. Saturação moderada. No terror, a escuridão pode ter contraluz quente (âmbar de lanterna, vermelho discreto) misturada com sombras neutras ou frias.
+- **Nenhuma cena estática.** Em todo momento algo se mexe na tela: os personagens **andam, correm, gesticulam, viram a cabeça, pulam, se encolhem**, os braços e as pernas se mexem (ciclo de caminhada real, não deslize), e o corpo respira/balança mesmo parado. A câmera também se move (dolly, pan, zoom lento, tremor nos sustos).
+- **Expressões o tempo todo:** troque o rosto conforme a narração (surpresa, medo, raiva, riso, desconfiança, alívio), com piscadas e bocas falando. Cada clipe tem pelo menos duas expressões diferentes.
+- **Mais detalhes nos cenários:** objetos de cena, móveis, plantas, partículas (poeira, faíscas, folhas, fumaça), luzes piscando, figurantes ao fundo. Nada de cenário vazio.
+- **Cortes rápidos:** de 3 a 5 tomadas por clipe de 10 s (uma a cada 2 a 3 s), cada uma com uma ação clara. Cortes secos com flash e tremor nos momentos fortes.
+- Na folha de contato dos stills, reprove e corrija qualquer quadro em que nada esteja em movimento, o personagem esteja sem expressão, a cena esteja vazia, ou a cor esteja fria demais **ou laranja/saturada demais**.
+
+**Thumbnails (vertical e horizontal):**
+- Cores vivas com acentos quentes (sem deixar a imagem inteira laranja), alto contraste, personagem em close com expressão extrema.
+- **Título da thumbnail: um gancho forte de no máximo 4 palavras** (ex.: "NÃO ABRA ESSA PORTA").
+- **A palavra mais forte fica em outra cor (amarelo ou vermelho) e com fonte bem maior** que as demais (cerca de 1,5×); as outras em branco. Todas com contorno preto grosso.
+- Nunca revele o plot twist na thumbnail.
+
+**Música:** a trilha padrão (`assets/musica-fundo.mp3`) já vem acelerada 1,5×; não acelere de novo.
 
 ---
 
@@ -23,7 +50,7 @@ O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo prec
 
 Quando a pessoa chamar a skill, pergunte **qual gênero de vídeo ela quer produzir**. Se houver a ferramenta de opções tocáveis, use-a com 4 opções (por exemplo: Comédia absurda, Terror/suspense, Mistério, Aventura/ação), lembrando que ela pode digitar outro gênero ou tema. Sem a ferramenta, pergunte em uma linha com esses exemplos. Se a pessoa já tiver dito o gênero ou trazido uma ideia pronta na própria chamada, pule a pergunta (e, com ideia pronta, vá direto à etapa 3).
 
-Não faça outras perguntas agora. Os padrões são: 60 s em 6 clipes de cerca de 10 s e português brasileiro. Se a pessoa pedir um vídeo mais longo, aumente o número de clipes e mantenha o plot twist em ~70%.
+Não faça outras perguntas agora. Os padrões são: de 1 a 2 minutos (alvo 70 a 90 s) em 8 a 12 clipes de cerca de 10 s, em português brasileiro, com o plot twist em ~80%.
 
 ---
 
@@ -32,7 +59,7 @@ Não faça outras perguntas agora. Os padrões são: 60 s em 6 clipes de cerca d
 Com o gênero escolhido, entregue **10 ideias**, cada uma com:
 - **Título** curto e curioso;
 - **Gancho:** a primeira frase do vídeo, já como seria falada, contando o resultado mais absurdo ou impactante;
-- **Plot twist:** o que vira o jogo em ~70% e por que surpreende.
+- **Plot twist:** o que vira o jogo em ~80% e por que surpreende.
 
 Regras para as ideias:
 - Varie a mecânica: regra absurda do mundo, objeto proibido, contagem regressiva, lógica que se vira contra o personagem, solução inesperada, e assim por diante. Não repita a mesma fórmula.
@@ -53,10 +80,10 @@ Quando a ideia estiver escolhida, entregue o roteiro sem fazer mais perguntas.
 - **Gancho em cold open (0–15%).** A **primeira frase** conta o resultado mais absurdo do vídeo, concreto e visual, em até cerca de 12 palavras ("Eu espirrei e a cidade inteira explodiu!"). Não explique nada nela. Logo depois, **volte** e apresente a regra do mundo ou a situação normal em uma ou duas frases. Pode ser uma regra proibida, uma ameaça com prazo ou uma situação impossível. Nunca comece com "Era uma vez" ou "Hoje vamos…". O gancho é **cumprido de verdade** mais à frente no vídeo.
 - **A regra do mundo aparece cedo** e vale até o fim: o plot twist é bom quando nasce dela.
 - **Escalada.** Cada clipe é mais absurdo, mais perigoso ou mais divertido que o anterior. Use a falsa calma ("ufa, nada explodiu") logo antes de piorar. Nenhum clipe é só de transição, e **cada clipe termina com uma pergunta aberta** que só o próximo responde.
-- **Plot twist em ~70%** (início do clipe 5 num vídeo de 6 clipes). Ele precisa: nascer de algo plantado antes, ser entendido em uma frase, mudar como a pessoa enxerga o que viu e resolver ou virar o problema de um jeito inesperado. Se der para adivinhar pelo gancho, refaça.
+- **Plot twist em ~80%** (por exemplo, início do clipe 8 num vídeo de 10 clipes). Ele precisa: nascer de algo plantado antes, ser entendido em uma frase, mudar como a pessoa enxerga o que viu e resolver ou virar o problema de um jeito inesperado. Se der para adivinhar pelo gancho, refaça.
 - **Pós-twist curto.** O resto do clipe 5 e o clipe 6 colhem o efeito, com uma piada ou susto final. No terror, a revelação do monstro pode ser o plot twist ou fazer parte dele, com corte seco, flash e tremor.
 - **Final em loop e CTA.** A última imagem ou frase reabre a premissa do gancho. A última frase é uma **ameaça ou piada de like ligada à história** ("Agora deixa o seu like antes que te dê vontade de espirrar também.").
-- A duração alvo é de 45 a 55 s. Quanto mais curto, maior a porcentagem assistida.
+- A duração alvo é de 70 a 90 s (mínimo 60 s, máximo 120 s), conforme os PADRÕES DO CANAL.
 - Não prometa à pessoa que o vídeo vai bater 80%. O roteiro só aplica as alavancas que mais ajudam.
 
 ### Estilo dos monstros (quando o gênero tiver criaturas)
@@ -74,7 +101,7 @@ Grotesco de desenho, **sem sangue nem gore**, porque o público de Roblox inclui
 Responda com:
 1. **Título provisório** e um resumo em uma linha.
 2. **Elenco visual**, uma linha por personagem, com as cores de pele, cabelo, roupa e acessório fixo. Isso vira a spec do `avatar()` 3D na etapa 4, então mantenha cada personagem com dois ou três traços inconfundíveis. Para cada monstro ou elemento central, descreva o **presságio** e a **forma revelada**.
-3. **Escada de engajamento**: uma tabela com % do vídeo, o que acontece, a pergunta aberta no fim do clipe e o que fica escondido, terminando no plot twist em ~70%.
+3. **Escada de engajamento**: uma tabela com % do vídeo, o que acontece, a pergunta aberta no fim do clipe e o que fica escondido, terminando no plot twist em ~80%.
 4. **Plano de cenas**: por clipe, de 2 a 3 tomadas curtas, dizendo o que aparece na tela (inclusive o plano curto do gancho em cold open).
 5. **Narração para o ElevenLabs** num único bloco de código, **um parágrafo por clipe** separados por linha em branco, já com as tags.
 6. Uma linha final: "Gere a narração no ElevenLabs (pode ser um arquivo único) e me mande o áudio aqui."
@@ -125,7 +152,7 @@ Novos monstros, objetos ou elementos absurdos (lava, rachaduras, explosões toon
 
 **Render.** Use Playwright em Python com `/usr/bin/google-chrome` (ou o Chromium do Playwright) e os args `--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist`, com viewport 1080×1920. A rede do shell não alcança o jsdelivr, então sirva o three local com `page.route` (URL `cdn.jsdelivr.net/npm/three@0.160.0/...` → `node_modules/three/...`, `content_type='application/javascript'`). Para cada quadro a 30 fps, rode `page.evaluate('renderAt(t)')` e depois `page.screenshot(type='jpeg', quality=92)`, enviando por pipe para `ffmpeg -f image2pipe -framerate 30 -i - -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p clipN.mp4`. Meça a velocidade em 10 quadros antes. Se passar de cerca de 1 s por quadro, use `pixelRatio` 1, sombra de 1024 e um processo por clipe em paralelo. A concatenação, o áudio e a mixagem seguem os passos 5 e 6.
 
-**Direção 3D.** Use câmera vertical com FOV de 32 a 40° e a ação principal entre 25% e 70% da altura da tela. Antes do plot twist (~70%), esconda o que vai ser revelado pelo enquadramento e pela luz: de costas, cortado pelo quadro, silhueta com contraluz, algo fora de campo. Em gêneros sem monstro, o mesmo vale para o objeto, o lugar ou o fato que vira o jogo. No gancho em cold open, mostre o resultado absurdo em um plano curto e rápido (a cidade explodindo, por exemplo), sem explicar, e volte para a cena normal em seguida. Em comédia e aventura, use paleta mais viva e luz mais aberta; o escuro e o contraluz forte ficam para terror e suspense. A lanterna é uma `SpotLight` com decay 2 e intensidade proporcional à distância ao alvo ao quadrado (cerca de 1,4·d²), para não estourar nos closes. Ambiente escuro usa `FogExp2`, hemisférica fraca e contraluzes coloridas. Faça stills e folha de contato (passo 4) chamando `renderAt` nos momentos-chave e **olhe** antes do render completo.
+**Direção 3D.** Use câmera vertical com FOV de 32 a 40° e a ação principal entre 25% e 70% da altura da tela. Antes do plot twist (~80%), esconda o que vai ser revelado pelo enquadramento e pela luz: de costas, cortado pelo quadro, silhueta com contraluz, algo fora de campo. Em gêneros sem monstro, o mesmo vale para o objeto, o lugar ou o fato que vira o jogo. No gancho em cold open, mostre o resultado absurdo em um plano curto e rápido (a cidade explodindo, por exemplo), sem explicar, e volte para a cena normal em seguida. Em comédia e aventura, use luz mais aberta; o escuro e o contraluz forte ficam para terror e suspense. Em todos, siga a paleta dos PADRÕES DO CANAL. A lanterna é uma `SpotLight` com decay 2 e intensidade proporcional à distância ao alvo ao quadrado (cerca de 1,4·d²), para não estourar nos closes. Ambiente escuro usa `FogExp2`, hemisférica fraca e contraluzes coloridas. Faça stills e folha de contato (passo 4) chamando `renderAt` nos momentos-chave e **olhe** antes do render completo.
 
 **Thumbnail 3D.** Renderize na mesma página com viewports 1080×1920 e 1280×720, no momento de *quase* revelação ou de maior tensão antes do plot twist (em terror: olhos neon no escuro, rachadura, dedos longos; em outros gêneros: o personagem diante da consequência absurda, como o nariz coçando antes do espirro), nunca com o plot twist ou a forma revelada. O texto vai no canvas 2D por cima, com 2 a 4 palavras em branco e amarelo e contorno preto.
 
@@ -202,10 +229,7 @@ Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final
 Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico**, e escolha a de gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
 
 ### R3. Roteiro (etapa 3, com estas mudanças, que valem sobre as regras gerais)
-- **Meta: 80% de engajamento/retenção.** Toda decisão de roteiro, cena e thumbnail serve para a pessoa não sair do vídeo.
-- **Duração: de 1 a 2 minutos** (alvo de 70 a 90 s; nunca abaixo de 60 s nem acima de 120 s). Escreva **de 8 a 12 parágrafos** (um por clipe de cerca de 10 s), com **de 180 a 260 palavras no total** e **nunca mais de 330**: a voz Fenrir lê cerca de 2,8 palavras por segundo.
-- **O plot cozinha até 80%.** A revelação/plot twist acontece **em ~80% do vídeo** (não em 70%). Até lá, a tensão sobe a cada clipe: cada um traz uma pista nova, uma complicação nova ou uma falsa calma, e termina com uma pergunta aberta. Nada de resolver nem explicar antes da hora. Os 20% finais colhem a revelação, com o susto ou a piada final e o CTA de like em loop com o gancho.
-- **Ritmo acelerado:** frases curtas, sem enrolação, sem parágrafo só de transição.
+- Siga os **PADRÕES DO CANAL** (1 a 2 min, 8 a 12 parágrafos, 180 a 260 palavras, twist em ~80%, ritmo acelerado).
 - A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
 - Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
 
@@ -220,19 +244,7 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 4. Siga a etapa 4 normalmente a partir do passo 2 (alinhamento com `align.py`, que não precisa de ASR).
 
 ### R5. Produção (etapa 4)
-**Padrões visuais obrigatórios (valem sobre as regras gerais da etapa 4):**
-- **Cores quentes em todos os gêneros:** laranja, vermelho, amarelo, dourado, magenta e pôr do sol dominam cenários, luzes e roupas. No terror, troque o azul/roxo frio por escuridão com **contraluz quente** (vermelho, laranja de fogo, âmbar de lanterna); tons frios só como detalhe pequeno de contraste.
-- **Nenhuma cena estática.** Em todo momento algo se mexe na tela: os personagens **andam, correm, gesticulam, viram a cabeça, pulam, se encolhem**, os braços e as pernas se mexem (ciclo de caminhada real, não deslize), e o corpo respira/balança mesmo parado. A câmera também se move (dolly, pan, zoom lento, tremor nos sustos).
-- **Expressões o tempo todo:** troque o rosto conforme a narração (surpresa, medo, raiva, riso, desconfiança, alívio), com piscadas e bocas falando. Cada clipe tem pelo menos duas expressões diferentes.
-- **Mais detalhes nos cenários:** objetos de cena, móveis, plantas, partículas (poeira, faíscas, folhas, fumaça), luzes piscando, figurantes ao fundo. Nada de cenário vazio.
-- **Cortes rápidos:** de 3 a 5 tomadas por clipe de 10 s (uma a cada 2 a 3 s), cada uma com uma ação clara. Cortes secos com flash e tremor nos momentos fortes.
-- Na folha de contato dos stills, reprove e corrija qualquer quadro em que nada esteja em movimento, o personagem esteja sem expressão ou a cena esteja vazia ou fria.
-
-**Thumbnails (vertical e horizontal):**
-- Cores quentes e saturadas, alto contraste, personagem em close com expressão extrema.
-- **Título da thumbnail: um gancho forte de no máximo 4 palavras** (ex.: "NÃO ABRA ESSA PORTA").
-- **A palavra mais forte fica em outra cor (amarelo ou vermelho) e com fonte bem maior** que as demais (cerca de 1,5×); as outras em branco. Todas com contorno preto grosso.
-- Nunca revele o plot twist na thumbnail.
+- Siga os **PADRÕES DO CANAL** (visual, movimento, expressões, cores e thumbnails).
 
 **Produção:**
 - Faça tudo da etapa 4 (3D, stills, render, sfx, **música de fundo `assets/musica-fundo.mp3`**, mixagem, thumbnails, título, descrição).

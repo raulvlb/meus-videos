@@ -1,0 +1,30 @@
+# Erros da rotina de Shorts
+
+## 2026-11-25 — NUNCA apague a luz do PORÃO da vovó… 😱💡 (slug: a-luz-do-porao)
+
+- **Etapa:** narração (R4). `flashloop_generate_voiceover` (gemini-3-8-flash-lite-voiceover, Fenrir) retornou `status: failed` / `upstream_error: Generation failed.` no job `voice_generation:f03db00a-3305-4bbb-8ee8-49461ad57a19`. A Flashloop devolveu os 1.094 créditos, então nada foi cobrado.
+- Uma segunda chamada de geração foi bloqueada pela regra "nunca gerar a narração duas vezes para o mesmo vídeo", então o vídeo não foi produzido nesta execução.
+- **O que já estava pronto (para reaproveitar na próxima execução):** gênero Terror/suspense (rotação depois de Drama), molde (a) (regra proibida + lugar concreto: a luz do porão da vó nunca apaga). Twist: o "monstro" do porão é um monstrinho peludo com medo do escuro; a luz nunca foi para prendê-lo, era a luz de noite dele (ele roubou todas as lâmpadas da casa para o ninho). Final em loop: a luz do porão apaga sozinha de novo, com olhos maiores na escada.
+- **Roteiro (203 palavras, 9 parágrafos):**
+
+```
+Eu apaguei a luz do porão da minha vó… e alguma coisa subiu a escada! Lá, a regra é uma só: a luz do porão nunca apaga.
+
+O interruptor tem uma fita escrita nunca. A lâmpada vive quente, zumbindo. E a vovó troca ela toda semana… sem nunca queimar.
+
+Naquela noite, o zumbido não me deixava dormir. Eu desci e apertei o interruptor. Tudo ficou escuro. E lá embaixo… alguma coisa suspirou.
+
+Um degrau rangeu. Depois outro. Eu me escondi no cobertor. A maçaneta girou… e dedos compridos tatearam a parede, procurando alguma coisa.
+
+De manhã, não sobrou uma lâmpada na casa. Nem a do meu abajur. Só pegadinhas de poeira descendo pro porão. Pra que ele queria tanta luz?
+
+A vovó ficou pálida e desceu comigo, de lanterna. No fundo do porão, uma luz piscava… e alguma coisa tremia embaixo dela.
+
+Era um monstrinho peludo, abraçado em todas as lâmpadas da casa. A luz do porão nunca foi pra prender ele… ele tem medo do escuro!
+
+Eu dei o meu abajur pra ele. Deixa o like pra ele nunca ficar no escuro… e segue o canal antes que o seu porão apague.
+
+Mas hoje… a luz do porão apagou de novo. E não fui eu.
+```
+
+- **Sugestão:** a próxima execução pode usar este roteiro. Se a falha da Flashloop se repetir, vale permitir uma nova tentativa quando o job anterior falhou e os créditos foram devolvidos.

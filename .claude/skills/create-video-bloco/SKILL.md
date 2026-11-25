@@ -1,6 +1,6 @@
 ---
 name: "create-video-bloco"
-description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~80%, de 1 a 2 minutos. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro, gera a narração sozinha pela Flashloop (voz Fenrir) e produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
+description: "Cria Shorts em 3D (three.js, toon com contorno) com avatares blocados estilo Roblox, de qualquer gênero (terror, comédia, mistério, aventura, drama etc.), roteirizados para ~80% de retenção com gancho absurdo em cold open e plot twist forte em ~80%, de cerca de 1 minuto. /create-video-bloco pergunta o gênero, sugere 10 ideias (título, gancho e plot twist), escreve o roteiro, gera a narração sozinha pela Flashloop (voz Fenrir) e produz vídeo, legendas, thumbnail, título e descrição. Use sempre que a pessoa pedir um Short ou vídeo estilo Roblox, roteiro com plot twist ou ideias de vídeo para o canal."
 ---
 
 # Create Video Bloco
@@ -13,7 +13,7 @@ Fluxo em **quatro etapas**:
 3. **Roteiro:** com a ideia definida, a skill mostra o roteiro e **segue sem parar**.
 4. **Narração e produção:** a skill **gera a narração sozinha** pela Flashloop (voz Fenrir, mesmo processo da seção R4 do modo rotina) e produz o vídeo 3D, as thumbnails, o título e a descrição. A pessoa não precisa gravar nem enviar áudio.
 
-Formato padrão: Shorts verticais 1080×1920, de 1 a 2 minutos (alvo de 70 a 90 s), em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
+Formato padrão: Shorts verticais 1080×1920, de cerca de 1 minuto (alvo de 55 a 75 s, máximo 90 s), em português brasileiro, **sempre com a música de fundo padrão do canal** (TEMPOREX – "Numbers" instrumental, ver Etapa 4, passo 6). A arte é **3D em three.js com acabamento de desenho**: blocos arredondados, sombreado toon em 3 faixas, contorno preto grosso e bloom só no que emite luz. Os personagens têm proporção de avatar de Roblox (cabeça cúbica, corpo em blocos). O motor 2D original fica como reserva, para quando a pessoa pedir ou o WebGL sem tela falhar. Cada cor de destaque significa uma coisa só. As legendas são grandes, com palavras-chave destacadas.
 
 O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo precisa ter é um **gancho forte** e um **plot twist muito bom em ~80%**, que mantêm a audiência até o fim e miram os 80% de retenção. Antes de escrever qualquer ideia ou roteiro, leia `references/exemplo-espirro.md`: é o nível de gancho, escalada e plot twist esperado.
 
@@ -22,9 +22,20 @@ O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo prec
 ## PADRÕES DO CANAL (valem sempre: no uso manual e no modo rotina)
 Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o contrário.
 
+**Dados reais do canal (análise de 25/11/2026) — valem sobre tudo abaixo**
+- A retenção média é o que mais define as views: Shorts com 75%+ assistido fizeram de 10 a 21 mil views; os com menos de 68% ficaram entre 1 e 5 mil. 95% das views vêm do feed de Shorts. Os vídeos longos não funcionam no canal.
+- **Meio do vídeo plano:** UM mistério central desde o primeiro clipe, que só se resolve no twist. Todo clipe traz uma pista ou complicação nova sobre ele. **Proibido clipe de perseguição, fuga ou ação que não acrescente informação ao mistério:** é isso que faz a curva cair no meio.
+- **Escolha do tema** (qualquer gênero precisa seguir um destes moldes):
+  (a) **Regra proibida + lugar ou objeto concreto e fácil de imaginar.** Funcionaram: milharal, farol, porta, porão, interfone, espantalho.
+  (b) **Erro pessoal absurdo com risco imediato para o narrador.** Funcionaram: "Peguei a mochila ERRADA antes de pular do avião", "Meu vizinho ROUBAVA uma bicicleta toda noite", "A cidade EXPLODIU com meu espirro".
+  **Evite (flopou):** fuga ou perseguição sem mistério (pedra gigante), premissas vagas ou sem risco para o narrador (100 biscoitos sumiram, botão proibido que vira selva, "fui preso depois de resolver o maior mistério") e cenários abstratos (névoa, escuridão genérica, escada, sombra). Não refaça ideias que floparam; cenários vencedores podem voltar com mecânica e twist novos.
+- **"NUNCA…" sozinho não basta:** o substantivo do título precisa ser concreto e visual. Varie a abertura: "NUNCA…", "Peguei o/a X ERRADO(A)…", "Meu vizinho…", "Nessa cidade ninguém…", "Quando o X tocar…".
+- **Final em loop, sem tela preta:** a última frase e a última imagem voltam para a cena do gancho. Nada de fade para preto nem cauda parada no fim (no máximo 0,5 s). Depois do CTA de like ligado à história, coloque um convite curto para seguir o canal, também ligado à história (ex.: "segue o canal… antes que o interfone toque pra você").
+- Registre no `info.md` o molde de tema usado ((a) ou (b)) e a duração final.
+
 **Roteiro e retenção**
 - **Meta: 80% de engajamento/retenção.** Toda decisão de roteiro, cena e thumbnail serve para a pessoa não sair do vídeo.
-- **Duração: de 1 a 2 minutos** (alvo de 70 a 90 s; nunca abaixo de 60 s nem acima de 120 s). Escreva **de 8 a 12 parágrafos** (um por clipe de cerca de 10 s), com **de 180 a 260 palavras no total** e **nunca mais de 330** (a voz Fenrir lê cerca de 2,8 palavras por segundo).
+- **Duração: cerca de 1 minuto** (alvo de 55 a 75 s; nunca abaixo de 50 s nem acima de 90 s). Escreva **de 7 a 9 parágrafos** (um por clipe de cerca de 10 s), com **de 150 a 210 palavras no total** e **nunca mais de 240** (a voz Fenrir lê cerca de 2,8 palavras por segundo). No canal, os Shorts de 52 a 74 s tiveram o dobro de likes e inscritos por view dos de 90 a 110 s.
 - **O plot cozinha até 80%.** A revelação/plot twist acontece **em ~80% do vídeo**. Até lá, a tensão sobe a cada clipe: cada um traz uma pista nova, uma complicação nova ou uma falsa calma, e termina com uma pergunta aberta. Nada de resolver nem explicar antes da hora. Os 20% finais colhem a revelação, com o susto ou a piada final e o CTA de like em loop com o gancho.
 - **Ritmo acelerado:** frases curtas, sem enrolação, sem parágrafo só de transição.
 
@@ -52,7 +63,7 @@ Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o con
 
 Quando a pessoa chamar a skill, pergunte **qual gênero de vídeo ela quer produzir**. Se houver a ferramenta de opções tocáveis, use-a com 4 opções (por exemplo: Comédia absurda, Terror/suspense, Mistério, Aventura/ação), lembrando que ela pode digitar outro gênero ou tema. Sem a ferramenta, pergunte em uma linha com esses exemplos. Se a pessoa já tiver dito o gênero ou trazido uma ideia pronta na própria chamada, pule a pergunta (e, com ideia pronta, vá direto à etapa 3).
 
-Não faça outras perguntas agora. Os padrões são: de 1 a 2 minutos (alvo 70 a 90 s) em 8 a 12 clipes de cerca de 10 s, em português brasileiro, com o plot twist em ~80%.
+Não faça outras perguntas agora. Os padrões são: cerca de 1 minuto (alvo 55 a 75 s) em 7 a 9 clipes de cerca de 10 s, em português brasileiro, com o plot twist em ~80%.
 
 ---
 
@@ -85,7 +96,7 @@ Quando a ideia estiver escolhida, entregue o roteiro sem fazer mais perguntas.
 - **Plot twist em ~80%** (por exemplo, início do clipe 8 num vídeo de 10 clipes). Ele precisa: nascer de algo plantado antes, ser entendido em uma frase, mudar como a pessoa enxerga o que viu e resolver ou virar o problema de um jeito inesperado. Se der para adivinhar pelo gancho, refaça.
 - **Pós-twist curto.** O resto do clipe 5 e o clipe 6 colhem o efeito, com uma piada ou susto final. No terror, a revelação do monstro pode ser o plot twist ou fazer parte dele, com corte seco, flash e tremor.
 - **Final em loop e CTA.** A última imagem ou frase reabre a premissa do gancho. A última frase é uma **ameaça ou piada de like ligada à história** ("Agora deixa o seu like antes que te dê vontade de espirrar também.").
-- A duração alvo é de 70 a 90 s (mínimo 60 s, máximo 120 s), conforme os PADRÕES DO CANAL.
+- A duração alvo é de 55 a 75 s (mínimo 50 s, máximo 90 s), conforme os PADRÕES DO CANAL.
 - Não prometa à pessoa que o vídeo vai bater 80%. O roteiro só aplica as alavancas que mais ajudam.
 
 ### Estilo dos monstros (quando o gênero tiver criaturas)
@@ -115,7 +126,7 @@ Responda com:
 ## ETAPA 4 — Narração automática e produção
 
 ### 0. Narração pela Flashloop (automática)
-Gere a narração exatamente como na seção **R4 do MODO ROTINA**: `flashloop_generate_voiceover` com `model_id` `gemini-3-8-flash-lite-voiceover`, `voice_id` `Fenrir`, `text` com todos os parágrafos e um `style` em português adequado ao gênero; depois `flashloop_wait_for_job`, download com `curl` e conversão para `narracao.mp3`. **Gere uma vez só** (cada geração gasta créditos). Se o conector Flashloop não estiver disponível nesta conversa ou o download falhar, avise em uma linha e peça que a pessoa mande o áudio da narração. Se a narração passar de 120 s, encurte pausas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, sem gerar de novo.
+Gere a narração exatamente como na seção **R4 do MODO ROTINA**: `flashloop_generate_voiceover` com `model_id` `gemini-3-8-flash-lite-voiceover`, `voice_id` `Fenrir`, `text` com todos os parágrafos e um `style` em português adequado ao gênero; depois `flashloop_wait_for_job`, download com `curl` e conversão para `narracao.mp3`. **Gere uma vez só** (cada geração gasta créditos). Se o conector Flashloop não estiver disponível nesta conversa ou o download falhar, avise em uma linha e peça que a pessoa mande o áudio da narração. Se a narração passar de 90 s, encurte pausas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, sem gerar de novo.
 
 Se o roteiro não estiver nesta conversa, peça que a pessoa cole o bloco de narração. Use o gênero, o elenco visual e o plano de cenas definidos na etapa 3. Monte uma lista de tarefas: setup, alinhamento, personagens e cenas, stills, render, áudio, thumbnail, entrega.
 
@@ -215,7 +226,7 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
 
 ### 7. Thumbnail, título e descrição
 - Faça duas thumbnails, **vertical 1080×1920** (capa do Short) e **horizontal 1280×720**, com os personagens do vídeo em close e expressão extrema (`eyes='wide'`, `mouth='scream'`, `tears`). Mostre o elemento de curiosidade perto deles (a ameaça, a flor, o botão, o objeto proibido), de 2 a 4 palavras grandes com `stroke_text` (branco + amarelo) e um elemento de tensão ou humor (cronômetro vermelho, placa). Se o gênero for terror, use contraluz forte. Não revele o plot twist. Modelo: `examples/museu_thumb.py`. Olhe o resultado antes de entregar.
-- Título: 3 opções e uma recomendada, com até cerca de 70 caracteres. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox.
+- Título: 3 opções e uma recomendada, com até cerca de 60 caracteres e o lugar ou objeto concreto no título. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox.
 - Descrição: o gancho em uma frase, uma pergunta para comentários ("Você voltaria por ela? 👇"), a piada do like repetida, um pedido de inscrição e de 6 a 8 hashtags (#roblox #historiaroblox #shorts #robloxbrasil mais as do gênero: #terror, #comedia, #misterio …).
 
 ### 8. Entrega
@@ -231,10 +242,10 @@ Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final
 2. Gire os gêneros nesta ordem, pegando o seguinte ao do último vídeo: **Terror/suspense → Comédia absurda → Mistério → Aventura/ação → Terror/suspense → Drama com reviravolta**. Sem histórico, comece por Terror/suspense.
 
 ### R2. Ideia (substitui a etapa 2)
-Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico**, e escolha a de gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
+Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico** e as que não seguem os moldes (a) ou (b) dos PADRÕES DO CANAL, e escolha a de lugar/objeto mais concreto, gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
 
 ### R3. Roteiro (etapa 3, com estas mudanças, que valem sobre as regras gerais)
-- Siga os **PADRÕES DO CANAL** (1 a 2 min, 8 a 12 parágrafos, 180 a 260 palavras, twist em ~80%, ritmo acelerado).
+- Siga os **PADRÕES DO CANAL** (cerca de 1 min, 7 a 9 parágrafos, 150 a 210 palavras, um mistério central, twist em ~80%, final em loop, ritmo acelerado).
 - A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
 - Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
 
@@ -256,7 +267,8 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 - A conferência visual (stills, folha de contato, quadros finais) continua obrigatória: olhe e corrija antes de seguir.
 - Para caber no tempo, use `pixelRatio` 1, sombra 1024 e dois processos de render em paralelo desde o início (um vídeo de 2 min pode levar de 60 a 90 min de render).
 - **Volume da voz:** só aplique `volume=1.6` na narração se a média medida for menor que −22 dB; caso contrário use `volume=1.0` no comando de mixagem (a voz Fenrir costuma vir em torno de −18 dB).
-- Se a narração passar de 120 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**. Se ficar abaixo de 60 s, siga assim mesmo e anote no `info.md`.
+- Se a narração passar de 90 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**. Se ficar abaixo de 50 s, siga assim mesmo e anote no `info.md`.
+- **Sem fade para preto no fim:** corte a cauda do último clipe para no máximo 0,5 s e termine na imagem do gancho, para o replay emendar.
 - **Produza exatamente um vídeo por execução** e encerre após o push.
 
 ### R6. Entrega no repositório (substitui o SendUserFile)

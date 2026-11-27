@@ -1,6 +1,6 @@
 ---
 name: create-video-dinheiro
-description: Produz vídeos longos (5+ min) do canal de histórias de empresas, em 2D animado com o narrador de colete, voz Sadaltager e ritmo acelerado, mais 3 shorts, thumbnails e textos de publicação. Use quando a pessoa digitar /create-video-dinheiro ou pedir ideias ou um vídeo para o canal de histórias de empresas.
+description: Produz vídeos longos (5+ min) do canal de histórias de empresas em 2D animado, voz Sadaltager e ritmo acelerado, mais 3 shorts, thumbnails e textos. Use com /create-video-dinheiro.
 ---
 
 # /create-video-dinheiro
@@ -80,6 +80,7 @@ Ferramenta `flashloop_generate_voiceover` com **exatamente**:
 - `text`: o roteiro sem as linhas em branco extras.
 
 O limite é de 5000 caracteres por chamada. Divida o roteiro em 2 ou 3 partes **em fronteiras de parágrafo**, com no máximo 4500 caracteres cada, e gere cada parte uma única vez (cada geração gasta créditos; nunca repita para "tentar de novo"). Use `flashloop_wait_for_job` e baixe com `curl -sL -o parte1.wav "<url>"`. Junte as partes com `python3 D/kit/video.py juntar narracao.wav parte1.wav parte2.wav [parte3.wav]` (coloca 0,25 s entre elas e imprime a duração). Com uma parte só, use o mesmo comando com um arquivo.
+
 Confira a duração (`ffprobe`). **Se ficar abaixo de 300 s**, escreva mais um parágrafo antes do desfecho, gere só esse trecho e encaixe; não gere tudo de novo. Se passar de 8 min, tudo bem.
 
 ## 4. Alinhamento e plano de tomadas

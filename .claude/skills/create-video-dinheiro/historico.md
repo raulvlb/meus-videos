@@ -4,3 +4,4 @@
 |---|---|---|
 | 2026-11-27 | Adidas x Puma (teste de 14 s, não publicado) | — |
 | 2026-11-27 | Burger King / 3G Capital (Lemann, Telles, Sicupira) | 3 Brasileiros Compraram o Burger King… e Fizeram Isso |
+| 2026-11-30 | Samsung (peixe seco → fogueira de 150 mil celulares) | A Samsung Queimou 150 Mil Celulares… e Isso Salvou a Empresa |

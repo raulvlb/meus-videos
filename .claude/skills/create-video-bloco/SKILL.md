@@ -269,11 +269,26 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 - **Volume da voz:** só aplique `volume=1.6` na narração se a média medida for menor que −22 dB; caso contrário use `volume=1.0` no comando de mixagem (a voz Fenrir costuma vir em torno de −18 dB).
 - Se a narração passar de 90 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**. Se ficar abaixo de 50 s, siga assim mesmo e anote no `info.md`.
 - **Sem fade para preto no fim:** corte a cauda do último clipe para no máximo 0,5 s e termine na imagem do gancho, para o replay emendar.
-- **Produza exatamente um vídeo por execução** e encerre após o push.
+- **Produza exatamente um vídeo por execução** e encerre depois do envio privado ao YouTube (R7).
 
 ### R6. Entrega no repositório (substitui o SendUserFile)
 1. Crie `videos/AAAA-MM-DD-HHMM-<slug>/` com: `<slug>.mp4` (final, com música), `thumb-vertical.jpg`, `thumb-horizontal.jpg`, `roteiro.txt`, `plano.md` e `info.md`. O `info.md` traz o título recomendado, as 2 alternativas, a descrição pronta para colar, o gênero, o gancho, o plot twist, o `job_id` da narração e os créditos usados.
 2. Não versione arquivos de trabalho (quadros, clipes parciais, `node_modules`). O `.mp4` final precisa ficar abaixo de 95 MB; se passar, recodifique com `-crf 23`.
 3. Acrescente uma linha ao `videos/historico.md`.
 4. `git add` só dessa pasta e do histórico, commit "Short: <título>" e `git push` para o branch `main` (se o push for recusado por divergência, `git pull --rebase` e push de novo).
-5. Termine com um resumo de 3 linhas: título, duração e caminho da pasta.
+5. No `info.md`, deixe também uma linha **Tags:** (até 30, separadas por vírgula), usada no envio ao YouTube.
+
+### R7. Envio ao YouTube como PRIVADO (vidIQ), depois do push
+A pessoa pediu, como instrução permanente, que todo Short vá para o canal como **vídeo privado**, sem esperar aprovação, para ela ajustar e publicar ou agendar no YouTube Studio. **Nunca** use `public` ou `unlisted` e **nunca** passe `publishAt`.
+
+O vidIQ **não consegue** ler o arquivo local deste ambiente (`localFile` é recusado com "sandbox cannot reach vidIQ storage"), e o conector do Google Drive só aceita arquivos de até ~3 MB por chamada. Por isso o vídeo vai pelo **link raw do GitHub**, que só funciona com o repositório **público**.
+
+1. **Repositório público?** `gh api repos/raulvlb/meus-videos --jq .private` deve dar `false`. Se der `true`, não tente outro caminho (não use URL com token, não use Flashloop/Drive): registre em `videos/ERROS.md` que o envio ficou pendente porque o repositório está privado, com o link raw que deve ser usado, faça commit/push e encerre.
+2. **URLs** (só depois do push): `RAW=https://raw.githubusercontent.com/raulvlb/meus-videos/main/videos/<pasta>`; vídeo = `$RAW/<slug>.mp4`, capa = `$RAW/thumb-vertical.jpg`. Confira com `curl -sI` que respondem 200 (o raw pode levar alguns segundos para refletir o push; espere e confira de novo).
+3. **Conta:** `vidiq_social_account_list` com platform `YOUTUBE`: use @historiasembloco (platformAccountId `UC7V4I5XiXa2vejf2Rr6sqCA`) e confira `canPublish: true`. Se não for, registre em `ERROS.md` e encerre.
+4. **Importar:** `vidiq_video_upload` com `url` = link raw do MP4 e `title` = título do vídeo. Deve voltar `status: ready` e um `uploadId` (se vier `processing`, chame de novo com o `uploadId`). Grátis. Se falhar, tente uma vez de novo; se falhar outra vez, registre em `ERROS.md` e encerre.
+5. **Rascunho:** `vidiq_social_post_draft_create` com `media` = `[{type: video, id: <uploadId>}]`, `text` = descrição do `info.md`, e um único destino YOUTUBE com `title` = título do YouTube (até 100 caracteres, com #roblox #shorts), `tags` do `info.md` (até 30), `categoryId: 24` e **`privacyStatus: "private"`**, sem `publishAt` e sem `thumbnailImageId`. Se o destino voltar recusado, corrija com `vidiq_social_post_draft_update` no mesmo `postId` (nunca crie outro rascunho). Não aplique as edições pagas que o vidIQ oferece (legendas, cortar pausas).
+6. **Enviar:** `vidiq_social_post_publish` com `postId` e `revision`. Depois `vidiq_social_post_status` a cada ~30–60 s até `finished: true`; guarde o `postUrl` (https://www.youtube.com/watch?v=ID). Se falhar, registre em `ERROS.md`. O plano gratuito permite 3 envios ao YouTube por dia (zera às 5h de Brasília); se o limite estourar, registre em `ERROS.md`.
+7. **Thumbnail:** `vidiq_update_video_thumbnail` com `channelId` `UC7V4I5XiXa2vejf2Rr6sqCA`, `videoId` = ID do `postUrl` e `thumbnail` = link raw do `thumb-vertical.jpg`. **Custa 5 créditos do vidIQ** (envio e rascunho são grátis). Sem créditos, não insista: anote no `info.md` que a capa ficou para ser posta manualmente no Studio e siga.
+8. **Registro:** no `info.md`, linha "**YouTube:** Enviado como privado em <data e hora de Brasília> — <postUrl>" e se a thumbnail foi aplicada. Commit/push.
+9. Termine com um resumo de 3 linhas: título, duração e se o envio privado (e a capa) deu certo, com o link.

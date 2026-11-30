@@ -26,4 +26,6 @@ Deixa o like pra lua não fugir… e segue o canal antes que ela puxe você!
 - **Música:** TEMPOREX – "Numbers" (versão acelerada padrão), volume 0,4 com ducking, fade de 0,4 s no fim. SFX sintetizados: puxões na linha, whooshes de subida, carretel rolando, cristais de gelo, uivos, sino na revelação.
 - **Thumbnail:** "NUNCA TOQUE NA / PIPA" (PIPA em amarelo, ~2× maior), menino agarrado na linha brilhante gritando, seu Lauro dormindo atrás — sem mostrar a lua.
 - **Paleta:** noite azul-violeta com varal de lâmpadas âmbar/vermelhas/amarelas, janelas quentes, grama verde, casas pêssego/verde-água; acentos: moletom vermelho, cardigã mostarda, carretel vermelho; lua amarelo-claro com halo.
+- **YouTube:** Enviado ao YouTube como privado em 30/11/2026 às 11:12 (horário de Brasília) — https://www.youtube.com/watch?v=dK4yqKsoyZ0 (ID dK4yqKsoyZ0).
+- **Thumbnail no YouTube:** thumb-vertical.jpg aplicada via vidIQ em 30/11/2026 (5 créditos vidIQ).
 - **Técnica:** three.js toon; legendas por alinhamento de pausas (aproximadas). Render ~0,45 s/quadro em 2 processos.

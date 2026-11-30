@@ -27,3 +27,5 @@ Deixa o like pra ela não sair… e segue o canal antes que a sua música pare!
 - **Thumbnail:** "A CAIXINHA / PAROU" (PAROU em vermelho, bem maior), menino gritando no quarto da vó, caixinha aberta e a sombra da bailarina na parede — sem mostrar a bailarina revelada.
 - **Paleta:** quarto com papel de parede bege e bolinhas vermelhas, madeira, abajures âmbar; contraste frio no sótão (luar azul) e no corredor escuro; acentos: caixinha vermelha e dourada, tutu rosa, cobertor vermelho, pijama azul.
 - **Técnica:** three.js toon; legendas por alinhamento de pausas (aproximadas). Render ~0,44 s/quadro em 2 processos.
+- **YouTube:** Enviado ao YouTube como privado em 30/11/2026 às 16:09 (horário de Brasília) — https://www.youtube.com/watch?v=9GFdIuzk5OE (ID 9GFdIuzk5OE). Foi o 3º e último envio grátis do vidIQ hoje (o limite zera às 5h de Brasília).
+- **Thumbnail no YouTube:** NÃO aplicada — o vidIQ ficou sem créditos (custa 5). Suba o `thumb-vertical.jpg` manualmente no YouTube Studio.

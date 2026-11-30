@@ -37,3 +37,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube:** nenhum rascunho criado, nenhum vídeo público, não listado ou agendado.
 - **Para resolver:** subir o `chaves-da-cidade.mp4` manualmente no YouTube Studio (como privado) usando título, descrição e tags do `info.md`; ou liberar nas próximas rotinas uma forma de URL pública do MP4 (ex.: link do Google Drive "qualquer pessoa com o link") para o `vidiq_video_upload` usar `url`.
 - **Resolvido em 30/11/2026:** o MP4 foi importado no vidIQ pelo link raw do GitHub (repositório deixado público temporariamente) e enviado como privado: https://www.youtube.com/watch?v=h0cCphHzfxM
+
+## 2026-11-30 — Meu vizinho ROUBA o meu cachorro toda noite… 🐶😱 (slug: vizinho-rouba-cachorro)
+
+- **Etapa:** envio privado ao YouTube (etapa 6). O vídeo foi produzido e está no repositório (`videos/2026-11-30-1845-vizinho-rouba-cachorro/`).
+- O MP4 foi importado no vidIQ pelo link raw (uploadId `9e4e115d-1a4e-4b81-bba0-71c21a8c3cfc`) e o rascunho foi criado como **privado** (postId `6fcd3ee6-a16a-488a-a564-a8e642693745`, publicationId `88b860d2-359d-438b-9666-9c9b3ac1b25d`), mas `vidiq_social_post_publish` recusou: **os 3 envios grátis ao YouTube de hoje já foram usados** (chaves-da-cidade, pipa-do-vizinho e caixinha-da-vovo). O limite zera às 05:00 de Brasília de 01/12/2026 (08:00 UTC).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ; o vidIQ não publica sozinho quando o limite zera.
+- **Para resolver:** depois das 05:00 de Brasília, publicar esse rascunho (`vidiq_social_post_publish` com o postId acima) ou subir o `vizinho-rouba-cachorro.mp4` manualmente no YouTube Studio como privado, com título, descrição, tags e `thumb-vertical.jpg` do `info.md`. Thumbnail não aplicada (o vidIQ também estava sem créditos).
+- **Sugestão:** com o plano grátis do vidIQ (3 envios/dia), 4 rotinas por dia sempre deixam uma de fora; vale reduzir para 3 execuções diárias ou fazer o upgrade do vidIQ.

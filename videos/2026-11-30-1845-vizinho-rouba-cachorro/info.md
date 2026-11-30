@@ -27,3 +27,4 @@ Deixa o like pro Biscoito nunca jantar sozinho… e segue o canal antes que o se
 - **Thumbnail:** "ELE ROUBA MEU / CACHORRO" (CACHORRO em amarelo, ~1,6× maior), menino gritando na calçada à noite, seu Nestor bravo no portão vermelho com o cachorro — sem revelar o twist.
 - **Paleta:** noite azul com luz âmbar de poste e varanda, vaga-lumes; quintal verde e muro de tijolo; cozinha verde-sálvia (contraste frio) com toalha xadrez vermelha e luminária laranja; acentos: portão vermelho, camiseta laranja, lenço e tigela vermelhos, chave dourada. Flashback em sépia.
 - **Técnica:** three.js toon; legendas por alinhamento de pausas (aproximadas). Render ~0,42 s/quadro em 2 processos.
+- **YouTube:** NÃO enviado — limite de 3 envios grátis/dia do vidIQ já usado hoje (zera às 05:00 de Brasília de 01/12). Rascunho privado salvo no vidIQ (postId `6fcd3ee6-a16a-488a-a564-a8e642693745`); publicar depois do reset ou subir manualmente como privado. Thumbnail não aplicada.

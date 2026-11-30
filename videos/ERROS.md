@@ -28,3 +28,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 ```
 
 - **Sugestão:** a próxima execução pode usar este roteiro. Se a falha da Flashloop se repetir, vale permitir uma nova tentativa quando o job anterior falhou e os créditos foram devolvidos.
+
+## 2026-11-30 — Todas as CHAVES da cidade apareceram na minha janela…🔑😱 (slug: chaves-da-cidade)
+
+- **Etapa:** envio privado ao YouTube (etapa 6b). O vídeo foi produzido e está no repositório (`videos/2026-11-30-0807-chaves-da-cidade/`).
+- A conta @historiasembloco está conectada no vidIQ com `canPublish: true`.
+- `vidiq_video_upload` com `localFile` foi recusado duas vezes com: "Cowork's sandbox cannot reach vidIQ storage. Use vidiq_file_upload (the upload picker) or a public video URL". O ambiente da rotina não alcança o armazenamento do vidIQ, e não há URL pública do MP4 (o repositório é privado). Uma tentativa de gerar URL pública pela Flashloop foi bloqueada pelas permissões da sessão, então não insisti.
+- **Nada foi enviado ao YouTube:** nenhum rascunho criado, nenhum vídeo público, não listado ou agendado.
+- **Para resolver:** subir o `chaves-da-cidade.mp4` manualmente no YouTube Studio (como privado) usando título, descrição e tags do `info.md`; ou liberar nas próximas rotinas uma forma de URL pública do MP4 (ex.: link do Google Drive "qualquer pessoa com o link") para o `vidiq_video_upload` usar `url`.

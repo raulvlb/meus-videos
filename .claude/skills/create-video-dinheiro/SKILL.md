@@ -42,6 +42,7 @@ Os PNGs do personagem ficam em `D/assets/personagem/`. Use os nomes que estivere
 - vidIQ `vidiq_outliers` (`contentType` long, `language` pt, `publishedWithin` sixMonths), com palavras como "história da empresa", "marca que sumiu", "faliu", "fundador", "humilharam", "recusou vender". Veja o que está estourando e em que formato de título.
 - Para cada candidata, `vidiq_youtube_search` com o nome da empresa + "história" (`order` viewCount), para medir a concorrência em português. Prefira temas com poucos vídeos bons ou com um ângulo ainda não usado.
 - WebSearch para **confirmar que o fato da virada é verdadeiro** (datas, valores, nomes). Nada de lenda apresentada como fato; quando for "segundo ele contou", diga isso.
+- Se o vidIQ responder que está sem créditos, não chame mais nenhuma ferramenta paga dele: avise a pessoa em uma linha, siga só com WebSearch e marque a concorrência como estimativa.
 
 **Mistura das 10 ideias:** cerca de 5 gigantes globais conhecidas no Brasil (sempre com ângulo pouco explorado ou ligado ao Brasil), 3 marcas brasileiras de nostalgia e 2 do tipo "você não sabia que era brasileira" ou "você não sabe quem é o dono".
 
@@ -64,6 +65,7 @@ Peça para a pessoa escolher um número (ou combinar). **Pare aqui e espere.**
    - **Virada em ~75–80%:** a revelação principal.
    - **Desfecho e lição** em 20–30 s, mais o CTA ligado à história ("se você também já foi subestimado, deixa o like…") e um convite para o próximo vídeo. Nada de pedir inscrição no começo.
    - Frases curtas, números concretos, perguntas retóricas, reticências (…) para suspense, nenhum parágrafo só de transição.
+   - **Escreva números, anos e siglas por extenso** ("mil novecentos e setenta e um", "quatro bilhões", "três G"): a narradora lê certo e o alinhador conta as sílabas corretamente. Nos destaques, inclua essas palavras em `HL_YEL`.
 4. Guarde as palavras-chave para destacar: nomes e números em amarelo (`HL_YEL`), palavras de impacto em vermelho (`HL_RED`). Números já saem em amarelo sozinhos.
 5. Regras de conteúdo e monetização:
    - O roteiro é original e baseado em pesquisa, nunca uma cópia de outro vídeo.
@@ -86,7 +88,7 @@ Confira a duração (`ffprobe`). **Se ficar abaixo de 300 s**, escreva mais um p
 ## 4. Alinhamento e plano de tomadas
 
 1. `python3 D/kit/video.py alinhar narracao.wav roteiro.txt` gera `words.json` (palavra, início, fim) e imprime `palavra:tempo`. Use esses tempos para cortar.
-2. Escreva `projeto.py` a partir de `exemplo/projeto.py`:
+2. Escreva `projeto.py` a partir de `exemplo/projeto.py`, importando também as cenas extras (`from cenas import *` e `from cenas_extra import *`):
    - `NARRACAO`, `WORDS`, `HL_YEL`, `HL_RED`;
    - `IMPACTOS = [t, ...]`: palavras de choque (tremor, flash vermelho e estrondo), em média uma a cada 20–30 s;
    - `SHOTS = [Shot(a, b, cena(...), z=(z0, z1), c=((x0, y0), (x1, y1)), fx=..., zv=..., fy=..., impacto=False)]`, com tempos absolutos em segundos, contíguos, cobrindo de 0 até o fim da narração mais 0,5 s;
@@ -94,7 +96,10 @@ Confira a duração (`ffprobe`). **Se ficar abaixo de 300 s**, escreva mais um p
 3. **Ritmo (o que faz o canal funcionar):**
    - **Um corte a cada 2 a 3 s** (nunca mais de 4 s na mesma tomada). Para 6 min, são de 120 a 170 tomadas.
    - Dá para reaproveitar o mesmo cenário em tomadas seguidas, mudando câmera e personagem: crie a cena numa variável (`rua = vila(...)`) e use-a em 2 ou 3 `Shot` com `z`/`c` diferentes (plano aberto → close → outro lado). Cada `Shot` reinicia o tempo local, então os elementos "pop" entram de novo e o corte fica dinâmico.
-   - Não repita a mesma cena-modelo por mais de ~10 s seguidos; alterne entre cenário, dossiê, número/gráfico, apresentador, mapa, jornal, produto e versus.
+   - **Variedade de fundo (regra do canal):** nenhuma cena-modelo passa de **10% do tempo** do vídeo e a mesma cena-modelo não aparece em mais de **2 tomadas seguidas**. `numero`, `escritorio`, `dossie` e `apresentador` são as que mais cansam: use-as como tempero, não como base.
+   - **Pelo menos 1 cenário da própria história por ato** (a cozinha do restaurante, o tribunal do processo, a fábrica do produto, o banco onde tudo começou…). Se não existir no kit, escreva a cena nova no projeto; cenas próprias devem somar ~20–25% do vídeo.
+   - **Números dentro da cena** sempre que der: o valor da compra vira `cheque(...)`, ação e mercado viram `painel(...)`, demitidos viram `saida(contador=...)`. Quando usar `numero(...)`, troque o `fundo` conforme o sentido (verde = ganho, vinho = perda, dourado = posição/ranking, roxo = conceito).
+   - **Cor por época:** envolva as cenas com `tom(cena, 'sepia')` no passado distante (anos 60–90), `tom(cena, 'frio')` nas crises e quedas e `tom(cena, 'quente')` nos picos de sucesso. Isso muda o visual mesmo quando o cenário se repete.
    - Sempre tem algo se mexendo: a câmera anda (`z` sobe ou desce de 4 a 15%; `c` faz pan), o personagem troca de pose (`pers=[(0,'pose_pensando'), (1.2,'pose_chocado')]`), elementos entram com pop ou batida.
    - Corte nas palavras: o início de cada `Shot` coincide com o início de uma frase ou de uma palavra-chave em `words.json`.
    - A cada 40–60 s, uma tomada de `apresentador(...)` (rosto falando, com boca sincronizada à narração) com 1 a 3 cartões resumindo o ponto. É o "respiro" que segura a retenção.
@@ -116,13 +121,38 @@ Confira a duração (`ffprobe`). **Se ficar abaixo de 300 s**, escreva mais um p
 | `produto(objeto, nome, fundo)` | o produto em destaque; `objeto` também aceita `carro` |
 | `sede(nome, fabrica, noite, dinheiro)` | empresa grande hoje, cidade moderna, chuva de dinheiro |
 
+   Cenas extras (`kit/cenas_extra.py`):
+
+| Cena | Para quê |
+|---|---|
+| `lanchonete(nome, pers, triste, placa, interrog, chuva)` | loja/restaurante de rua com placa no telhado; `triste=True` = céu cinza, chuva e placa piscando |
+| `cozinha(texto, pers, pedido)` | cozinha de fast food: chapa com fumaça, fritadeira, tela de pedidos, drive-thru |
+| `sede_alerta(nome, texto, pers)` | sede com polícia/ambulância e luzes piscando (crise, demissões, escândalo) |
+| `saida(texto, contador, t_cont, pers)` | funcionários saindo do prédio com caixas; `contador` = número de demitidos subindo |
+| `banco70(texto, ano, placa, pers)` | escritório dos anos 70 no Rio: máquinas de escrever, telefone de disco, ventilador, Pão de Açúcar (use com `tom(..., 'sepia')`) |
+| `tribunal(texto, t_martelo, placas, carimbo, pers)` | processo, briga judicial, credores; martelo bate em `t_martelo` |
+| `painel(valor, legenda, tendencia, nome, linhas)` | telão da bolsa com cotações correndo e gráfico; valor gigante verde (sobe) ou vermelho (cai) |
+| `cheque(valor, para, nota, t_assina, carimbo, t_carimbo)` | compra, oferta, investimento: cheque gigante sendo assinado |
+| `esteira(tipo, texto, carimbo)` | fábrica com esteira de garrafas (`'ketchup'` ou `'cerveja'`), tanques e engrenagens |
+| `quadra(texto, dinheiro, pers)` | quadra de tênis/esporte do fundador; `dinheiro=True` = chuva de moedas |
+| `jatinho(carimbo, t_carimbo)` | luxo, jato da diretoria, corte de mordomias |
+| `frigobar(t_off, rotulo)` | corte de custos pequenos (frigobar desligado da tomada) |
+| `impressora(rotulos, t2)` | folha de papel virando + 2 etiquetas (regras, políticas, cortes) |
+| `trono(carimbo, t_carimbo, texto)` | "o rei" perdendo a coroa, liderança perdida |
+| `trio(carimbo, xis, texto)` | três produtos no balcão (hambúrguer, ketchup, cerveja); `xis=True` risca os três |
+| `destaque(objeto, nome, coroa, t_coroa, fundo, txt, carimbo)` | produto girando em destaque: `burger`, `ketchup`, `cerveja`, `cafe`, `livro`, `tenis` |
+| `tom(cena, estilo)` | filtro de época: `'sepia'`, `'frio'`, `'quente'` |
+
    Primitivas para cenas novas (`kit/engine.py`): `put_char`, `face_circle`, `face_big`, `text`, `pop_text`, `stamp`, `arrow`, `red_string`, `sparks`, `particles`, `rect`, `poly`, `smooth`, `lin`, `rad`, `obj_*`. Se a história pedir um cenário que não existe (fazenda, avião, loja, laboratório…), escreva uma cena nova no `projeto.py` no mesmo estilo: contorno preto de 4–7 px, gradientes suaves, camadas com `cam.layer(p)` para dar paralaxe, partículas, nada parado. Personagem: poses só com `put_char`/`char_track`. Nada de logotipo real.
-5. **Confira antes do render:** `python3 D/kit/video.py stills projeto.py <12 a 20 tempos espalhados>` e abra `stills/contato.jpg`. Faça o mesmo com `--vertical` nos trechos dos shorts. Corrija qualquer quadro vazio, parado, com texto cortado ou sobreposto, legenda cobrindo o rosto ou personagem cortado no vertical (ajuste `fx`; `zv=0.6` a `0.8` afasta a câmera só no vertical; `fy` move o centro vertical).
+5. **Confira a variedade:** `python3 D/kit/video.py folha projeto.py` gera `stills/folha.jpg` (um quadro de cada tomada) e imprime o tempo de tela de cada cena-modelo, com `ATENÇÃO` quando algo passa de 10% ou aparece 3 vezes seguidas. Abra a folha: se der para ver blocos do mesmo fundo, troque tomadas antes de renderizar (`variedade projeto.py` imprime só os números).
+6. **Confira antes do render:** `python3 D/kit/video.py stills projeto.py <12 a 20 tempos espalhados>` e abra `stills/contato.jpg`. Faça o mesmo com `--vertical` nos trechos dos shorts. Corrija qualquer quadro vazio, parado, com texto cortado ou sobreposto, legenda cobrindo o rosto ou personagem cortado no vertical (ajuste `fx`; `zv=0.6` a `0.8` afasta a câmera só no vertical; `fy` move o centro vertical).
 
 ## 5. Render do vídeo
 
 - O render faz cerca de 10 quadros/s com 2 núcleos (6 min ≈ 18 min). Rode em blocos de até 2 min de vídeo por chamada, cada uma em primeiro plano com timeout de 600000: `python3 D/kit/video.py render projeto.py --de 0 --ate 120`, depois `--de 120 --ate 240` e assim por diante. O comando pula quadros que já existem, então dá para retomar.
-- `python3 D/kit/video.py audio projeto.py` junta narração, música (`D/assets/musica/musica-fundo.mp3`, volume 0,22, mantida como está) e efeitos automáticos (whoosh/clique nos cortes, estrondo nos impactos). Para efeitos extras, adicione ao projeto `SFX = [(t, 'boom'|'whoosh'|'click'|'tick')]`.
+- `python3 D/kit/video.py audio projeto.py` junta narração, música e efeitos automáticos.
+  - **Música padrão do canal: "Sonho de Bilhões"** (`D/assets/musica/musica-fundo.mp3`, 5:29, instrumental gerada com IA na Flashloop da pessoa, volume 0,22). Não troque sem a pessoa pedir; um projeto pode apontar outra com `MUSICA = 'arquivo.mp3'`.
+  - **Efeitos:** a cada 4 cortes toca um "fiu" de ar curto e brilhante (`swish`), e 2 cortes depois um "pop" de bolha (`pop`); os outros cortes ficam em silêncio. Os impactos têm estrondo. Não use o `whoosh` antigo de ruído grave: a pessoa achou que soava como arrasto. Para efeitos extras, adicione ao projeto `SFX = [(t, 'boom'|'whoosh'|'pop'|'tick')]` (`whoosh` e `click` já tocam o som novo).
 - `python3 D/kit/video.py montar projeto.py` gera `video.mp4`. Assista a 3 ou 4 trechos (extraia quadros com ffmpeg) antes de seguir.
 
 ## 6. Shorts (3)

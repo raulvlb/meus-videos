@@ -462,3 +462,373 @@ def destaque(objeto='burger', nome='', coroa=None, t_coroa=None, fundo=(193, 39,
         particles(cv, T, 40, 13, (255, 240, 200), 160)
         char_track(cv, lt, track, pers_x, 1080, 640)
     return f
+
+
+# ================================================================== v2: cenas novas para variar o fundo
+def _trk(pers):
+    return pers if isinstance(pers, list) else ([(0.0, pers)] if pers else [])
+
+
+def tom(cena, estilo='sepia'):
+    """paleta por época: 'sepia' (anos 70/80), 'frio' (crise), 'quente' (sucesso)"""
+    cores = {'sepia': ((255, 226, 178), (120, 84, 40), 70), 'frio': ((200, 215, 240), (40, 60, 110), 50),
+             'quente': ((255, 240, 215), (200, 120, 40), 35)}
+    mul, cor, a = cores[estilo]
+
+    def f(cv, cam, lt, d, T):
+        cena(cv, cam, lt, d, T)
+        cam.layer(0.0)
+        R = skia.Rect.MakeLTRB(-600, -600, W + 600, H + 600)
+        p = skia.Paint(Color=skia.Color(*mul)); p.setBlendMode(skia.BlendMode.kMultiply); cv.drawRect(R, p)
+        p2 = skia.Paint(Color=skia.Color(*cor, a)); p2.setBlendMode(skia.BlendMode.kColor); cv.drawRect(R, p2)
+    f.__qualname__ = getattr(cena, '__qualname__', 'tom')
+    return f
+
+
+def cozinha(texto='', pers=None, pers_x=1600, pedido='PEDIDO #2010'):
+    """cozinha de fast food: chapa com carnes chiando, fritadeira, tela de pedidos, janela do drive-thru"""
+    track = _trk(pers)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.3)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P((236, 232, 222)))
+        for y in range(-300, 700, 70):
+            for x in range(-300, W + 300, 70):
+                rect(cv, x + (35 if (y // 70) % 2 else 0), y, x + 66 + (35 if (y // 70) % 2 else 0), y + 66, (246, 244, 238), 2)
+        # janela do drive-thru com carros passando
+        rect(cv, 1380, 150, 1840, 500, lin(0, 150, 0, 500, [(150, 200, 235), (210, 230, 240)]), 8)
+        cv.save(); cv.clipRect(skia.Rect.MakeLTRB(1384, 154, 1836, 496))
+        obj_carro(cv, 1300 + (T * 260) % 800, 430, 0.45, T, (193, 39, 45))
+        cv.restore()
+        text(cv, 'DRIVE-THRU', 1610, 135, TF_ANTON, 50, RED, stroke=6)
+        # tela de pedidos
+        rect(cv, 120, 220, 620, 500, (30, 34, 44), 8, 12)
+        text(cv, pedido, 370, 290, TF_ANTON, 44, YEL)
+        for k in range(4):
+            on = int(T * 2 + k) % 4 != 0
+            text(cv, ['1x WHOPPER', '2x BATATA', '1x DUPLO', '3x REFRI'][k], 160, 350 + k * 40, TF_TYPE, 32, (120, 230, 140) if on else (90, 110, 100), align='l')
+        cam.layer(0.7)
+        # coifa
+        fillstroke(cv, poly([(300, 300), (1300, 300), (1200, 430), (400, 430)]), lin(0, 300, 0, 430, [(200, 204, 212), (160, 164, 172)]), 6)
+        cam.layer(1.0)
+        # bancada / chapa
+        fillstroke(cv, poly([(-300, 640), (2300, 640), (2300, 1400), (-300, 1400)]), lin(0, 640, 0, 1080, [(150, 156, 166), (100, 104, 112)]), 6)
+        fillstroke(cv, poly([(380, 600), (1220, 600), (1260, 690), (340, 690)]), lin(0, 600, 0, 690, [(70, 70, 74), (40, 40, 44)]), 6)
+        for i in range(6):
+            x = 450 + (i % 3) * 230 + (60 if i >= 3 else 0)
+            y = 620 + (40 if i >= 3 else 0)
+            cv.drawOval(skia.Rect.MakeLTRB(x - 80, y - 22, x + 80, y + 22), P((100, 56, 34)))
+            cv.drawOval(skia.Rect.MakeLTRB(x - 80, y - 22, x + 80, y + 22), P(INK, stroke=4))
+            for k in range(3):
+                ph = (T * 0.8 + k / 3 + i * 0.17) % 1
+                cv.drawCircle(x - 30 + k * 30 + math.sin(ph * 7 + i) * 12, y - 40 - ph * 260, 12 + ph * 30, P((245, 245, 245), int(150 * (1 - ph)), blur=6))
+        # fritadeira
+        rect(cv, 1340, 560, 1700, 900, (180, 184, 192), 6, 10)
+        rect(cv, 1370, 590, 1670, 660, (230, 190, 70), 4, 6)
+        for k in range(10):
+            bx = 1385 + k * 28
+            rect(cv, bx, 560 - (k % 3) * 18 + math.sin(T * 8 + k) * 3, bx + 16, 640, (250, 210, 90), 3, 4)
+        cv.drawLine(1520, 520, 1520, 470, P(INK, stroke=10))
+        if texto:
+            pop_text(cv, texto, 960, 130, lt, 0.2, fit_size(texto, 1100, 100), WHITE, 12)
+        char_track(cv, lt, track, pers_x, 1070, 640)
+    return f
+
+
+def tribunal(texto='', t_martelo=1.0, placas=('PREJUÍZO', 'US$ 1?', 'INJUSTO'), carimbo=None, pers=None, pers_x=1650):
+    """tribunal: juiz, martelo batendo, franqueados com placas"""
+    track = _trk(pers)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.3)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, 0, 1080, [(120, 78, 48), (80, 50, 30)])))
+        for x in range(-300, W + 300, 140):
+            rect(cv, x + 10, -300, x + 130, 640, (134, 90, 56), 3)
+        # brasão
+        cv.drawCircle(1650, 200, 90, P((230, 190, 90))); cv.drawCircle(1650, 200, 90, P(INK, stroke=6))
+        cv.drawLine(1650, 140, 1650, 260, P(INK, stroke=6)); cv.drawLine(1580, 170, 1720, 170, P(INK, stroke=6))
+        for sx in (1585, 1715):
+            cv.drawArc(skia.Rect.MakeLTRB(sx - 30, 170, sx + 30, 220), 0, 180, False, P(INK, stroke=5))
+        cam.layer(0.7)
+        # bancada do juiz
+        fillstroke(cv, poly([(560, 380), (1360, 380), (1360, 640), (560, 640)]), lin(0, 380, 0, 640, [(150, 100, 60), (110, 72, 42)]), 7)
+        cv.drawCircle(960, 300, 70, P((60, 54, 50))); cv.drawCircle(960, 300, 70, P(INK, stroke=5))
+        fillstroke(cv, smooth([(860, 380), (870, 330), (960, 360), (1050, 330), (1060, 380)], True), (30, 30, 34), 5)
+        # martelo
+        hit = lt >= t_martelo
+        u = ease_out((lt - t_martelo) / 0.12) if hit else 0
+        ang = -40 + 40 * u if hit else -40 + math.sin(T * 3) * 4
+        cv.save(); cv.translate(1180, 370); cv.rotate(ang)
+        rect(cv, -10, -10, 150, 10, (110, 70, 40), 4, 4); rect(cv, 130, -34, 190, 34, (130, 84, 48), 5, 8)
+        cv.restore()
+        if hit:
+            sparks(cv, 1340, 380, lt, t_martelo, 14, c=YEL)
+        cam.layer(1.0)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, 760, W + 300, H + 300), P(shader=lin(0, 760, 0, 1080, [(96, 64, 40), (70, 46, 28)])))
+        for i, x in enumerate((240, 620, 1000, 1380)):
+            nod = math.sin(T * 3 + i) * 6
+            rect(cv, x - 80, 790 + nod, x + 80, 1100, (70 + i * 10, 76, 90), 5, 40)
+            cv.drawCircle(x, 740 + nod, 56, P((90, 80, 76))); cv.drawCircle(x, 740 + nod, 56, P(INK, stroke=5))
+            if i < len(placas):
+                py = 560 + nod + math.sin(T * 4 + i) * 10
+                cv.drawLine(x + 100, py + 60, x + 100, 820, P((110, 80, 50), stroke=10))
+                cv.save(); cv.translate(x + 100, py); cv.rotate(math.sin(T * 3 + i) * 4)
+                rect(cv, -130, -60, 130, 60, WHITE, 5, 6)
+                text(cv, placas[i], 0, 20, TF_ANTON, fit_size(placas[i], 230, 60), RED)
+                cv.restore()
+        if texto:
+            pop_text(cv, texto, 960, 1000 - 900, lt, 0.15, fit_size(texto, 1300, 90), WHITE, 10)
+        if carimbo:
+            stamp(cv, 960, 520, carimbo, lt, t_martelo + 0.05, size=120)
+        char_track(cv, lt, track, pers_x, 1070, 620)
+    return f
+
+
+def painel(valor='', legenda='', tendencia='sobe', t_valor=0.15, nome='', pers=None, pers_x=1650, linhas=('BKW +4,2%', 'MCD -0,8%', 'KHC +1,1%', 'BUD +2,3%')):
+    """pregão da bolsa: telão de LED com cotações, gráfico e um valor gigante"""
+    track = _trk(pers)
+    c = (60, 230, 110) if tendencia == 'sobe' else (240, 60, 60)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.2)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, 0, 1080, [(14, 18, 30), (34, 40, 60)])))
+        # telão
+        rect(cv, 80, 60, 1840, 700, (6, 8, 14), 10, 16)
+        for y in range(70, 700, 12):
+            cv.drawLine(90, y, 1830, y, P((30, 36, 50), 120, stroke=2))
+        # ticker
+        cv.save(); cv.clipRect(skia.Rect.MakeLTRB(90, 610, 1830, 690))
+        tick = '   '.join(linhas) + '   '
+        w = text_width(tick, 56, TF_TYPE)
+        x0 = 90 - (T * 220) % w
+        for k in range(3):
+            xx = x0 + k * w
+            for item in linhas:
+                up = '+' in item
+                ww = text(cv, item, xx, 670, TF_TYPE, 56, (60, 230, 110) if up else (240, 60, 60), align='l')
+                xx += ww + text_width('   ', 56, TF_TYPE)
+        cv.restore()
+        # gráfico no telão
+        r = random.Random(7)
+        k = ease_io(lt / max(0.6, d * 0.8))
+        pts = []
+        for i in range(int(30 * k) + 1):
+            x = 140 + i * 56
+            base = 560 - i * 12 if tendencia == 'sobe' else 200 + i * 12
+            pts.append((x, base + r.uniform(-40, 40)))
+        if len(pts) > 1:
+            cv.drawPath(poly(pts, False), P(c, 70, stroke=26, blur=10))
+            cv.drawPath(poly(pts, False), P(c, stroke=8))
+        if nome:
+            text(cv, nome, 140, 140, TF_ANTON, 64, WHITE, align='l')
+        if valor and lt >= t_valor:
+            q = ease_back((lt - t_valor) / 0.25)
+            s = fit_size(valor, 1500, 230) * q
+            text(cv, valor, 966, 448, TF_ANTON, s, c, a=90)
+            text(cv, valor, 960, 440, TF_ANTON, s, c, stroke=10, ink=(0, 0, 0))
+        if legenda:
+            pop_text(cv, legenda, 960, 560, lt, t_valor + 0.2, fit_size(legenda, 1300, 64), WHITE, 6)
+        cam.layer(1.0)
+        # operadores
+        for i in range(7):
+            x = 100 + i * 290
+            up = math.sin(T * 4 + i * 1.3)
+            rect(cv, x - 90, 860, x + 90, 1200, [(40, 50, 80), (60, 40, 40), (40, 60, 50)][i % 3], 5, 40)
+            cv.drawCircle(x, 810, 62, P((70, 60, 56))); cv.drawCircle(x, 810, 62, P(INK, stroke=5))
+            if i % 2 == 0:
+                cv.drawLine(x + 60, 880, x + 110, 760 - 40 * up, P((40, 50, 80), stroke=34))
+                rect(cv, x + 90, 690 - 40 * up, x + 160, 760 - 40 * up, WHITE, 4, 4)
+        char_track(cv, lt, track, pers_x, 1070, 620)
+    return f
+
+
+def banco70(texto='', ano='1971', pers=None, pers_x=1600, placa='CORRETORA GARANTIA'):
+    """escritório de corretora dos anos 70 no Rio: máquinas de escrever, telefone de disco, ventilador, Pão de Açúcar na janela"""
+    track = _trk(pers)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.15)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, 0, 700, [(140, 190, 220), (230, 220, 190)])))
+        # Pão de Açúcar e mar
+        fillstroke(cv, smooth([(900, 520), (1000, 330), (1080, 300), (1140, 380), (1180, 520)], True), (90, 120, 80), 5)
+        fillstroke(cv, smooth([(1180, 520), (1260, 400), (1330, 380), (1400, 520)], True), (100, 132, 88), 5)
+        cv.drawLine(1080, 300, 1330, 380, P(INK, stroke=3))
+        bx = 1080 + (1330 - 1080) * ((T * 0.15) % 1)
+        rect(cv, bx - 14, 300 + (bx - 1080) * 0.32, bx + 14, 330 + (bx - 1080) * 0.32, RED, 3)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, 520, W + 300, 700), P((90, 140, 180)))
+        cam.layer(0.5)
+        # parede com janela
+        wall = (204, 170, 120)
+        cv.save(); cv.clipRect(skia.Rect.MakeLTRB(860, 120, 1460, 560), skia.ClipOp.kDifference)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, 760), P(wall))
+        for x in range(-300, W + 300, 60):
+            cv.drawLine(x, -300, x, 760, P(shade(wall, -14), stroke=4))
+        cv.restore()
+        cv.drawRect(skia.Rect.MakeLTRB(860, 120, 1460, 560), P(INK, stroke=10))
+        cv.drawLine(1160, 120, 1160, 560, P(INK, stroke=8))
+        # calendário e placa
+        rect(cv, 200, 160, 420, 400, (246, 240, 226), 6, 6)
+        rect(cv, 200, 160, 420, 220, RED, 6, 6)
+        text(cv, ano, 310, 340, TF_ANTON, 110, INK)
+        rect(cv, 1540, 200, 1880, 300, (60, 44, 30), 6, 8)
+        text(cv, placa, 1710, 268, TF_ANTON, fit_size(placa, 300, 50), (240, 210, 140))
+        # ventilador de teto
+        cv.drawLine(960, -100, 960, 40, P(INK, stroke=8))
+        cv.save(); cv.translate(960, 50)
+        cv.scale(1, 0.25)
+        for k in range(3):
+            a = T * 600 + k * 120
+            cv.save(); cv.rotate(a); cv.drawOval(skia.Rect.MakeLTRB(20, -26, 300, 26), P((120, 84, 50))); cv.drawOval(skia.Rect.MakeLTRB(20, -26, 300, 26), P(INK, stroke=5)); cv.restore()
+        cv.restore()
+        cam.layer(0.9)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, 760, W + 300, H + 300), P(shader=lin(0, 760, 0, 1080, [(150, 110, 70), (110, 76, 46)])))
+        for i, x in enumerate((420, 1100)):
+            fillstroke(cv, poly([(x - 260, 700), (x + 260, 700), (x + 300, 790), (x - 300, 790)]), (120, 80, 48), 6)
+            rect(cv, x - 280, 790, x - 240, 1000, (90, 60, 36), 4); rect(cv, x + 240, 790, x + 280, 1000, (90, 60, 36), 4)
+            # máquina de escrever
+            fillstroke(cv, poly([(x - 140, 700), (x + 140, 700), (x + 110, 610), (x - 110, 610)]), (60, 70, 66), 5)
+            rect(cv, x - 120, 560, x + 120, 590, (40, 40, 40), 4, 10)
+            ph = (T * 1.4 + i * 0.5) % 1
+            rect(cv, x - 80, 470 - ph * 20, x + 80, 570, (250, 248, 240), 4)
+            for k in range(4):
+                cv.drawLine(x - 60, 500 + k * 16 - ph * 20, x - 60 + 120 * ((k * 3 + i) % 4 + 1) / 4, 500 + k * 16 - ph * 20, P((60, 60, 60), stroke=4))
+            for k in range(8):
+                kx = x - 105 + k * 30
+                hop = 4 if int(T * 12 + k * 3 + i) % 5 == 0 else 0
+                cv.drawCircle(kx, 670 + hop, 11, P((30, 30, 30))); cv.drawCircle(kx, 670 + hop, 11, P(INK, stroke=3))
+        # telefone de disco
+        fillstroke(cv, smooth([(700, 700), (705, 650), (760, 630), (820, 650), (825, 700)], True), (30, 30, 30), 5)
+        cv.drawCircle(762, 668, 22, P((220, 220, 220)))
+        if texto:
+            pop_text(cv, texto, 960, 1000 - 880, lt, 0.2, fit_size(texto, 1200, 100), WHITE, 12)
+        char_track(cv, lt, track, pers_x, 1070, 660)
+    return f
+
+
+def esteira(tipo='ketchup', texto='', pers=None, pers_x=1650, carimbo=None, t_carimbo=1.0):
+    """fábrica: esteira levando garrafas (ketchup ou cerveja), tanques e engrenagens"""
+    track = _trk(pers)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.3)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, 0, 1080, [(70, 80, 96), (40, 46, 58)])))
+        for i, x in enumerate((140, 520, 1500)):
+            fillstroke(cv, smooth([(x, 620), (x, 220), (x + 40, 160), (x + 180, 160), (x + 220, 220), (x + 220, 620)], True),
+                       lin(x, 0, x + 220, 0, [(190, 196, 206), (130, 136, 148)]), 6)
+            rect(cv, x + 40, 300, x + 180, 340, RED if tipo == 'ketchup' else (214, 150, 40), 4)
+        cv.drawPath(smooth([(360, 250), (440, 250), (440, 120), (1640, 120), (1640, 160)]), P((150, 156, 168), stroke=30))
+        for gx, gy, rr, sp in ((900, 300, 90, 1), (1060, 380, 60, -1.5)):
+            cv.save(); cv.translate(gx, gy); cv.rotate(T * 60 * sp)
+            for k in range(10):
+                cv.rotate(36); rect(cv, -16, -rr - 22, 16, -rr + 4, (160, 166, 176), 4)
+            cv.drawCircle(0, 0, rr, P((170, 176, 186))); cv.drawCircle(0, 0, rr, P(INK, stroke=6)); cv.drawCircle(0, 0, rr * 0.3, P(INK))
+            cv.restore()
+        cam.layer(1.0)
+        rect(cv, -300, 820, W + 300, 880, (50, 52, 58), 6)
+        for k in range(-2, 40):
+            x = (k * 70 - T * 180) % 2700 - 400
+            cv.drawCircle(x, 850, 22, P((110, 114, 122))); cv.drawCircle(x, 850, 22, P(INK, stroke=4))
+        for k in range(-1, 9):
+            x = (k * 280 + T * 180) % 2800 - 400
+            if tipo == 'ketchup':
+                obj_ketchup(cv, x, 640, 0.6)
+            else:
+                obj_cerveja(cv, x, 640, 0.6, txt='')
+        cv.drawRect(skia.Rect.MakeLTRB(-300, 880, W + 300, H + 300), P((34, 36, 42)))
+        if texto:
+            pop_text(cv, texto, 960, 1000 - 880, lt, 0.2, fit_size(texto, 1300, 110), WHITE, 12)
+        if carimbo:
+            stamp(cv, 960, 480, carimbo, lt, t_carimbo, size=140)
+        char_track(cv, lt, track, pers_x, 1070, 620)
+    return f
+
+
+def cheque(valor='US$ 4.000.000.000', para='BURGER KING', t_assina=0.6, carimbo='APROVADO', t_carimbo=None, nota=''):
+    """cheque gigante sobre a mesa sendo assinado"""
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.4)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, W, H, [(110, 72, 44), (70, 44, 26)])))
+        r = random.Random(2)
+        for k in range(30):
+            y = r.uniform(-200, 1300)
+            cv.drawPath(smooth([(-300, y), (600, y + r.uniform(-30, 30)), (1300, y + r.uniform(-30, 30)), (2300, y)]), P((90, 58, 34), 150, stroke=3))
+        # notas espalhadas
+        for k in range(6):
+            cv.save(); cv.translate(r.uniform(-100, 2000), r.uniform(-50, 1100)); cv.rotate(r.uniform(-40, 40))
+            rect(cv, -120, -60, 120, 60, (120, 180, 120), 4, 6); text(cv, '$', 0, 22, TF_ANTON, 60, (40, 100, 40)); cv.restore()
+        cam.layer(1.0)
+        p = ease_back(lt / 0.3)
+        cv.save(); cv.translate(960, 520); cv.rotate(-4); cv.scale(p, p)
+        pg = poly([(-780, -300), (780, -300), (780, 300), (-780, 300)])
+        drop(cv, pg, 16, 140)
+        cv.drawPath(pg, P(shader=lin(0, -300, 0, 300, [(230, 246, 232), (196, 226, 204)])))
+        for k in range(10):
+            cv.drawLine(-780, -300 + k * 60, 780, -300 + k * 60, P((170, 210, 180), 120, stroke=2))
+        cv.drawPath(pg, P(INK, stroke=7))
+        text(cv, 'BANCO 3G', -740, -220, TF_ANTON, 60, (30, 90, 60), align='l')
+        text(cv, 'PAGUE A:', -740, -100, TF_TYPE, 40, INK, align='l')
+        text(cv, para, -480, -100, TF_ANTON, 64, INK, align='l')
+        cv.drawLine(-480, -80, 400, -80, P(INK, stroke=3))
+        rect(cv, -740, -40, 740, 90, WHITE, 5, 10)
+        text(cv, valor, 0, 55, TF_ANTON, fit_size(valor, 1400, 110), (30, 90, 60))
+        if nota:
+            text(cv, nota, -740, 180, TF_TYPE, 36, INK, align='l')
+        cv.drawLine(150, 230, 700, 230, P(INK, stroke=3))
+        k = clamp((lt - t_assina) / 0.9)
+        if k > 0:
+            pts = [(160 + i * 9, 200 + math.sin(i * 0.7) * 30 * (1 if i % 7 else -1) + math.cos(i * 0.31) * 12) for i in range(int(60 * k) + 1)]
+            if len(pts) > 1:
+                cv.drawPath(smooth(pts), P((20, 40, 120), stroke=6))
+            if k < 1:
+                px, py = pts[-1]
+                cv.save(); cv.translate(px, py); cv.rotate(35)
+                rect(cv, -10, -200, 10, 0, (30, 30, 30), 3, 6); cv.drawPath(poly([(-10, 0), (10, 0), (0, 30)]), P((200, 170, 60)))
+                cv.restore()
+        cv.restore()
+        if carimbo:
+            stamp(cv, 1350, 300, carimbo, lt, t_carimbo if t_carimbo is not None else t_assina + 1.0, c=GREEN, size=100)
+    return f
+
+
+def saida(texto='', contador=None, t_cont=0.3, pers=None, pers_x=1650):
+    """porta do prédio: funcionários saindo com caixas de papelão; contador sobe"""
+    track = _trk(pers)
+
+    def f(cv, cam, lt, d, T):
+        cam.layer(0.2)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, -300, W + 300, H + 300), P(shader=lin(0, 0, 0, 800, [(150, 170, 200), (220, 226, 232)])))
+        cam.layer(0.6)
+        fillstroke(cv, poly([(300, 80), (1620, 80), (1620, 780), (300, 780)]), lin(300, 0, 1620, 0, [(214, 210, 200), (180, 176, 166)]), 7)
+        for y in range(120, 460, 110):
+            for x in range(340, 1580, 130):
+                rect(cv, x, y, x + 90, y + 80, (110, 140, 170), 4)
+        rect(cv, 760, 500, 1160, 780, (60, 80, 100), 6)
+        cv.drawLine(960, 500, 960, 780, P(INK, stroke=6))
+        rect(cv, 700, 440, 1220, 500, (246, 238, 216), 5, 10)
+        text(cv, 'SEDE · MIAMI', 960, 485, TF_ANTON, 46, INK)
+        cam.layer(1.0)
+        cv.drawRect(skia.Rect.MakeLTRB(-300, 780, W + 300, H + 300), P(shader=lin(0, 780, 0, 1080, [(170, 170, 170), (130, 130, 132)])))
+        for i in range(9):
+            ph = (T * 0.22 + i / 9) % 1
+            side = -1 if i % 2 else 1
+            x = 960 + side * ph * 1300
+            s = 0.8 + ph * 0.7
+            y = 800 + ph * 230
+            bob = abs(math.sin(T * 7 + i)) * 8
+            cv.save(); cv.translate(x, y - bob); cv.scale(s, s)
+            rect(cv, -45, -170, 45, 0, [(80, 90, 120), (120, 80, 70), (70, 110, 90)][i % 3], 4, 24)
+            cv.drawCircle(0, -205, 34, P((236, 214, 190))); cv.drawCircle(0, -205, 34, P(INK, stroke=4))
+            cv.drawCircle(side * 12, -200, 4, P(INK))
+            fillstroke(cv, poly([(-60, -140), (60, -140), (60, -60), (-60, -60)]), (200, 160, 110), 4)
+            cv.drawLine(-60, -120, 60, -120, P((150, 110, 70), stroke=4))
+            cv.restore()
+        if contador is not None and lt >= t_cont:
+            v = int(contador * ease_out((lt - t_cont) / 1.2))
+            q = ease_back((lt - t_cont) / 0.25)
+            rect(cv, 60, 60, 60 + 520 * q, 220, INK, 0, 20)
+            if q > 0.6:
+                text(cv, f'+{v}', 320, 185, TF_ANTON, 130, YEL)
+        if texto:
+            pop_text(cv, texto, 1300, 170, lt, 0.4, fit_size(texto, 900, 80), WHITE, 10)
+        char_track(cv, lt, track, pers_x, 1070, 620)
+    return f

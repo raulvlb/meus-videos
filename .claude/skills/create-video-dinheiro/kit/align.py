@@ -49,7 +49,7 @@ for k in range(1, m + 1):
     a, b = SEG[k - 1]; d = max(b - a, 0.05)
     for j in range(1, n + 1):
         best, bi = INF, 0
-        for i in range(k - 1, j):
+        for i in range(max(k - 1, j - 40), j):
             if dp[k - 1][i] == INF:
                 continue
             c = dp[k - 1][i] + ((pre[j] - pre[i]) * rate - d) ** 2 / d + pen(j) + \

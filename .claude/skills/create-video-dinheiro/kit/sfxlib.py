@@ -69,3 +69,33 @@ def alarm(a, b, f=660, g=0.06):
 def save(path='sfx.wav'):
     out = np.tanh(_S['out'] * 1.2) * 0.8
     sf.write(path, np.stack([out, out], 1).astype(np.float32), SR)
+
+
+# ------------------------------------------------------------ v2: transições mais limpas
+def _svf_bp(x, fc, q=1.6):
+    """filtro passa-faixa de estado variável com frequência central variando no tempo (fc: array)"""
+    y = np.zeros_like(x); lp = bp = 0.0; damp = 1.0 / q
+    f = 2 * np.sin(np.pi * np.clip(fc, 20, SR / 6) / SR)
+    for i in range(len(x)):
+        hp = x[i] - lp - damp * bp
+        bp += f[i] * hp
+        lp += f[i] * bp
+        y[i] = bp
+    return y
+
+
+def swish(at, dur=0.32, g=0.16, f0=700, f1=5200):
+    """'fiu' de ar, curto e brilhante (sobe de f0 a f1); substitui o whoosh abafado"""
+    n = int(dur * SR); tt = np.arange(n) / SR; u = tt / dur
+    fc = f0 * (f1 / f0) ** (u ** 0.8)
+    s = _svf_bp(noise(n), fc, 2.2)
+    e = np.minimum(1, u / 0.35) ** 2 * np.exp(-np.maximum(0, u - 0.35) * 7)
+    s = s * e
+    add(at, s / (np.abs(s).max() + 1e-9) * g)
+
+
+def pop(at, g=0.16, f0=950, f1=320):
+    """'pop' de bolha para elementos entrando na tela; substitui o click de ruído"""
+    n = int(0.09 * SR); tt = np.arange(n) / SR
+    f = f1 + (f0 - f1) * np.exp(-tt * 55)
+    add(at, np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.001, 0.035) * g)

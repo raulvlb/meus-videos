@@ -3,6 +3,8 @@
   python3 KIT/video.py juntar narracao.wav parte1.wav parte2.wav  -> narração única (0,25 s entre partes)
   python3 KIT/video.py alinhar narracao.wav roteiro.txt        -> words.json, clips.json
   python3 KIT/video.py stills projeto.py 1.0 5.2 9.8 [--vertical] -> stills/contato.jpg
+  python3 KIT/video.py variedade projeto.py                      -> % de tela de cada cena-modelo + alertas de repetição
+  python3 KIT/video.py folha projeto.py [--vertical]             -> stills/folha.jpg (um quadro de cada tomada)
   python3 KIT/video.py render projeto.py [--de S] [--ate S] [--vertical] [--saida frames]
   python3 KIT/video.py audio projeto.py                          -> audio_final.wav (narração + música + efeitos)
   python3 KIT/video.py montar projeto.py [--saida video.mp4]
@@ -107,8 +109,66 @@ def render_range(t0, t1, outdir, vertical=False, short=None, workers=None):
     return i0, i1
 
 
+LIMITE_CENA = 0.10     # nenhuma cena-modelo acima de 10% do tempo
+LIMITE_SEGUIDAS = 2    # no máximo 2 tomadas seguidas da mesma cena-modelo
+
+
+def _nome_cena(cena):
+    return getattr(cena, '__qualname__', 'cena').split('.')[0]
+
+
+def variedade(mostrar=True):
+    """tempo de tela por cena-modelo; devolve a lista de alertas"""
+    from collections import Counter
+    tot = sum(s.b - s.a for s in VID.shots) or 1
+    tempo, n = Counter(), Counter()
+    for s in VID.shots:
+        k = _nome_cena(s.cena); tempo[k] += s.b - s.a; n[k] += 1
+    alertas = [f'{k} ocupa {100 * v / tot:.0f}% do vídeo (máx. {100 * LIMITE_CENA:.0f}%)' for k, v in tempo.items() if v / tot > LIMITE_CENA]
+    prev, seg = None, 0
+    for s in VID.shots:
+        k = _nome_cena(s.cena); seg = seg + 1 if k == prev else 1; prev = k
+        if seg == LIMITE_SEGUIDAS + 1:
+            alertas.append(f'{k}: {seg} tomadas seguidas em {s.a:.1f}s')
+    if mostrar:
+        print(f'{len(VID.shots)} tomadas, {len(tempo)} cenas-modelo diferentes')
+        for k, v in tempo.most_common():
+            print(f'  {k:16s}{n[k]:4d} tomadas {100 * v / tot:5.1f}%')
+        for al in alertas:
+            print('  ATENÇÃO:', al)
+        if not alertas:
+            print('  variedade ok')
+    return alertas
+
+
+def cmd_variedade(a):
+    load(a.projeto)
+    variedade()
+
+
+def cmd_folha(a):
+    from PIL import Image, ImageDraw
+    load(a.projeto)
+    os.makedirs('stills', exist_ok=True)
+    tw, th = (180, 320) if a.vertical else (320, 180)
+    cols = 16 if a.vertical else 12
+    rows = math.ceil(len(VID.shots) / cols)
+    sheet = Image.new('RGB', (tw * cols, th * rows), 'white')
+    for k, s in enumerate(VID.shots):
+        t = s.a + min(1.3, (s.b - s.a) * 0.6)
+        im = VID.frame(t, vertical=a.vertical, captions=False).resize((tw, th))
+        d = ImageDraw.Draw(im); d.rectangle([0, 0, 64, 18], fill='black')
+        d.text((3, 3), f'{int(s.a // 60)}:{int(s.a % 60):02d}', fill='white')
+        sheet.paste(im, ((k % cols) * tw, (k // cols) * th))
+    sheet.save('stills/folha.jpg', quality=85)
+    print('stills/folha.jpg')
+    variedade()
+
+
 def cmd_render(a):
     load(a.projeto)
+    if a.de == 0:
+        variedade()
     t1 = a.ate if a.ate is not None else VID.dur
     render_range(a.de, t1, a.saida or ('frames_v' if a.vertical else 'frames'), a.vertical)
 
@@ -143,19 +203,19 @@ def make_sfx(dur, out='sfx.wav'):
             continue
         if s.impacto:
             S.boom(s.a, 90, 35, 1.0, 0.5)
-        elif k % 2 == 0:
-            S.whoosh(max(0, s.a - 0.15), 0.45, 0.22)
-        else:
-            S.click(s.a, 0.15)
+        elif k % 4 == 0:
+            S.swish(max(0, s.a - 0.2), 0.32, 0.16)
+        elif k % 4 == 2:
+            S.pop(s.a + 0.05, 0.14)
     for t in PROJ.get('IMPACTOS', ()):
         S.boom(t, 100, 38, 0.9, 0.55)
     for t, kind in PROJ.get('SFX', []):
         if kind == 'boom':
             S.boom(t, 110, 40, 0.8, 0.55)
         elif kind == 'whoosh':
-            S.whoosh(t, 0.5, 0.3)
-        elif kind == 'click':
-            S.click(t, 0.25)
+            S.swish(t, 0.32, 0.2)
+        elif kind in ('click', 'pop'):
+            S.pop(t, 0.18)
         elif kind == 'tick':
             S.tick(t, 0.3)
     S.save(out)
@@ -267,6 +327,8 @@ def main():
     p = sp.add_parser('render'); p.add_argument('projeto'); p.add_argument('--de', type=float, default=0.0); p.add_argument('--ate', type=float)
     p.add_argument('--vertical', action='store_true'); p.add_argument('--saida')
     p = sp.add_parser('audio'); p.add_argument('projeto')
+    p = sp.add_parser('variedade'); p.add_argument('projeto')
+    p = sp.add_parser('folha'); p.add_argument('projeto'); p.add_argument('--vertical', action='store_true')
     p = sp.add_parser('montar'); p.add_argument('projeto'); p.add_argument('--saida')
     p = sp.add_parser('short'); p.add_argument('projeto'); p.add_argument('n', type=int)
     p = sp.add_parser('thumb'); p.add_argument('projeto'); p.add_argument('--t', type=float, required=True); p.add_argument('--pose', default='pose_chocado')
@@ -274,7 +336,7 @@ def main():
     p.add_argument('--saida'); p.add_argument('--seta', action='store_true')
     a = ap.parse_args()
     {'setup': cmd_setup, 'juntar': cmd_juntar, 'alinhar': cmd_alinhar, 'stills': cmd_stills, 'render': cmd_render, 'audio': cmd_audio,
-     'montar': cmd_montar, 'short': cmd_short, 'thumb': cmd_thumb}[a.cmd](a)
+     'montar': cmd_montar, 'short': cmd_short, 'thumb': cmd_thumb, 'variedade': cmd_variedade, 'folha': cmd_folha}[a.cmd](a)
 
 
 if __name__ == '__main__':

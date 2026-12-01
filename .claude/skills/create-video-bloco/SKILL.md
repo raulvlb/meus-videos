@@ -49,7 +49,7 @@ Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o con
 
 **Thumbnails (vertical e horizontal):**
 - Cores vivas com acentos quentes (sem deixar a imagem inteira laranja), alto contraste, personagem em close com expressão extrema.
-- **Título da thumbnail: um gancho forte de no máximo 4 palavras** (ex.: "NÃO ABRA ESSA PORTA").
+- **Título da thumbnail: um gancho forte de no máximo 4 palavras**, com o objeto ou lugar concreto (ex.: "NÃO ABRA ESSA PORTA").
 - **A palavra mais forte fica em outra cor (amarelo ou vermelho) e com fonte bem maior** que as demais (cerca de 1,5×); as outras em branco. Todas com contorno preto grosso.
 - Nunca revele o plot twist na thumbnail.
 
@@ -226,7 +226,7 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
 
 ### 7. Thumbnail, título e descrição
 - Faça duas thumbnails, **vertical 1080×1920** (capa do Short) e **horizontal 1280×720**, com os personagens do vídeo em close e expressão extrema (`eyes='wide'`, `mouth='scream'`, `tears`). Mostre o elemento de curiosidade perto deles (a ameaça, a flor, o botão, o objeto proibido), de 2 a 4 palavras grandes com `stroke_text` (branco + amarelo) e um elemento de tensão ou humor (cronômetro vermelho, placa). Se o gênero for terror, use contraluz forte. Não revele o plot twist. Modelo: `examples/museu_thumb.py`. Olhe o resultado antes de entregar.
-- Título: 3 opções e uma recomendada, com até cerca de 60 caracteres e o lugar ou objeto concreto no título. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox.
+- Título: 3 opções e uma recomendada, com até cerca de 60 caracteres e o lugar ou objeto concreto no título. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox #shorts.
 - Descrição: o gancho em uma frase, uma pergunta para comentários ("Você voltaria por ela? 👇"), a piada do like repetida, um pedido de inscrição e de 6 a 8 hashtags (#roblox #historiaroblox #shorts #robloxbrasil mais as do gênero: #terror, #comedia, #misterio …).
 
 ### 8. Entrega
@@ -237,9 +237,20 @@ Envie o vídeo (já com a música de fundo) e as duas thumbnails com SendUserFil
 
 Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final, e o entrega no repositório. Nunca pergunte nada e nunca pare esperando resposta. Quando houver dúvida, decida pelo que mais favorece retenção e registre a decisão no `info.md` do vídeo.
 
+Os **PADRÕES DO CANAL** no início deste arquivo são a fonte única das regras de conteúdo (duração, tema, mistério, final em loop, visual, thumbnail, narração). Se uma etapa de produção falhar sem conserto, registre o erro em `videos/ERROS.md`, faça commit/push desse arquivo e encerre.
+
+**Divisão de modelos (rotina híbrida).** A rotina roda num modelo mais econômico (Sonnet). A parte criativa — ideia, roteiro, título, texto da thumbnail e descrição (R2 + R3) — é feita por um **subagente no Opus**, porque é ela que define a retenção. Todo o resto (narração, código 3D, render, áudio, entrega, envio) fica com o agente principal.
+
 ### R1. Histórico e gênero (substitui a etapa 1)
 1. Leia `videos/historico.md` na raiz do repositório (crie com um cabeçalho se não existir). Cada linha registra: data, slug, gênero, título, gancho e plot twist.
 2. Gire os gêneros nesta ordem, pegando o seguinte ao do último vídeo: **Terror/suspense → Comédia absurda → Mistério → Aventura/ação → Terror/suspense → Drama com reviravolta**. Sem histórico, comece por Terror/suspense.
+
+### R2–R3 pelo subagente Opus
+Depois do R1, chame a ferramenta **Agent** com `model: "opus"`, `subagent_type: "general-purpose"` e `run_in_background: false`, com um prompt que contenha: o gênero escolhido no R1, o caminho desta skill e esta instrução:
+
+> Você é o roteirista do canal Histórias em Bloco. Leia, nesta ordem: a seção PADRÕES DO CANAL, a ETAPA 2, a ETAPA 3 e as seções R2 e R3 de `<caminho>/SKILL.md`; `<pasta da skill>/references/exemplo-espirro.md`; e `videos/historico.md`. Para o gênero **<gênero>**, faça o R2 e o R3. Escolha um slug curto e crie `~/bloco/<slug>/` com: `roteiro.txt` (um parágrafo por clipe, sem marcas de colchete) e `plano.md` (elenco visual, escada de engajamento, plano de cenas, molde (a) ou (b), gancho, plot twist, o `style` da narração conforme R4, título recomendado do YouTube + 2 alternativas conforme ETAPA 4 passo 7 terminando com #roblox #shorts, texto da thumbnail de até 4 palavras com a palavra mais forte marcada, descrição pronta e uma linha `Tags:` com até 30 tags). Não gere narração, não escreva código, não rode git. Responda só com o slug e o título recomendado.
+
+Quando o subagente terminar, confira que `roteiro.txt` respeita os limites (7 a 9 parágrafos, 150 a 240 palavras) — se não, ajuste você mesmo com o mínimo de mudança — e siga para o R4 usando `plano.md` como base do vídeo, das thumbnails e do `info.md`. Se a ferramenta Agent não estiver disponível ou o subagente falhar, faça o R2 e o R3 você mesmo e anote no `info.md` "roteiro sem subagente Opus".
 
 ### R2. Ideia (substitui a etapa 2)
 Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico** e as que não seguem os moldes (a) ou (b) dos PADRÕES DO CANAL, e escolha a de lugar/objeto mais concreto, gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.

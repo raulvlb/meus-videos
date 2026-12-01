@@ -27,3 +27,4 @@ Deixa o like pros corvinhos… e segue o canal antes que eles peguem o seu lanch
 - **Thumbnail:** "NUNCA ALIMENTE O / ESPANTALHO" (ESPANTALHO em amarelo, ~1,55× maior), menino assustado com o sanduíche e o espantalho de olhos de botão brilhando atrás — sem revelar os corvos.
 - **Paleta:** dia ensolarado de fazenda com céu azul e horizonte pêssego, milharal verde com espigas amarelas, celeiro vermelho, fim de tarde lilás/âmbar; noite azul com luz âmbar do abajur; acentos: boné e fita do chapéu vermelhos, remendos vermelho/amarelo.
 - **Técnica:** three.js toon; legendas por alinhamento de pausas (aproximadas). Render ~0,65 s/quadro em 2 processos.
+- **YouTube:** Enviado ao YouTube como privado em 01/12/2026 08:18 (Brasília) — https://www.youtube.com/watch?v=muE69PHEizY (postId `d7603d5e-f80b-42cf-b694-791d5c060ef3`, categoria 24). Thumbnail vertical aplicada pelo vidIQ (5 créditos).

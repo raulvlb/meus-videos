@@ -27,3 +27,4 @@ Deixa o like pro velhinho… e segue o canal antes que esse ônibus pare pra voc
 - **Thumbnail:** "NÃO ENTRE NESSE / ÔNIBUS" (ÔNIBUS em amarelo, ~1,55× maior), menino gritando no corredor com os sósias encarando ao fundo — sem revelar o twist.
 - **Paleta:** luz de fim de tarde âmbar pelas janelas, interior creme com bancos verde-azulados (contraste frio) e paredes baixas vermelhas; acentos: ônibus vermelho, mochila laranja, letreiro VOLTA laranja, barras amarelas; anoitecer lilás na cena do empurrão.
 - **Técnica:** three.js toon; legendas por alinhamento de pausas (aproximadas). Render ~0,55 s/quadro em 2 processos.
+- **YouTube:** NÃO enviado — limite de 3 envios grátis/dia do vidIQ já usado hoje (zera às 05:00 de Brasília de 01/12). Rascunho privado salvo no vidIQ (postId `5caa7317-2475-4653-85e2-c89bfb8c94a0`); publicar depois do reset ou subir manualmente como privado. Thumbnail não aplicada.

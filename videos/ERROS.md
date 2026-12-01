@@ -45,3 +45,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ; o vidIQ não publica sozinho quando o limite zera.
 - **Para resolver:** depois das 05:00 de Brasília, publicar esse rascunho (`vidiq_social_post_publish` com o postId acima) ou subir o `vizinho-rouba-cachorro.mp4` manualmente no YouTube Studio como privado, com título, descrição, tags e `thumb-vertical.jpg` do `info.md`. Thumbnail não aplicada (o vidIQ também estava sem créditos).
 - **Sugestão:** com o plano grátis do vidIQ (3 envios/dia), 4 rotinas por dia sempre deixam uma de fora; vale reduzir para 3 execuções diárias ou fazer o upgrade do vidIQ.
+
+## 2026-11-30 — Peguei o ÔNIBUS ERRADO… e todos tinham a minha cara 🚌😱 (slug: onibus-errado)
+
+- **Etapa:** envio privado ao YouTube (etapa 6). O vídeo foi produzido e está no repositório (`videos/2026-11-30-2149-onibus-errado/`).
+- O MP4 foi importado no vidIQ pelo link raw (uploadId `3895f8c6-4956-4737-a1c9-5f51d59a7eba`) e o rascunho foi criado como **privado** (postId `5caa7317-2475-4653-85e2-c89bfb8c94a0`, publicationId `c99dea50-d8cf-43de-a79c-c30070721fb0`), mas `vidiq_social_post_publish` recusou: **os 3 envios grátis ao YouTube de hoje já foram usados**. O limite zera às 05:00 de Brasília de 01/12/2026 (08:00 UTC).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (o vidIQ não publica sozinho no reset). Thumbnail não aplicada (depende do vídeo existir no YouTube).
+- **Para resolver:** depois das 05:00 de Brasília, publicar esse rascunho (`vidiq_social_post_publish` com o postId acima) — junto com o rascunho pendente de `vizinho-rouba-cachorro`, isso usa 2 dos 3 envios de 01/12 — ou subir o `onibus-errado.mp4` manualmente no Studio como privado, com título, descrição, tags e `thumb-vertical.jpg` do `info.md`.
+- **Sugestão:** com 4–5 rotinas por dia e 3 envios grátis no vidIQ, os vídeos da noite sempre ficam de fora; vale reduzir as execuções ou fazer o upgrade do vidIQ.

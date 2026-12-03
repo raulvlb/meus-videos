@@ -53,3 +53,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (o vidIQ não publica sozinho no reset). Thumbnail não aplicada (depende do vídeo existir no YouTube).
 - **Para resolver:** depois das 05:00 de Brasília, publicar esse rascunho (`vidiq_social_post_publish` com o postId acima) — junto com o rascunho pendente de `vizinho-rouba-cachorro`, isso usa 2 dos 3 envios de 01/12 — ou subir o `onibus-errado.mp4` manualmente no Studio como privado, com título, descrição, tags e `thumb-vertical.jpg` do `info.md`.
 - **Sugestão:** com 4–5 rotinas por dia e 3 envios grátis no vidIQ, os vídeos da noite sempre ficam de fora; vale reduzir as execuções ou fazer o upgrade do vidIQ.
+
+## 2026-12-03 — Minha mãe lê o MESMO livro… e a história sempre muda 📖😱 (slug: o-livro-da-mamae)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-03-1909-o-livro-da-mamae/`, 84,9 s).
+- O MP4 foi importado no vidIQ pelo link raw (uploadId `369a973b-0945-4ce7-a445-2c45d6bf6438`) e o rascunho foi criado como **privado** (postId `bee46b37-95fe-4921-a4f1-df4e9fc458c2`, publicationId `3ef57c00-6685-47f2-aa03-be43f81b8760`, revisão `f7be107d`), mas `vidiq_social_post_publish` recusou: **os 3 envios grátis ao YouTube de hoje já foram usados**. O limite zera à meia-noite do Pacífico (2026-12-04 08:00 UTC, 05:00 de Brasília).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (ele não publica sozinho no reset). Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 04/12, publicar o rascunho (`vidiq_social_post_publish` com o postId acima) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado com título, descrição e tags do `info.md`.
+- **Sugestão:** com o plano grátis (3 envios/dia), rotinas extras no mesmo dia sempre ficam sem envio; vale reduzir as execuções ou fazer upgrade do vidIQ.

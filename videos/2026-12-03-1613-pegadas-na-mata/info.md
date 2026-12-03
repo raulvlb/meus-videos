@@ -22,3 +22,5 @@ Se inscreve no Histórias em Bloco pra mais histórias de Roblox com final que n
 #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #historiadeterror #folclore
 
 **Tags:** roblox, roblox shorts, história roblox, historia de roblox, roblox brasil, roblox terror, terror roblox, história de terror, historia de terror curta, terror, suspense, shorts, shorts terror, pegadas, pegadas na mata, pés virados pra trás, curupira, folclore brasileiro, lenda brasileira, mata, sítio do vovô, tênis ao contrário, plot twist, história com plot twist, animação roblox, roblox animação, histórias em bloco, historia assustadora, conto de terror, terror infantil
+
+**YouTube:** Enviado como privado em 03/12/2026 (~13h30 Brasília) — https://www.youtube.com/watch?v=ALroRmxffjY — thumbnail vertical aplicada via vidIQ (5 créditos). Os 3 envios grátis do dia no vidIQ foram usados (zera às 05h de Brasília).

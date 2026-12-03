@@ -24,3 +24,5 @@ Deixa o seu like antes que o Bolota suba em você… e se inscreve no canal ante
 
 #roblox #historiaroblox #shorts #robloxbrasil #misterio #elevador #amigoimaginario #historiasembloco
 ```
+
+**YouTube:** Enviado como privado em 03/12/2026 (Brasília) — https://www.youtube.com/watch?v=k2IMSUpsTQ0 · thumbnail vertical aplicada (5 créditos vidIQ). Restam 2 envios grátis hoje no vidIQ.

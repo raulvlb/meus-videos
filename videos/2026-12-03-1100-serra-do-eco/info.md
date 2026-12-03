@@ -22,3 +22,5 @@ Deixa o seu like antes que alguém grite o seu nome… e se inscreve no canal an
 ```
 
 **Tags:** roblox, historia roblox, roblox brasil, shorts, historias em bloco, aventura, acao, desfiladeiro, eco, serra do eco, nunca grite, torresmo, cachorro, plot twist, historia animada, animacao 3d, roblox animacao, historinha, conto, aventura roblox, misterio, historia engraçada, roblox shorts, shorts roblox, desenho 3d, regra proibida, mae, jantar, abismo, historias curtas
+
+**YouTube:** Enviado como privado em 03/12/2026 (~08h BRT) — https://www.youtube.com/watch?v=XYvvUea0lt0 — thumbnail vertical aplicada (5 créditos vidIQ). Restam 1 envio grátis hoje no vidIQ.

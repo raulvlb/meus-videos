@@ -26,3 +26,5 @@ Se inscreve no canal pra não perder a próxima história… antes que a luzinha
 ```
 
 **Tags:** roblox, roblox shorts, historia roblox, historias roblox, roblox brasil, roblox terror, terror roblox, historia de terror, historias de terror, suspense, shorts, shorts terror, terror, fita vhs, fita de video, fitas do vovo, homem misterioso, homem de chapeu, filmadora, aniversario, video de aniversario, historia assustadora, plot twist, creepypasta, creepypasta brasil, animacao roblox, historias em bloco, terror infantil, misterio, quem estava filmando
+
+**YouTube:** NÃO enviado: limite diário do vidIQ (3 envios) já usado em 03/12. Rascunho privado salvo no vidIQ (postId 6497ad73-2690-4bf5-85ae-42926895238d, revisão be3453ed); publicar depois das 05:00 de Brasília de 04/12. Thumbnail não aplicada (capa fica para o Studio ou para o vidiq_update_video_thumbnail, 5 créditos).

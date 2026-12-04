@@ -61,3 +61,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (ele não publica sozinho no reset). Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 04/12, publicar o rascunho (`vidiq_social_post_publish` com o postId acima) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado com título, descrição e tags do `info.md`.
 - **Sugestão:** com o plano grátis (3 envios/dia), rotinas extras no mesmo dia sempre ficam sem envio; vale reduzir as execuções ou fazer upgrade do vidIQ.
+
+## 2026-12-03 — Tem um homem em TODAS as fitas da minha família… 📼😱 (slug: fitas-do-vovo)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-03-2214-fitas-do-vovo/`, 84,8 s).
+- O MP4 foi importado no vidIQ pelo link raw (uploadId `b9aaf7e6-f1d5-4479-bad0-6ebb8018559e`) e o rascunho foi criado como **privado** (postId `6497ad73-2690-4bf5-85ae-42926895238d`, publicationId `1e6c6dbf-7d1d-45d1-9b1e-4f491b23dfe6`, revisão `be3453ed`), mas `vidiq_social_post_publish` recusou: **os 3 envios grátis ao YouTube de hoje já foram usados**. O limite zera à meia-noite do Pacífico (2026-12-04 08:00 UTC, 05:00 de Brasília).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (ele não publica sozinho no reset). Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 04/12, publicar os rascunhos pendentes (`vidiq_social_post_publish`; este e o de `o-livro-da-mamae` usam 2 dos 3 envios) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir os MP4 manualmente no Studio como privados.
+- **Sugestão:** com o plano grátis (3 envios/dia), rotinas extras no mesmo dia sempre ficam sem envio; vale reduzir as execuções ou fazer upgrade do vidIQ.

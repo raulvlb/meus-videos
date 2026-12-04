@@ -22,3 +22,4 @@ Deixa o seu like antes que a sua casa ganhe uma janela a mais… e se inscreve n
 
 #roblox #historiaroblox #shorts #robloxbrasil #misterio #natal #historiasembloco #plottwist
 ```
+- **YouTube:** Enviado como privado em 04/12/2026 ~11:50 (Brasília) — https://www.youtube.com/watch?v=VRryuCfHyLE — thumbnail aplicada (5 créditos vidIQ).

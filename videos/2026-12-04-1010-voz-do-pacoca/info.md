@@ -21,3 +21,5 @@ Deixa o seu like, um de cada vez… antes que o seu cachorro peça pizza com a s
 #roblox #historiaroblox #shorts #robloxbrasil #comedia #humor #cachorro #animacao
 
 **Tags:** roblox, roblox shorts, historia roblox, historias em bloco, roblox brasil, shorts, comedia, comedia absurda, humor, historia engracada, cachorro, cachorro falando, cachorro engracado, troca de voz, pizza, plot twist, animacao 3d, animacao roblox, desenho animado, historia de roblox, roblox historia engracada, cachorro pediu pizza, voz de cachorro, latindo, roblox comedia, shorts engracados, historia curta, historias animadas, roblox animation, funny dog
+
+**YouTube:** Enviado como privado em 04/12/2026 ~07:20 (Brasília) — https://www.youtube.com/watch?v=bnv81LmGgG4 (postId 1e4fab72-5b2c-4ff8-9346-2146bb92fb12). Thumbnail vertical aplicada pelo vidIQ (5 créditos).

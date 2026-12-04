@@ -18,3 +18,5 @@ E você, dorme com o pé pra fora do cobertor? 👇
 Deixa o seu like antes que o seu cobertor te abrace… e se inscreve no Histórias em Bloco pra não perder a próxima história!
 
 #roblox #historiaroblox #shorts #robloxbrasil #terror #historiadeterror #suspense #animacao
+
+**YouTube:** NÃO enviado — limite diário de 3 envios do vidIQ já usado. Rascunho privado salvo (postId 71a1a466-ee82-4578-b827-1c4f991e139a); publicar após 05h de Brasília de 05/12. Detalhes em videos/ERROS.md.

@@ -69,3 +69,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. O rascunho privado continua salvo no vidIQ (ele não publica sozinho no reset). Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 04/12, publicar os rascunhos pendentes (`vidiq_social_post_publish`; este e o de `o-livro-da-mamae` usam 2 dos 3 envios) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir os MP4 manualmente no Studio como privados.
 - **Sugestão:** com o plano grátis (3 envios/dia), rotinas extras no mesmo dia sempre ficam sem envio; vale reduzir as execuções ou fazer upgrade do vidIQ.
+
+## 2026-12-04 — Nunca tire o pé do COBERTOR da vovó… 😱🛏️ (slug: cobertor-da-vovo)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-04-1905-cobertor-da-vovo/`, 73,3 s).
+- O MP4 foi importado no vidIQ pelo link raw (uploadId `6b96101a-03f9-4d8a-8b8e-cfdb2edf565b`) e o rascunho foi criado como **privado** (postId `71a1a466-ee82-4578-b827-1c4f991e139a`, publicationId `249ec150-8dbb-42bf-886f-c49577923fdc`, revisão `e4f6274b`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis de hoje já foram usados (zera à meia-noite do Pacífico, 05/12 08:00 UTC = 05h de Brasília).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 05/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
+- **Sugestão:** com 3 envios grátis/dia, a 4ª rotina do dia sempre fica sem envio; reduzir para 3 execuções diárias ou fazer upgrade do vidIQ.

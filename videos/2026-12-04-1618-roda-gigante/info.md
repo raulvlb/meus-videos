@@ -23,3 +23,5 @@ Deixa o seu like antes que alguém fique em pé na roda-gigante… e se inscreva
 ```
 
 **Tags:** roblox, historia roblox, historias roblox, roblox brasil, roblox shorts, shorts, historia animada, animação 3d, aventura, aventura roblox, roda-gigante, roda gigante, roda gigante rolando, parque de diversões, parque de diversao, plot twist, história com plot twist, história curta, história engraçada, desenho animado, animação brasileira, histórias em bloco, roblox animação, roblox história de aventura, roda gigante fugiu, hamster, mistério, final surpreendente, shorts roblox brasil, aventura animada
+
+**YouTube:** Enviado como privado em 04/12/2026 ~16h30 (Brasília) — https://www.youtube.com/watch?v=px83XG7Tw7E — thumbnail vertical aplicada (5 créditos vidIQ). Os 3 envios grátis de hoje foram usados; o próximo só após 05h de Brasília de 05/12.

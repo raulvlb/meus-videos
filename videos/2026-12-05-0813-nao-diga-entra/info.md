@@ -21,3 +21,5 @@ Deixa o like antes que o Louro aprenda outra palavra… e se inscreve no canal, 
 ```
 
 **Tags:** roblox, historia roblox, roblox brasil, shorts, historia de terror, terror, suspense, roblox terror, animação roblox, historia animada, nao diga entra, porta às 3 da manhã, 3 da manhã, monstro na porta, papagaio, papagaio falando, casa da vovó, vovó, regra proibida, plot twist, historias em bloco, creepypasta, historia de suspense, roblox shorts, monstro roblox, terror infantil, animação 3d, historinha, susto, nunca abra a porta
+
+**YouTube:** Enviado como privado em 05/12/2026 (~05h BRT) — https://www.youtube.com/watch?v=LLTSeL_0R0A — thumbnail aplicada (vertical, 5 créditos vidIQ).

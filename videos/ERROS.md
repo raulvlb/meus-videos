@@ -77,3 +77,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 05/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
 - **Sugestão:** com 3 envios grátis/dia, a 4ª rotina do dia sempre fica sem envio; reduzir para 3 execuções diárias ou fazer upgrade do vidIQ.
+
+## 2026-12-04 — Meu melhor amigo virou VELHINHO… numa noite só 😢🌳 (slug: casa-da-arvore)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-04-2204-casa-da-arvore/`, 73,7 s).
+- Importado no vidIQ (uploadId `43816a06-25f3-48d9-a0b9-da9e9392e128`) e rascunho **privado** criado (postId `d1677b29-484f-4011-a8ee-ad53c9108cb4`, publicationId `f7167fb0-d59f-4e8b-ae7a-d2ba4180a4c4`, revisão `c518a412`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis de hoje já foram usados (zera 05/12 08:00 UTC = 05h de Brasília).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 05/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
+- **Sugestão:** o plano grátis permite 3 envios/dia; rotinas extras no mesmo dia ficam sem envio. Reduzir para 3 execuções diárias ou fazer upgrade do vidIQ.

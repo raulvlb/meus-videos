@@ -24,3 +24,5 @@ Se inscreve no canal… pra me lembrar amanhã.
 ```
 
 **Tags:** roblox, historia roblox, roblox brasil, shorts, roblox shorts, drama roblox, historia emocionante, plot twist, melhor amigo, casa da arvore, amizade, amigo velhinho, avo, vovo, memoria, historia triste, historia com reviravolta, animacao roblox, roblox animação, historinha, historias em bloco, drama com reviravolta, final surpreendente, emocionante, chorei, roblox drama, curta animado, historia de amizade, shorts brasil, animação 3d
+
+**YouTube:** NÃO enviado — limite diário do vidIQ (3 envios/dia) já usado. Rascunho privado salvo no vidIQ: postId `d1677b29-484f-4011-a8ee-ad53c9108cb4`, publicationId `f7167fb0-d59f-4e8b-ae7a-d2ba4180a4c4`, revisão `c518a412`, uploadId `43816a06-25f3-48d9-a0b9-da9e9392e128`. Zera 05/12 08:00 UTC (05h de Brasília). Capa não aplicada (`thumb-vertical.jpg`, 5 créditos, depois do envio).

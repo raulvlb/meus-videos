@@ -85,3 +85,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 05/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
 - **Sugestão:** o plano grátis permite 3 envios/dia; rotinas extras no mesmo dia ficam sem envio. Reduzir para 3 execuções diárias ou fazer upgrade do vidIQ.
+
+## 2026-12-05 — Olhei pela LUPA do vovô… e a formiga virou um ônibus 🐜😱 (slug: lupa-do-vovo)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-05-1912-lupa-do-vovo/`, 77,0 s).
+- Importado no vidIQ (uploadId `b4261aa8-981a-4635-b05a-8c84ed59ef99`) e rascunho **privado** criado (postId `607f1611-c3db-412f-ab83-c993ece87d23`, publicationId `7cf017d5-b78c-4b1f-a864-5d084c47417b`, revisão `17aeb99e`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis de hoje já foram usados (zera à meia-noite do Pacífico = 05:00 de Brasília, 06/12).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 06/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
+- **Sugestão:** limitar a 3 execuções por dia ou fazer upgrade do vidIQ.

@@ -26,3 +26,5 @@ Deixa o seu like antes que alguma formiga vire um ônibus aí na sua casa. E se 
 ```
 
 **Tags:** roblox, roblox brasil, historia roblox, historias roblox, shorts, roblox shorts, historias em bloco, aventura, historia de aventura, animação roblox, animação 3d, lupa, lupa mágica, formiga gigante, formigueiro, vovô explorador, explorador, avô, plot twist, história com plot twist, história curta, história animada, encolhi, menino encolheu, reino das formigas, desenho animado, roblox história, história infantil, mistério, curiosidade
+
+**YouTube:** NÃO enviado (limite diário de 3 envios do vidIQ já usado). Rascunho privado salvo no vidIQ (postId 607f1611-c3db-412f-ab83-c993ece87d23); ver videos/ERROS.md.

@@ -23,3 +23,5 @@ Deixa o like antes de dar descarga no seu peixinho… e se inscreve no canal, qu
 ```
 
 **Tags: roblox, roblox brasil, historia roblox, historias roblox, shorts roblox, roblox shorts, historia de misterio, misterio roblox, misterio, plot twist, historia com plot twist, tubarão, tubarão gigante, aquário, vidro do aquário, peixinho dourado, peixe dourado gigante, historinha, historia animada, animação 3d, historias em bloco, regra proibida, não bata no vidro, curiosidade, suspense, historia infantil, shorts brasil, roblox historia de misterio, conto curto, historias curtas**
+
+**YouTube:** Enviado como privado em 05/12/2026 ~16h (Brasília) — https://www.youtube.com/watch?v=Nrx_r1d8yDs — thumbnail (vertical) aplicada via vidIQ (5 créditos). Os 3 envios grátis do dia foram usados.

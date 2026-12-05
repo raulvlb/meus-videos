@@ -26,3 +26,5 @@ Se inscreve no canal… antes que virem a página. 🔔
 ```
 
 Tags: roblox, historia roblox, historias em bloco, roblox brasil, shorts, roblox shorts, comedia, comedia roblox, humor, animacao 3d, historia engraçada, borracha, borracha magica, borracha errada, professora, escola, prova, sala de aula, apaguei a professora, plot twist, historia com plot twist, desenho animado, animação roblox, historinha, video engraçado, roblox animacao, historia de escola, diretora, comedia absurda, brookhaven
+
+**YouTube:** Enviado como privado em 05/12/2026 (Brasília, ~08h) — https://www.youtube.com/watch?v=nNqvHPZ8AD0 — thumbnail aplicada (5 créditos vidIQ).

@@ -23,3 +23,6 @@ Deixa o seu like antes que ela chegue na sua tela… e se inscreve no canal, por
 ```
 
 **Tags:** roblox, historia roblox, roblox brasil, shorts, roblox shorts, historia de terror, terror roblox, suspense, binóculo, binóculo do vovô, nunca olhe pelo binóculo, criatura no morro, monstro roblox, historias em bloco, animação 3d, história assustadora, creepypasta roblox, terror infantil, fazenda do vovô, plot twist, história com plot twist, roblox terror, regra proibida, coisa no morro, monstro na lente, historinha de terror, roblox história, short de terror, mistério, animação roblox
+
+**YouTube:** Enviado como privado em 06/12/2026 (~08h BRT) — https://www.youtube.com/watch?v=6gTEnx-oiRk
+**Thumbnail:** NÃO aplicada (vidIQ sem créditos); subir `thumb-vertical.jpg` manualmente no Studio.

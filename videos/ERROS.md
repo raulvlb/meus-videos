@@ -106,3 +106,8 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 
 - **Etapa:** thumbnail (R7 passo 7). Vídeo enviado como **privado** com sucesso: https://www.youtube.com/watch?v=E6VThWgDXzM
 - `vidiq_update_video_thumbnail` recusou: sem créditos vidIQ. Capa não aplicada; subir `thumb-vertical.jpg` manualmente no Studio.
+
+## 2026-12-06 — Olhei pelo BINÓCULO do vovô… e uma coisa acenou (slug: binoculo-do-vovo)
+
+- **Etapa:** thumbnail (R7 passo 7). Vídeo enviado como **privado** com sucesso: https://www.youtube.com/watch?v=6gTEnx-oiRk
+- `vidiq_update_video_thumbnail` recusou: sem créditos vidIQ. Capa não aplicada; subir `thumb-vertical.jpg` manualmente no Studio.

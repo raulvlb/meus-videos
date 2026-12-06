@@ -24,3 +24,5 @@ Deixa o seu like antes que eu arranque… e se inscreve no canal antes que nasç
 ```
 
 **Tags:** roblox, historia roblox, historias roblox, roblox brasil, shorts, roblox shorts, comedia, comedia roblox, humor, historia engraçada, vovô, avô, cabelo branco, arranquei um cabelo branco, nasceram sete, ditado popular, vovô careca, sete vovôs, clones, plot twist, historia com plot twist, animação 3d, historinha, desenho roblox, roblox animação, historias em bloco, comedia absurda, historia curta, shorts engraçado, roblox comedia
+
+**YouTube:** Enviado como privado em 06/12/2026 16h (Brasília) — https://www.youtube.com/watch?v=MCLcV-UrZWU — thumbnail aplicada (vidIQ, 5 créditos).

@@ -23,3 +23,6 @@ Se inscreve no Histórias em Bloco pra não perder a próxima história.
 ```
 
 **Tags:** roblox, historia roblox, historias em bloco, roblox brasil, shorts, roblox shorts, historinha roblox, drama roblox, historia emocionante, plot twist, reviravolta, caderno errado, peguei o caderno errado, menina nova da escola, irmã nova, nova família, familia, escola, historia de escola, historia com final surpreendente, animação 3d, animação roblox, historia curta, shorts brasil, caderno secreto, irmãos, final emocionante
+
+**YouTube:** Enviado como privado em 06/12/2026 (Brasília) — https://www.youtube.com/watch?v=E6VThWgDXzM
+**Thumbnail:** NÃO aplicada — vidIQ sem créditos (5 necessários). Pôr `thumb-vertical.jpg` manualmente no Studio.

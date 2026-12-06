@@ -9,6 +9,7 @@
 - **Duração final:** 86,8 s (acima do alvo de 55–75 s por causa da narração; dentro do máximo de 90 s)
 - **Narração:** job_id voice_generation:71575a05-a0ca-45e4-ba2c-d7dceeeba3ce (Flashloop, Fenrir, 1158 créditos, gerada uma vez)
 - **Roteiro:** subagente Opus (R2–R3)
+- **YouTube:** NÃO enviado (limite diário do vidIQ); rascunho privado postId 4e8b95bf-9f69-41c9-80ed-009d4fac9584 aguardando
 - **Thumbnail:** NÃO TOQUE NO BIGODE
 
 ## Descrição

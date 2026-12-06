@@ -111,3 +111,10 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 
 - **Etapa:** thumbnail (R7 passo 7). Vídeo enviado como **privado** com sucesso: https://www.youtube.com/watch?v=6gTEnx-oiRk
 - `vidiq_update_video_thumbnail` recusou: sem créditos vidIQ. Capa não aplicada; subir `thumb-vertical.jpg` manualmente no Studio.
+
+## 2026-12-06 — Alguém pôs BIGODE em todos os retratos da cidade… (slug: bigode-do-barbeiro)
+
+- **Etapa:** envio privado ao YouTube (R7 passo 6). Vídeo produzido e no repositório (`videos/2026-12-06-2216-bigode-do-barbeiro/`, 86,8 s).
+- Importado no vidIQ (uploadId `a73346ec-8bc4-43bd-ba06-b9d92dd4d85c`) e rascunho **privado** criado (postId `4e8b95bf-9f69-41c9-80ed-009d4fac9584`, publicationId `48883eff-ccb5-4cdc-9c37-7e6659b095f0`, revisão `1d6cb33b`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis do dia já foram usados (zera 2026-12-07 08:00 UTC = 05:00 de Brasília).
+- **Nada foi enviado ao YouTube.** Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 07/12, publicar o rascunho (privado) e aplicar `thumb-vertical.jpg`, ou subir o MP4 manualmente no Studio como privado.

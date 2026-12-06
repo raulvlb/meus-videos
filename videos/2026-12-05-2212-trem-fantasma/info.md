@@ -22,3 +22,4 @@ Deixa o like antes que alguém sente do seu lado no escuro… e se inscreve no c
 ```
 
 **Tags:** roblox, historia roblox, historias em bloco, roblox brasil, shorts, terror roblox, historia de terror, trem fantasma, parque de diversões, palhaço, boneco que se mexe, animatrônico, suspense, plot twist, creepypasta, terror para crianças, história animada, animação roblox, monstro, parque assombrado, terror shorts, roblox terror, historia com plot twist, assombração, brinquedo assombrado, terror em 3d, roblox historia de terror, curiosidade, misterio, roblox shorts
+- **YouTube:** NÃO enviado — limite diário de 3 envios do vidIQ já usado; rascunho privado salvo (postId 2d8cc1fe-a2cf-4558-9a15-16eacb30321f). Ver videos/ERROS.md. Thumbnail não aplicada.

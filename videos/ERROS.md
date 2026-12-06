@@ -93,3 +93,11 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 06/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado.
 - **Sugestão:** limitar a 3 execuções por dia ou fazer upgrade do vidIQ.
+
+## 2026-12-05 — O trem fantasma PAROU no escuro… e os bonecos se mexeram 😱 (slug: trem-fantasma)
+
+- **Etapa:** envio privado ao YouTube (R7). O vídeo foi produzido e está no repositório (`videos/2026-12-05-2212-trem-fantasma/`, 82,2 s).
+- Importado no vidIQ (uploadId `a7ae8e22-8cd8-4abf-9644-50f39d96ca90`) e rascunho **privado** criado (postId `2d8cc1fe-a2cf-4558-9a15-16eacb30321f`, publicationId `94280423-80ae-47b0-8741-3e106740c281`, revisão `a721892e`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis de hoje já foram usados (zera 2026-12-06 08:00 UTC = 05:00 de Brasília).
+- **Nada foi enviado ao YouTube** — nenhum vídeo público, não listado ou agendado. Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 06/12, publicar o rascunho (`vidiq_social_post_publish`) e aplicar `thumb-vertical.jpg` (5 créditos), ou subir o MP4 manualmente no Studio como privado. Há outros rascunhos pendentes (ver entradas acima).
+- **Sugestão:** limitar a 3 execuções por dia ou fazer upgrade do vidIQ.

@@ -20,3 +20,4 @@ Deixa o like antes que a vó te ofereça sardinha! E se inscreve no canal… ant
 
 #roblox #historiaroblox #shorts #robloxbrasil #aventura #comedia #plottwist #pinguim
 ```
+- **YouTube:** Enviado em 07/12/2026 16:10 (Brasília), agendado para publicação pública em 07/12/2026 18:00 (America/Sao_Paulo) — https://www.youtube.com/watch?v=X79iYE6g2NY — thumbnail vertical enviada junto no rascunho (thumbnailImageId 730a4a0c-12d6-4673-acc2-7f78c4223f82); postId 7c7da3b8-2786-43d9-8ed2-2b490188810a. Foi o 3º e último envio grátis do dia no vidIQ (libera às 05:00 de Brasília de 08/12).

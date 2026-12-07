@@ -743,7 +743,7 @@ def esteira(tipo='ketchup', texto='', pers=None, pers_x=1650, carimbo=None, t_ca
     return f
 
 
-def cheque(valor='US$ 4.000.000.000', para='BURGER KING', t_assina=0.6, carimbo='APROVADO', t_carimbo=None, nota=''):
+def cheque(valor='US$ 4.000.000.000', para='BURGER KING', t_assina=0.6, carimbo='APROVADO', t_carimbo=None, nota='', banco='BANCO 3G'):
     """cheque gigante sobre a mesa sendo assinado"""
     def f(cv, cam, lt, d, T):
         cam.layer(0.4)
@@ -765,7 +765,7 @@ def cheque(valor='US$ 4.000.000.000', para='BURGER KING', t_assina=0.6, carimbo=
         for k in range(10):
             cv.drawLine(-780, -300 + k * 60, 780, -300 + k * 60, P((170, 210, 180), 120, stroke=2))
         cv.drawPath(pg, P(INK, stroke=7))
-        text(cv, 'BANCO 3G', -740, -220, TF_ANTON, 60, (30, 90, 60), align='l')
+        text(cv, banco, -740, -220, TF_ANTON, 60, (30, 90, 60), align='l')
         text(cv, 'PAGUE A:', -740, -100, TF_TYPE, 40, INK, align='l')
         text(cv, para, -480, -100, TF_ANTON, 64, INK, align='l')
         cv.drawLine(-480, -80, 400, -80, P(INK, stroke=3))

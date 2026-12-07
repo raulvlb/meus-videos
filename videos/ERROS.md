@@ -125,3 +125,10 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - Importado no vidIQ (uploadId `48675079-7669-460b-b7ad-bd5d07d02bb3`) e rascunho **privado** criado (postId `60db56fd-3ee0-4fee-99a0-dd6941c0ed71`, publicationId `4f3f0457-2db7-42c4-a9d9-bb1fa1f0116a`, revisão `84e5aab0`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis do dia já foram usados (zera 2026-12-07 08:00 UTC = 05:00 de Brasília).
 - **Nada foi enviado ao YouTube.** Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 07/12, publicar o rascunho (privado) e aplicar `thumb-vertical.jpg`, ou subir o MP4 manualmente no Studio como privado. Há também o rascunho pendente do vídeo bigode-do-barbeiro (postId 4e8b95bf-9f69-41c9-80ed-009d4fac9584): só 3 envios por dia no plano gratuito.
+
+## 2026-12-07 — A ESTÁTUA da praça apareceu no meu quintal… (slug: estatua-da-praca)
+
+- **Etapa:** envio agendado ao YouTube (passo 6). Vídeo produzido e no repositório (`videos/2026-12-07-1747-estatua-da-praca/`, 83,1 s).
+- Importado no vidIQ (uploadId `4f340b32-8e23-4d81-a322-2e3f43f21c1f`), capa enviada (imageId `b098eafb-ec1a-403f-bc56-cdea90a1baa4`) e rascunho criado com público + publishAt 2026-12-07T20:00:00-03:00 (postId `87654268-4038-48e1-8e49-9b83063e7fde`, publicationId `71604da0-dd2d-4312-b2ef-74e7fda30d57`, revisão `2727b549`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis do dia ao YouTube já foram usados (zera 2026-12-08 08:00 UTC = 05:00 de Brasília).
+- **Nada foi enviado ao YouTube.** O vidIQ não publica o rascunho sozinho na virada.
+- **Para resolver:** depois das 05:00 de Brasília de 08/12, mudar o publishAt do rascunho para um horário livre da lista (ex.: 08/12 11:00, se a rotina das 8h não o ocupar) com `vidiq_social_post_draft_update` e publicar; ou subir o MP4 manualmente no Studio agendado. Observação: hoje já são 5 execuções e só 3 envios grátis por dia — a última execução do dia vai sempre bater no limite, a não ser com upgrade do vidIQ.

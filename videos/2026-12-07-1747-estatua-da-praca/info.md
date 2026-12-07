@@ -10,6 +10,8 @@
 - **Obs.:** ideia, roteiro, textos e produção feitos inteiramente no Opus nesta sessão, sem subagente. Checagem: nenhum título/objeto igual ou muito parecido nos últimos 60 vídeos (o único com estátuas, "O sino TOCOU… e a cidade virou estátua", é de 22/11 e tem outra premissa); nenhuma fórmula desgastada ("NUNCA…", "Peguei o X ERRADO", "Quando… tocar/apagar à meia-noite") usada; título com consequência absurda e concreta (situação comum + virada na mesma frase).
 - **Tags:** estatua, estatua de pedra, praça, quintal, janela, telhado, monstro, avô, pombas, terror, suspense, misterio, historia roblox, roblox brasil, historias em bloco
 
+- **YouTube:** NÃO enviado — limite de 3 envios grátis/dia do vidIQ atingido. Rascunho salvo (postId 87654268-4038-48e1-8e49-9b83063e7fde, agendado para 07/12 20:00, precisa de novo horário). Ver videos/ERROS.md.
+
 ## Descrição
 ```
 Na minha cidade, ninguém passa pela praça da estátua depois que escurece. Eu passei… e no dia seguinte a estátua tava no meu quintal, apontando pra minha janela. 🗿😱

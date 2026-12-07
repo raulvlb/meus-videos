@@ -20,3 +20,4 @@ Deixa o like… e não mente que já deixou! Se inscreve no canal antes que nas�
 
 #roblox #historiaroblox #shorts #robloxbrasil #comedia #humor #historiaengracada #plottwist
 ```
+- **YouTube:** Enviado em 07/12/2026 11:12 (Brasília), agendado para publicação pública em 07/12/2026 14:00 (America/Sao_Paulo) — https://www.youtube.com/watch?v=fDgryJmYtn0 — thumbnail vertical enviada junto no rascunho (thumbnailImageId f5b8af36-b805-47b9-bc20-e38a4506ce24); postId 66d45666-f3d6-4a5c-a2da-e34fbef587ad

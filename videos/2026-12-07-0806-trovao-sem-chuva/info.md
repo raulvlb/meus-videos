@@ -19,3 +19,4 @@ Deixa o like antes que ele veja a sua tela… e se inscreve no canal, porque eu 
 
 #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #historiadeterror #misterio
 ```
+- **YouTube:** Enviado como privado em 07/12/2026 08:09 (Brasília) — https://www.youtube.com/watch?v=0Q-jShdX6eY — thumbnail aplicada (vertical).

@@ -20,3 +20,4 @@ Deixa o like antes que a máquina te engula! E se inscreve no canal… e esconde
 
 #roblox #historiaroblox #shorts #robloxbrasil #misterio #plottwist #historia #animacao
 ```
+- **YouTube:** Enviado em 07/12/2026 13:09 (Brasília), agendado para publicação pública em 07/12/2026 16:00 (America/Sao_Paulo) — https://www.youtube.com/watch?v=x7b-2oHwrUc — thumbnail vertical enviada junto no rascunho (thumbnailImageId d3232dfc-3757-4563-97f2-89ec71596fde); postId 4d5f3e06-4c0c-4586-a991-19a0cfe8547b

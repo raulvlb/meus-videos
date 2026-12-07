@@ -25,3 +25,4 @@ Deixa o like bem devagarinho… antes que o seu coração acelere. E se inscreve
 ```
 
 **Tags:** roblox, roblox brasil, historia roblox, historias em bloco, shorts, roblox shorts, aventura, aventura roblox, ponte, relogio, ponte do relogio, plot twist, historia com plot twist, animacao 3d, animacao roblox, historia animada, historinha, cânion, ponte caindo, contra o tempo, contagem regressiva, nunca corra, regra proibida, desafio roblox, relogio magico, historia infantil, curiosidade, misterio, suspense, short animado
+- **YouTube:** NÃO enviado (limite diário do vidIQ); rascunho privado postId 60db56fd-3ee0-4fee-99a0-dd6941c0ed71 aguardando

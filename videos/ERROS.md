@@ -118,3 +118,10 @@ Mas hoje… a luz do porão apagou de novo. E não fui eu.
 - Importado no vidIQ (uploadId `a73346ec-8bc4-43bd-ba06-b9d92dd4d85c`) e rascunho **privado** criado (postId `4e8b95bf-9f69-41c9-80ed-009d4fac9584`, publicationId `48883eff-ccb5-4cdc-9c37-7e6659b095f0`, revisão `1d6cb33b`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis do dia já foram usados (zera 2026-12-07 08:00 UTC = 05:00 de Brasília).
 - **Nada foi enviado ao YouTube.** Thumbnail não aplicada.
 - **Para resolver:** depois das 05:00 de Brasília de 07/12, publicar o rascunho (privado) e aplicar `thumb-vertical.jpg`, ou subir o MP4 manualmente no Studio como privado.
+
+## 2026-12-06 — Eu CORRI na ponte do relógio… e ela desabou (slug: ponte-do-relogio)
+
+- **Etapa:** envio privado ao YouTube (R7 passo 6). Vídeo produzido e no repositório (`videos/2026-12-06-2150-ponte-do-relogio/`, 82,0 s).
+- Importado no vidIQ (uploadId `48675079-7669-460b-b7ad-bd5d07d02bb3`) e rascunho **privado** criado (postId `60db56fd-3ee0-4fee-99a0-dd6941c0ed71`, publicationId `4f3f0457-2db7-42c4-a9d9-bb1fa1f0116a`, revisão `84e5aab0`), mas `vidiq_social_post_publish` recusou: os 3 envios grátis do dia já foram usados (zera 2026-12-07 08:00 UTC = 05:00 de Brasília).
+- **Nada foi enviado ao YouTube.** Thumbnail não aplicada.
+- **Para resolver:** depois das 05:00 de Brasília de 07/12, publicar o rascunho (privado) e aplicar `thumb-vertical.jpg`, ou subir o MP4 manualmente no Studio como privado. Há também o rascunho pendente do vídeo bigode-do-barbeiro (postId 4e8b95bf-9f69-41c9-80ed-009d4fac9584): só 3 envios por dia no plano gratuito.

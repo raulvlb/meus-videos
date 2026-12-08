@@ -24,3 +24,5 @@ Deixa o like antes que apareça um bonequinho com a SUA cara… e segue o canal,
 ```
 
 **Tags:** presépio, presépio da vovó, bonequinho, natal, vovó, casinha, pulseira, terror, mistério, historia de terror, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** NÃO enviado — limite de 3 envios grátis/dia do vidIQ já usado hoje (zera 09/12 05:00 de Brasília). Rascunho salvo no vidIQ (postId 6c0e695f-d0e7-430a-842e-9b74fd936b43, público + publishAt 08/12 18:00, capa imageId 759625e2-247c-4b45-b56f-1c0701fcf5c7). Ver `videos/ERROS.md`.

@@ -24,3 +24,5 @@ Deixa o like antes que o Bolinho congele você… e se inscreve no canal antes q
 ```
 
 **Tags:** controle remoto, pause, controle do vovô, gato gordo, gato, vovô, espirro, jantar, comédia, mistério, historia engraçada, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** Enviado em 08/12/2026 09:07 (Brasília), agendado como público para 08/12/2026 11:00 (-03:00) — https://www.youtube.com/watch?v=mCCEEFoeiH0 (postId c52667c1-556a-4eae-a06f-a23b3be9a061). Capa `thumb-vertical.jpg` enviada junto no envio (thumbnailImageId d58bf22e-6360-4343-8e28-7ad7a4cfd302).

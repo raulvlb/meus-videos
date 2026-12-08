@@ -24,3 +24,5 @@ Deixa o like antes que o relógio gire pra você… e se inscreve no canal antes
 ```
 
 **Tags:** relógio, relógio da vovó, vovó, avó, relógio que anda pra trás, chave do relógio, ficando jovem, mistério, suspense, plot twist, historia de mistério, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** Enviado em 08/12/2026 11:06 (Brasília), agendado como público para 08/12/2026 14:00 (-03:00) — https://www.youtube.com/watch?v=AtWxYynfGIk (postId cd757cbe-1f61-4a31-ac18-dcd1d311da1f). Capa `thumb-vertical.jpg` enviada junto no envio (thumbnailImageId ad3ff4e5-4c81-4a12-a1d1-d2087c830b31). Resta 1 envio grátis do vidIQ hoje.

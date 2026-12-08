@@ -24,3 +24,5 @@ Deixa o like antes que o seu cachorro lamba o seu GPS… e se inscreve no canal 
 ```
 
 **Tags:** GPS, carro no mar, pai, cachorro, Bolacha, tubarão, baleia, ilha deserta, osso gigante, aventura, comédia, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** Enviado em 08/12/2026 13:06 (Brasília), agendado como público para 08/12/2026 16:00 (-03:00) — https://www.youtube.com/watch?v=LRM5MHhDpco (postId 9a4f5159-d688-44e3-ad35-a4f149cb2f6d). Capa `thumb-vertical.jpg` enviada junto no envio (thumbnailImageId 0ad59ba4-cfff-4bd6-b7ff-6361250c5968). Era o 3º e último envio grátis do vidIQ hoje (zera 09/12 05:00 de Brasília).

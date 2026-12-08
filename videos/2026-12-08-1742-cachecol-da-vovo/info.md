@@ -24,3 +24,5 @@ Deixa o like antes que o vovô saia pra comprar pão… e segue o canal pra não
 ```
 
 **Tags:** cachecol, cachecol da vovó, tricô, vovó, vovô, fio vermelho, praça, tesoura, drama, mistério, historia emocionante, historia roblox, roblox brasil, historias em bloco
+
+**YouTube:** NÃO enviado — limite de 3 envios grátis/dia do vidIQ já usado hoje (zera 09/12 05:00 de Brasília). Rascunho salvo no vidIQ (postId e7a740e4-0fb2-42cf-babe-18d36d44475e, público + publishAt 08/12 20:00, capa imageId 2cae2df4-3d50-4dac-ba66-30bbb00971e0). Ver `videos/ERROS.md`.

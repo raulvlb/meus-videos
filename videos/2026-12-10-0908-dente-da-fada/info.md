@@ -24,3 +24,5 @@ Deixa o like antes que o seu dente amoleça… e segue o canal pra mais históri
 ```
 
 **Tags:** dente, fada do dente, dente de leite, travesseiro, moedas, banguela, dentista, purpurina, terror, mistério, historia de terror, historia roblox, roblox brasil, historias em bloco
+
+**YouTube:** Enviado em 10/12/2026 09:12 (Brasília), agendado como público para 10/12/2026 11:00 (-03:00) — https://www.youtube.com/watch?v=tBc3XRuSc1M (postId a0b8317a-6daa-4ab9-a524-ac70f2d88dbc). Capa enviada junto no rascunho (thumbnailImageId 723deae5-a41e-48e4-876d-4f7aaa88ddbb); o vidIQ não informa se o YouTube aceitou a capa.

@@ -30,3 +30,5 @@ Se inscreve no Histórias em Bloco pra mais histórias com plot twist toda seman
 ```
 
 **Tags:** gato, gato laranja, gato que trabalha, crachá, escola, sardinha, mistério, história de mistério, plot twist, história animada, historia roblox, roblox brasil, historias em bloco, gato segurança
+
+**YouTube:** Enviado em 10/12/2026 16:10 (Brasília), público agendado para **10/12/2026 19:00 (America/Sao_Paulo)** — https://www.youtube.com/watch?v=5ADVbezyem0 (postId `5f0f363c-4956-4fc9-9f21-672e7eb6761a`, uploadId `ce08eb38-d5d1-46aa-b93b-3159c3ab06ab`). Capa `thumb-vertical.jpg` enviada junto no rascunho (imageId `7f285417-28b4-456d-9cd8-52966709c4fa`); o vidIQ não acusou recusa. Este foi o 3º e último envio grátis do vidIQ de hoje (zera 11/12 05:00 Brasília).

@@ -24,3 +24,5 @@ Deixa o like antes de apertar o seu interruptor… e segue o canal pra mais hist
 ```
 
 **Tags:** interruptor, sol, sol apagou, lençol, estrelas, lua, superpoder, estrela cadente, vizinhos, comédia, mistério, historia roblox, roblox brasil, historias em bloco
+
+**YouTube:** Enviado em 10/12/2026 11:08 (Brasília), agendado como público para 10/12/2026 14:00 (-03:00) — https://www.youtube.com/watch?v=VrGRw78gP7o (postId 95f0e5a0-d180-49cb-a24c-47d80f35c53f). Capa enviada junto no rascunho (thumbnailImageId b68c4bdc-f622-4899-9bb4-b654b2334aa8); o vidIQ não informa se o YouTube aceitou a capa. Restava 1 envio grátis do vidIQ hoje depois deste.

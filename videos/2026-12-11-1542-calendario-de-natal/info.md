@@ -27,3 +27,7 @@ Deixa o like antes que alguém coma o seu chocolate… e segue o canal pra mais 
 ```
 
 Tags: calendário de natal, calendário do advento, chocolate, natal, história de terror, terror, mistério, sonâmbulo, plot twist, historia roblox, roblox brasil, historias em bloco, roblox terror, história de natal
+
+**YouTube:** Enviado em 11/12/2026 16:10 (Brasília) pelo vidIQ, agendado como público para **11/12/2026 19:00 (America/Sao_Paulo)** — https://www.youtube.com/watch?v=5jQmP8INsI0
+- uploadId `8dfc95a3-8d4c-4852-8cd5-c27827ed8e2d`, postId `dc91fb33-c007-480b-9c9a-1234beb170fc`, publicationId `c7e3d3d5-ac70-4159-b2f4-2ccb92440f24`
+- Thumbnail enviada no próprio rascunho (thumbnailImageId `6e6ca355-9239-4f32-b95c-7689c886f6ee`, thumb-vertical.jpg); o vidIQ não reportou recusa.

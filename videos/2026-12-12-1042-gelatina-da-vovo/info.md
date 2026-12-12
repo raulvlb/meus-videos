@@ -23,3 +23,7 @@ Deixa o like antes que ela ache o seu doce… e se inscreve no canal pra mais hi
 #roblox #historiaroblox #shorts #robloxbrasil #comedia #historiasengracadas #gelatina #vovo
 
 Tags: gelatina, gelatina da vovó, dentadura, dentadura do vovô, vovó, vovô, cozinha, comédia, história engraçada, mistério, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** Enviado em 12/12/2026 ~11:15 (Brasília) como público agendado para **12/12/2026 14:00 (-03:00)** — https://www.youtube.com/watch?v=cxVO-EmCJ9Y
+- vidIQ: uploadId `5ae389f5-fe35-43b7-9090-1ccfeea13f8c`, postId `7fa21b9e-8671-4828-884b-a788389bad8c`, publicationId `69edec0b-5ac1-4845-ada4-0d190dd2c34a`
+- Thumbnail: `thumb-vertical.jpg` enviada como thumbnailImageId `8624bc32-9be2-4b7e-9acb-690d838e4af6` no rascunho (o vidIQ não informou recusa).

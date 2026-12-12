@@ -24,3 +24,7 @@ Deixa o like antes que a sua mochila comece a mastigar também… e se inscreve 
 #roblox #historiaroblox #shorts #robloxbrasil #misterio #plottwist #escola #mochila
 
 Tags: mochila, mochila mastigando, escola, sala de aula, irmão mais novo, ratoeira, zelador, professora, mistério, plot twist, historia roblox, roblox brasil, historias em bloco, roblox
+
+**YouTube:** Enviado em 12/12/2026 ~16:16 (Brasília) como público agendado para **12/12/2026 19:00 (-03:00)** — https://www.youtube.com/watch?v=doGI_c3YOns
+- vidIQ: uploadId `93f436a3-3667-43a9-a313-e5d42a7d607e`, postId `9dd2473b-d081-4346-940a-7fc37b6e49bd`, publicationId `66bad781-5733-4f55-b7fa-adab29ef3512`
+- Thumbnail: `thumb-vertical.jpg` enviada como thumbnailImageId `84a0ea43-149d-4882-9916-7abd6aaf54f5` no rascunho (o vidIQ não informou recusa).

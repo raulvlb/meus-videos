@@ -24,3 +24,7 @@ Deixa o like antes que a vovó aperte o bip, bip… e se inscreve no canal pra m
 #roblox #historiaroblox #shorts #robloxbrasil #aventura #plottwist #vovo #mercado
 
 Tags: carrinho de mercado, carrinho sozinho, mercado, supermercado, vovó, controle de videogame, controle remoto, padaria, açougue, aventura, plot twist, historia roblox, roblox brasil, historias em bloco
+
+**YouTube:** Enviado em 13/12/2026 ~11:10 (Brasília) como público agendado para **13/12/2026 14:00 (-03:00)** — https://www.youtube.com/watch?v=JUZOzXmkfII
+- vidIQ: uploadId `cd235536-ee6c-482b-b441-45a2cac8b5e8`, postId `f4153db8-316e-44be-96ee-5c5c3f7e56b0`, publicationId `c1206f5a-c9c1-4c63-8f90-9bba3ccba2a0`
+- Thumbnail: `thumb-vertical.jpg` enviada como thumbnailImageId `148877bb-feac-4643-a73d-336ad5136142` no rascunho (o vidIQ não informou recusa).

@@ -251,7 +251,7 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
   #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #plottwist #babaeletronica
   ```
 - **Tags: nunca.** Não gere lista de tags e nunca envie o campo `tags` ao YouTube; o vídeo fica só com as tags padrão do canal.
-- **Categoria:** Jogos (`categoryId: 20`), jogo **Roblox (2006)**. A API não define o jogo; ele é escolhido no YouTube Studio.
+- **Categoria:** Jogos (`categoryId: 20`), jogo **Roblox 2006**. A API não define o jogo; a rotina escolhe no YouTube Studio pelo navegador (R7, passo 9).
 
 ### 8. Entrega
 Envie o vídeo (já com a música de fundo) e as duas thumbnails com SendUserFile. No texto, dê o título recomendado, as alternativas, a descrição num bloco de código e as limitações que importam (por exemplo, sincronia aproximada das legendas). Se o vídeo saiu sem música porque o arquivo não estava disponível, avise. Ofereça renderizar de novo só a cena que a pessoa quiser mudar.
@@ -336,6 +336,6 @@ O vidIQ **não consegue** ler o arquivo local deste ambiente, então o vídeo va
    b) Abra `https://studio.youtube.com/video/<videoId do Short>/edit`, ache "Vídeo relacionado" (find "Vídeo relacionado" e role até ele), clique no lápis, digite parte do título do vídeo longo na busca da janela "Escolha um vídeo específico", clique no card dele e clique em "Salvar". Confirme "Alterações salvas" e o título certo no campo. Não mexa em nenhum outro campo.
    c) Na mesma passada, confira os Shorts dos últimos 3 dias (`vidiq_user_videos` videoType `["short"]`, privacyStatus `["public","private"]`) e faça o mesmo nos que estiverem com "Nenhum" ou com outro vídeo no campo.
    d) Se as ferramentas `Claude_Browser` não existirem nesta sessão, o Studio pedir login, mostrar "você não tem permissão" ou o navegador não responder: não tente entrar em conta nenhuma; anote no `info.md` "Vídeo relacionado: pendente (<motivo>)" e siga. A execução seguinte pega os que ficaram para trás pelo item c.
-9. **Jogo Roblox (2006):** a API não define o jogo do vídeo. Anote no `info.md` "Jogo: definir Roblox (2006) no Studio" para o ajuste manual ou por navegador.
+9. **Jogo Roblox 2006 (na mesma visita ao Studio do passo 8, antes de clicar em "Salvar"):** clique em "Mostrar mais", role até "Categoria" e confira que está "Jogos" (se não estiver, abra a lista e escolha "Jogos"). No campo "Título do jogo (opcional)" que aparece logo abaixo, digite "Roblox", espere a lista e clique na opção **"Roblox 2006"** (não em outra, como "Roblox Bloxburg"). Depois salve tudo junto com o vídeo relacionado e confirme "Alterações salvas". Faça isso só no Short desta execução e nos dos últimos 3 dias que já estiverem na categoria Jogos; nunca mude a categoria de Shorts antigos. Se não der (mesmos motivos do 8d), anote no `info.md` "Jogo: pendente (<motivo>)".
 10. **Registro:** no `info.md`, linha "**YouTube:** Agendado para <data e hora de Brasília> — <postUrl>" e se a capa foi aplicada. Commit/push.
 11. Termine com um resumo de 5 linhas: título, duração, horário agendado, se o envio (e a capa) deu certo, com o link, e se o vídeo relacionado foi posto.

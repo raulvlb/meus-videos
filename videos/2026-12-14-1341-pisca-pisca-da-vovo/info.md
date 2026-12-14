@@ -20,3 +20,8 @@
 Deixa o like antes que a última luz do pisca-pisca apague… e se inscreve, porque hoje a cobra volta! 🔔
 
 #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #plottwist #piscapisca
+
+**YouTube:** Agendado para 14/12/2026 17:00 (Brasília, -03:00) — https://www.youtube.com/watch?v=aNs0muh5WaA
+- vidIQ: uploadId `783bcc18-0b59-48d1-ac6f-e1f47308cc8f`, postId `316413ef-6f39-4044-bc97-086ef03c0b2b`, publicationId `af6e9d8e-a055-46b2-8b7c-adcfc5387c8a`; público, categoria 20 (Jogos), tags padrão do canal. Resta 1 envio grátis ao YouTube hoje.
+
+- Capa, vídeo relacionado e jogo: pendentes (execução na nuvem sem as ferramentas Claude_Browser do navegador embutido)

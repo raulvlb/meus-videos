@@ -337,5 +337,14 @@ O vidIQ **não consegue** ler o arquivo local deste ambiente, então o vídeo va
    c) Na mesma passada, confira os Shorts dos últimos 3 dias (`vidiq_user_videos` videoType `["short"]`, privacyStatus `["public","private"]`) e faça o mesmo nos que estiverem com "Nenhum" ou com outro vídeo no campo.
    d) Se as ferramentas `Claude_Browser` não existirem nesta sessão, o Studio pedir login, mostrar "você não tem permissão" ou o navegador não responder: não tente entrar em conta nenhuma; anote no `info.md` "Vídeo relacionado: pendente (<motivo>)" e siga. A execução seguinte pega os que ficaram para trás pelo item c.
 9. **Jogo Roblox 2006 (na mesma visita ao Studio do passo 8, antes de clicar em "Salvar"):** clique em "Mostrar mais", role até "Categoria" e confira que está "Jogos" (se não estiver, abra a lista e escolha "Jogos"). No campo "Título do jogo (opcional)" que aparece logo abaixo, digite "Roblox", espere a lista e clique na opção **"Roblox 2006"** (não em outra, como "Roblox Bloxburg"). Depois salve tudo junto com o vídeo relacionado e confirme "Alterações salvas". Faça isso só no Short desta execução e nos dos últimos 3 dias que já estiverem na categoria Jogos; nunca mude a categoria de Shorts antigos. Se não der (mesmos motivos do 8d), anote no `info.md` "Jogo: pendente (<motivo>)".
+9b. **Capa pelo Studio (na mesma visita, antes de "Salvar"):** a capa enviada pelo vidIQ (`thumbnailImageId`) é ignorada pelo YouTube sem erro, então ela é posta no Studio. Rode com a ferramenta de JavaScript do navegador, na página de edição do Short:
+   ```js
+   const r = await fetch('https://raw.githubusercontent.com/raulvlb/meus-videos/main/videos/<pasta>/thumb-vertical.jpg');
+   const b = await r.blob(); const f = new File([b], 'thumb-vertical.jpg', {type:'image/jpeg'});
+   const dt = new DataTransfer(); dt.items.add(f);
+   const inp = document.getElementById('file-loader'); inp.files = dt.files;
+   inp.dispatchEvent(new Event('change', {bubbles:true})); ({status:r.status, size:b.size})
+   ```
+   Deve voltar `status: 200`. Role até "Miniatura" (`document.querySelector('ytcp-thumbnail-uploader').scrollIntoView()`), tire um screenshot e confira que a capa nova aparece antes de salvar. Depois de "Alterações salvas", anote no `info.md` "Capa no Studio: aplicada". Nos Shorts dos últimos 3 dias cujo `info.md` não tem essa linha, faça o mesmo. Se falhar, anote "Capa no Studio: pendente (<motivo>)".
 10. **Registro:** no `info.md`, linha "**YouTube:** Agendado para <data e hora de Brasília> — <postUrl>" e se a capa foi aplicada. Commit/push.
 11. Termine com um resumo de 5 linhas: título, duração, horário agendado, se o envio (e a capa) deu certo, com o link, e se o vídeo relacionado foi posto.

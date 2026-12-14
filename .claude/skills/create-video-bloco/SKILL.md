@@ -250,7 +250,7 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
 
   #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #plottwist #babaeletronica
   ```
-- **Tags: nunca.** Não gere lista de tags e nunca envie o campo `tags` ao YouTube; o vídeo fica só com as tags padrão do canal.
+- **Tags: sempre e só as tags padrão do canal**, nesta ordem: `roblox`, `shorts`, `minecraft`, `mistério`, `histórias`. Nunca gere outras tags nem acrescente nada a essa lista. (Os padrões de envio do YouTube não valem para envios pela API, por isso a lista vai fixa no envio.)
 - **Categoria:** Jogos (`categoryId: 20`), jogo **Roblox 2006**. A API não define o jogo; a rotina escolhe no YouTube Studio pelo navegador (R7, passo 9).
 
 ### 8. Entrega
@@ -307,7 +307,7 @@ Gere internamente as 10 ideias da etapa 2 para o tipo escolhido, **descarte as q
 2. Não versione arquivos de trabalho (quadros, clipes parciais, `node_modules`). O `.mp4` final precisa ficar abaixo de 95 MB; se passar, recodifique com `-crf 23`.
 3. Acrescente uma linha ao `videos/historico.md`.
 4. `git add` só dessa pasta e do histórico, commit "Short: <título>" e `git push` para o branch `main` (se o push for recusado por divergência, `git pull --rebase` e push de novo).
-5. No `info.md` **não** escreva linha de tags: o canal publica sem tags (ficam só as padrão do canal). A descrição do `info.md` segue o formato de duas partes da ETAPA 4, passo 7.
+5. No `info.md`, a linha **Tags:** é sempre `roblox, shorts, minecraft, mistério, histórias` (as tags padrão do canal; nunca outras). A descrição do `info.md` segue o formato de duas partes da ETAPA 4, passo 7.
 
 ### R7. Envio ao YouTube com publicação agendada (vidIQ), depois do push
 Instrução permanente do dono do canal: todo Short vai para o canal **já agendado** num dos horários fixos abaixo, sem esperar aprovação. Nunca publique na hora (sempre com `publishAt`) e nunca use `unlisted`.
@@ -328,7 +328,7 @@ O vidIQ **não consegue** ler o arquivo local deste ambiente, então o vídeo va
    - `categoryId: 20` (Jogos);
    - `thumbnailImageId` = `imageId` do passo 5;
    - `privacyStatus: "public"` e `publishAt` no horário escolhido (ISO 8601 com `-03:00`);
-   - **sem o campo `tags`** (nunca envie tags; o vídeo fica só com as tags padrão do canal).
+   - `tags: ["roblox", "shorts", "minecraft", "mistério", "histórias"]` (as tags padrão do canal, exatamente essas, nunca outras).
    Se o destino voltar recusado, corrija com `vidiq_social_post_draft_update` no mesmo `postId` (nunca crie outro rascunho). Não aplique as edições pagas que o vidIQ oferece.
 7. **Enviar:** `vidiq_social_post_publish` com `postId` e `revision`. Depois `vidiq_social_post_status` a cada ~30–60 s até `finished: true`; guarde o `postUrl`. Se falhar (inclusive por limite diário ou falta de créditos), registre em `ERROS.md`.
 8. **Vídeo relacionado (instrução permanente do dono do canal):** todo Short tem como "Vídeo relacionado" o vídeo LONGO mais recente do canal. A API não define esse campo, então ele é posto pelo navegador embutido do app Claude (ferramentas `Claude_Browser`, que só existem quando a tarefa roda com o computador do dono; carregue antes a skill do navegador embutido, se listada):

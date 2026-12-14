@@ -22,20 +22,34 @@ O conteúdo **não precisa ser terror nem ter monstros**. O que todo vídeo prec
 ## PADRÕES DO CANAL (valem sempre: no uso manual e no modo rotina)
 Estas regras valem sobre qualquer regra mais antiga deste arquivo que diga o contrário.
 
-**Dados reais do canal (análise de 25/11/2026) — valem sobre tudo abaixo**
-- A retenção média é o que mais define as views: Shorts com 75%+ assistido fizeram de 10 a 21 mil views; os com menos de 68% ficaram entre 1 e 5 mil. 95% das views vêm do feed de Shorts. Os vídeos longos não funcionam no canal.
-- **Meio do vídeo plano:** UM mistério central desde o primeiro clipe, que só se resolve no twist. Todo clipe traz uma pista ou complicação nova sobre ele. **Proibido clipe de perseguição, fuga ou ação que não acrescente informação ao mistério:** é isso que faz a curva cair no meio.
-- **Escolha do tema** (qualquer gênero precisa seguir um destes moldes):
-  (a) **Regra proibida + lugar ou objeto concreto e fácil de imaginar.** Funcionaram: milharal, farol, porta, porão, interfone, espantalho.
-  (b) **Erro pessoal absurdo com risco imediato para o narrador.** Funcionaram: "Peguei a mochila ERRADA antes de pular do avião", "Meu vizinho ROUBAVA uma bicicleta toda noite", "A cidade EXPLODIU com meu espirro".
-  **Evite (flopou):** fuga ou perseguição sem mistério (pedra gigante), premissas vagas ou sem risco para o narrador (100 biscoitos sumiram, botão proibido que vira selva, "fui preso depois de resolver o maior mistério") e cenários abstratos (névoa, escuridão genérica, escada, sombra). Não refaça ideias que floparam; cenários vencedores podem voltar com mecânica e twist novos.
-- **"NUNCA…" sozinho não basta:** o substantivo do título precisa ser concreto e visual. Varie a abertura: "NUNCA…", "Peguei o/a X ERRADO(A)…", "Meu vizinho…", "Nessa cidade ninguém…", "Quando o X tocar…".
-- **Final em loop, sem tela preta:** a última frase e a última imagem voltam para a cena do gancho. Nada de fade para preto nem cauda parada no fim (no máximo 0,5 s). Depois do CTA de like ligado à história, coloque um convite curto para seguir o canal, também ligado à história (ex.: "segue o canal… antes que o interfone toque pra você").
-- Registre no `info.md` o molde de tema usado ((a) ou (b)) e a duração final.
+**Dados reais do canal (análise de 14/12/2026) — valem sobre tudo abaixo, inclusive sobre a rotação de gêneros**
+- **Retenção é tudo.** 95% das views vêm do feed de Shorts. Os Shorts de 10 a 28/nov tiveram média de 73% assistido e mediana de ~9,3 mil views; os de dezembro caíram para 57% e ~2,2 mil. A queda veio da troca de "terror leve com regra proibida" por "comédia absurda sem perigo" (gato com salário, gelatina que fugiu, interruptor que apaga o sol): curiosidade sem perigo não segura ninguém.
+- **Molde principal (usar em pelo menos 3 de cada 4 Shorts): regra proibida + ameaça que avança.**
+  1. **Lugar familiar + parente** (casa da vovó, sítio do vovô, vizinho, escola, prédio).
+  2. **A regra**, dita logo no começo.
+  3. **Ameaça que se aproxima ou escala, com número** (passos, noites, degraus, horário, contagem).
+  4. **A quebra da regra** pelo narrador.
+  5. **Twist em 75–80%** que inverte quem é vilão e quem é protetor (ex.: o espantalho não vinha pegar, vinha proteger).
+  6. **Final em loop**: a última frase reconecta com a primeira.
+  Modelo de referência: "NUNCA olhe pro milharal à noite" (23 mil views, 79% ainda assistindo na metade). Também funcionaram: farol, porta, porão, interfone, espantalho, mochila errada antes de pular do avião, lava que não queimava o gato.
+- **Comédia: no máximo 1 a cada 4 Shorts, e sempre com perigo ou consequência real** para o narrador (funcionaram: "Arranquei um cabelo BRANCO do vovô… e nasceram 7 vovôs", "Peguei a BORRACHA ERRADA… e apaguei a professora"). **Proibido:** premissa fofa ou absurda sem ameaça, final fofo, e qualquer ideia em que ninguém corre risco.
+- **Evite (flopou):** fuga ou perseguição sem mistério, premissas vagas, cenários abstratos (névoa, escuridão genérica, sombra), objetos/lugares sem perigo.
+- **Primeiros 15 segundos (é onde o canal perde metade do público):**
+  - **0–2 s:** frase e imagem de PERIGO, não só de curiosidade. Bom: "Toda manhã o espantalho do meu vô amanhece um passo mais perto." Fraco: "Meu gato chegou do trabalho com salário na boca." Primeira frase com no máximo 12 palavras, já com a coisa acontecendo na tela no frame 0.
+  - **2–15 s:** **proibido explicar rotina, horário de costume ou contexto** ("ele sai todo dia às 7:58, pontual…"). Entram a regra e a primeira escalada com número.
+  - **A cada ~10 s:** uma nova escalada (mais perto, mais tarde, mais um).
+- **Meio do vídeo plano:** UM mistério central desde o primeiro clipe, que só se resolve no twist. Todo clipe traz uma pista ou complicação nova. Proibido clipe de perseguição ou ação que não acrescente informação ao mistério.
+- **Final em loop, sem tela preta:** a última frase e a última imagem voltam para a cena do gancho. Nada de fade para preto nem cauda parada no fim (no máximo 0,5 s). A narração termina com o CTA de like ligado à história + convite curto para seguir o canal, também ligado à história (ex.: "Deixa o like antes que a babá cante o seu nome… e se inscreve no canal, porque às três ela acende de novo!").
+- **Duração:** 60 a 90 s (os campeões tinham de 58 s a 1:50, com 61 s assistidos em média).
+- **Nunca repetir.** Antes de escolher a ideia, liste os títulos de `videos/historico.md` e descarte qualquer ideia cujo objeto/lugar central, mecânica ou título se pareça com os últimos 60 Shorts. Já estão gastos (não usar de novo, a não ser como "PARTE 2" de um campeão): farol, milharal, espantalho, chaves da cidade, porão, interfone, orelhão, caixinha de música, poço, boneco, guarda-chuva, mala, ovo, pipa, balanço. Nunca reenviar um Short nem repetir título.
+- **Continuações:** a cada 7 Shorts, um é "PARTE 2" de um campeão (interfones, milharal, lava/gato, mochila do avião, farol, "NÃO abra a porta"), com mecânica e twist novos e "PARTE 2" no título.
+- **Títulos:** ameaça + objeto concreto + contexto (noite, vovó, vizinho, escola). "NUNCA / NÃO" em cerca de metade dos títulos; na outra metade alterne "Toda noite o X chega mais perto…", "Na casa da vovó ninguém pode…", "TROCARAM o/a X…", "Peguei o X errado ANTES de…". No máximo ~60 caracteres, uma palavra em CAIXA ALTA, reticências e emoji, terminando com #roblox #shorts. A fórmula "Peguei o X ERRADO" no máximo 1 vez a cada 7 Shorts.
+- **Público:** 59% feminino, 25–44 anos como maior faixa e 19% de 13–17: muita criança assistindo na conta dos pais. O tom é **terror de família**: arrepio e tensão, sem sangue nem violência.
+- Registre no `info.md` o molde usado (regra proibida / comédia com perigo / parte 2) e a duração final.
 
 **Roteiro e retenção**
 - **Meta: 80% de engajamento/retenção.** Toda decisão de roteiro, cena e thumbnail serve para a pessoa não sair do vídeo.
-- **Duração: cerca de 1 minuto** (alvo de 55 a 75 s; nunca abaixo de 50 s nem acima de 90 s). Escreva **de 7 a 9 parágrafos** (um por clipe de cerca de 10 s), com **de 150 a 210 palavras no total** e **nunca mais de 240** (a voz Fenrir lê cerca de 2,8 palavras por segundo). No canal, os Shorts de 52 a 74 s tiveram o dobro de likes e inscritos por view dos de 90 a 110 s.
+- **Duração: de 60 a 90 s** (nunca abaixo de 55 s nem acima de 100 s). Escreva **de 7 a 9 parágrafos** (um por clipe de cerca de 10 s), com **de 165 a 235 palavras no total** e **nunca mais de 250** (a voz Fenrir lê cerca de 2,8 palavras por segundo).
 - **O plot cozinha até 80%.** A revelação/plot twist acontece **em ~80% do vídeo**. Até lá, a tensão sobe a cada clipe: cada um traz uma pista nova, uma complicação nova ou uma falsa calma, e termina com uma pergunta aberta. Nada de resolver nem explicar antes da hora. Os 20% finais colhem a revelação, com o susto ou a piada final e o CTA de like em loop com o gancho.
 - **Ritmo acelerado:** frases curtas, sem enrolação, sem parágrafo só de transição.
 
@@ -227,7 +241,17 @@ Extraia de 10 a 13 quadros do arquivo final e confira.
 ### 7. Thumbnail, título e descrição
 - Faça duas thumbnails, **vertical 1080×1920** (capa do Short) e **horizontal 1280×720**, com os personagens do vídeo em close e expressão extrema (`eyes='wide'`, `mouth='scream'`, `tears`). Mostre o elemento de curiosidade perto deles (a ameaça, a flor, o botão, o objeto proibido), de 2 a 4 palavras grandes com `stroke_text` (branco + amarelo) e um elemento de tensão ou humor (cronômetro vermelho, placa). Se o gênero for terror, use contraluz forte. Não revele o plot twist. Modelo: `examples/museu_thumb.py`. Olhe o resultado antes de entregar.
 - Título: 3 opções e uma recomendada, com até cerca de 60 caracteres e o lugar ou objeto concreto no título. Uma palavra em CAIXA ALTA, reticências e emoji no fim, e um gancho que só se resolve no fim do vídeo. Termine com #roblox #shorts.
-- Descrição: o gancho em uma frase, uma pergunta para comentários ("Você voltaria por ela? 👇"), a piada do like repetida, um pedido de inscrição e de 6 a 8 hashtags (#roblox #historiaroblox #shorts #robloxbrasil mais as do gênero: #terror, #comedia, #misterio …).
+- **Descrição: só duas partes**, nada além disso (sem resumo do gancho, sem pergunta, sem links):
+  1. A frase de like + inscrição ligada à história, igual ou quase igual ao CTA final da narração, com 🔔 no fim.
+  2. Uma linha em branco e de 6 a 8 hashtags: #roblox #historiaroblox #shorts #robloxbrasil, mais as do gênero (#terror, #suspense, #misterio, #comedia, #plottwist…) e uma com o objeto central sem acento (ex.: #babaeletronica).
+  Exemplo exato do formato:
+  ```
+  Deixa o like antes que a babá cante o seu nome… e se inscreve no canal, porque às três ela acende de novo! 🔔
+
+  #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #plottwist #babaeletronica
+  ```
+- **Tags: nunca.** Não gere lista de tags e nunca envie o campo `tags` ao YouTube; o vídeo fica só com as tags padrão do canal.
+- **Categoria:** Jogos (`categoryId: 20`), jogo **Roblox (2006)**. A API não define o jogo; ele é escolhido no YouTube Studio.
 
 ### 8. Entrega
 Envie o vídeo (já com a música de fundo) e as duas thumbnails com SendUserFile. No texto, dê o título recomendado, as alternativas, a descrição num bloco de código e as limitações que importam (por exemplo, sincronia aproximada das legendas). Se o vídeo saiu sem música porque o arquivo não estava disponível, avise. Ofereça renderizar de novo só a cena que a pessoa quiser mudar.
@@ -239,24 +263,20 @@ Objetivo: cada execução produz **um Short completo**, do tema ao arquivo final
 
 Os **PADRÕES DO CANAL** no início deste arquivo são a fonte única das regras de conteúdo (duração, tema, mistério, final em loop, visual, thumbnail, narração). Se uma etapa de produção falhar sem conserto, registre o erro em `videos/ERROS.md`, faça commit/push desse arquivo e encerre.
 
-**Divisão de modelos (rotina híbrida).** A rotina roda num modelo mais econômico (Sonnet). A parte criativa — ideia, roteiro, título, texto da thumbnail e descrição (R2 + R3) — é feita por um **subagente no Opus**, porque é ela que define a retenção. Todo o resto (narração, código 3D, render, áudio, entrega, envio) fica com o agente principal.
+**Modelo:** a rotina inteira roda no Opus, na própria sessão (ideia, roteiro, título, thumbnail, descrição, narração, 3D, render, áudio, entrega e envio). Não use subagentes.
 
-### R1. Histórico e gênero (substitui a etapa 1)
+### R1. Histórico e tipo de Short (substitui a etapa 1)
 1. Leia `videos/historico.md` na raiz do repositório (crie com um cabeçalho se não existir). Cada linha registra: data, slug, gênero, título, gancho e plot twist.
-2. Gire os gêneros nesta ordem, pegando o seguinte ao do último vídeo: **Terror/suspense → Comédia absurda → Mistério → Aventura/ação → Terror/suspense → Drama com reviravolta**. Sem histórico, comece por Terror/suspense.
-
-### R2–R3 pelo subagente Opus
-Depois do R1, chame a ferramenta **Agent** com `model: "opus"`, `subagent_type: "general-purpose"` e `run_in_background: false`, com um prompt que contenha: o gênero escolhido no R1, o caminho desta skill e esta instrução:
-
-> Você é o roteirista do canal Histórias em Bloco. Leia, nesta ordem: a seção PADRÕES DO CANAL, a ETAPA 2, a ETAPA 3 e as seções R2 e R3 de `<caminho>/SKILL.md`; `<pasta da skill>/references/exemplo-espirro.md`; e `videos/historico.md`. Para o gênero **<gênero>**, faça o R2 e o R3. Escolha um slug curto e crie `~/bloco/<slug>/` com: `roteiro.txt` (um parágrafo por clipe, sem marcas de colchete) e `plano.md` (elenco visual, escada de engajamento, plano de cenas, molde (a) ou (b), gancho, plot twist, o `style` da narração conforme R4, título recomendado do YouTube + 2 alternativas conforme ETAPA 4 passo 7 terminando com #roblox #shorts, texto da thumbnail de até 4 palavras com a palavra mais forte marcada, descrição pronta e uma linha `Tags:` com até 30 tags). Não gere narração, não escreva código, não rode git. Responda só com o slug e o título recomendado.
-
-Quando o subagente terminar, confira que `roteiro.txt` respeita os limites (7 a 9 parágrafos, 150 a 240 palavras) — se não, ajuste você mesmo com o mínimo de mudança — e siga para o R4 usando `plano.md` como base do vídeo, das thumbnails e do `info.md`. Se a ferramenta Agent não estiver disponível ou o subagente falhar, faça o R2 e o R3 você mesmo e anote no `info.md` "roteiro sem subagente Opus".
+2. Escolha o tipo olhando os últimos 7 Shorts do histórico, nesta prioridade:
+   - se nenhum dos últimos 7 foi "PARTE 2", faça uma **PARTE 2** de um campeão (PADRÕES DO CANAL);
+   - senão, se nenhum dos últimos 3 foi comédia, pode fazer **comédia com perigo real**;
+   - em todos os outros casos, **regra proibida + ameaça que avança** (terror de família, suspense ou mistério).
 
 ### R2. Ideia (substitui a etapa 2)
-Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repetem mecânica, cenário, gancho ou twist de qualquer linha do histórico** e as que não seguem os moldes (a) ou (b) dos PADRÕES DO CANAL, e escolha a de lugar/objeto mais concreto, gancho mais absurdo e twist menos previsível. Não mostre a lista; anote só a escolhida.
+Gere internamente as 10 ideias da etapa 2 para o tipo escolhido, **descarte as que repetem objeto/lugar central, mecânica, gancho, twist ou título de qualquer um dos últimos 60 Shorts do histórico** e as que não seguem os PADRÕES DO CANAL, e escolha a de ameaça mais clara nos primeiros 2 s, escalada com número mais forte e twist menos previsível. Não mostre a lista; anote só a escolhida.
 
 ### R3. Roteiro (etapa 3, com estas mudanças, que valem sobre as regras gerais)
-- Siga os **PADRÕES DO CANAL** (cerca de 1 min, 7 a 9 parágrafos, 150 a 210 palavras, um mistério central, twist em ~80%, final em loop, ritmo acelerado).
+- Siga os **PADRÕES DO CANAL** (60 a 90 s, 7 a 9 parágrafos, 165 a 235 palavras, perigo no primeiro segundo, nada de rotina/contexto até 15 s, escalada com número a cada ~10 s, twist em 75–80%, final em loop com like + inscrição).
 - A voz é do **Gemini (Flashloop), que lê o texto literalmente**: **não use tags entre colchetes**. A emoção vem da pontuação (frases curtas, "!", "?", "…") e do campo `style` (R4). Você pode usar, com moderação, só estas marcas: `<short pause>`, `<breath>`, `<laugh>`, `<sigh>`.
 - Salve `roteiro.txt` (um parágrafo por clipe, sem marcas) e o plano completo (elenco visual, escada de engajamento, plano de cenas) em `plano.md`.
 
@@ -280,26 +300,37 @@ Gere internamente as 10 ideias da etapa 2 para o gênero, **descarte as que repe
 - **Volume da voz:** só aplique `volume=1.6` na narração se a média medida for menor que −22 dB; caso contrário use `volume=1.0` no comando de mixagem (a voz Fenrir costuma vir em torno de −18 dB).
 - Se a narração passar de 90 s, encurte pausas longas (`silenceremove`) e acelere no máximo 1,1× com `atempo`, **sem gerar de novo**. Se ficar abaixo de 50 s, siga assim mesmo e anote no `info.md`.
 - **Sem fade para preto no fim:** corte a cauda do último clipe para no máximo 0,5 s e termine na imagem do gancho, para o replay emendar.
-- **Produza exatamente um vídeo por execução** e encerre depois do envio privado ao YouTube (R7).
+- **Produza exatamente um vídeo por execução** e encerre depois do envio agendado ao YouTube (R7).
 
 ### R6. Entrega no repositório (substitui o SendUserFile)
 1. Crie `videos/AAAA-MM-DD-HHMM-<slug>/` com: `<slug>.mp4` (final, com música), `thumb-vertical.jpg`, `thumb-horizontal.jpg`, `roteiro.txt`, `plano.md` e `info.md`. O `info.md` traz o título recomendado, as 2 alternativas, a descrição pronta para colar, o gênero, o gancho, o plot twist, o `job_id` da narração e os créditos usados.
 2. Não versione arquivos de trabalho (quadros, clipes parciais, `node_modules`). O `.mp4` final precisa ficar abaixo de 95 MB; se passar, recodifique com `-crf 23`.
 3. Acrescente uma linha ao `videos/historico.md`.
 4. `git add` só dessa pasta e do histórico, commit "Short: <título>" e `git push` para o branch `main` (se o push for recusado por divergência, `git pull --rebase` e push de novo).
-5. No `info.md`, deixe também uma linha **Tags:** (até 30, separadas por vírgula), usada no envio ao YouTube.
+5. No `info.md` **não** escreva linha de tags: o canal publica sem tags (ficam só as padrão do canal). A descrição do `info.md` segue o formato de duas partes da ETAPA 4, passo 7.
 
-### R7. Envio ao YouTube como PRIVADO (vidIQ), depois do push
-A pessoa pediu, como instrução permanente, que todo Short vá para o canal como **vídeo privado**, sem esperar aprovação, para ela ajustar e publicar ou agendar no YouTube Studio. **Nunca** use `public` ou `unlisted` e **nunca** passe `publishAt`.
+### R7. Envio ao YouTube com publicação agendada (vidIQ), depois do push
+Instrução permanente do dono do canal: todo Short vai para o canal **já agendado** num dos horários fixos abaixo, sem esperar aprovação. Nunca publique na hora (sempre com `publishAt`) e nunca use `unlisted`.
 
-O vidIQ **não consegue** ler o arquivo local deste ambiente (`localFile` é recusado com "sandbox cannot reach vidIQ storage"), e o conector do Google Drive só aceita arquivos de até ~3 MB por chamada. Por isso o vídeo vai pelo **link raw do GitHub**, que só funciona com o repositório **público**.
+**Horários fixos (America/Sao_Paulo): 14:00, 17:00 e 19:00** — 3 Shorts por dia. O plano gratuito do vidIQ permite exatamente 3 envios ao YouTube por dia (zera às 5h de Brasília).
+- Horário pela execução: a da manhã (~10h40) → 14:00; a do começo da tarde (~13h40) → 17:00; a da tarde (~15h40) → 19:00, sempre de hoje.
+- Se esse horário já passou, falta menos de 20 minutos ou já há outro Short agendado nele (confira com `vidiq_social_post_list`, statuses `["scheduled","draft"]`), use o próximo horário livre da lista, hoje ou nos dias seguintes. Nunca dois Shorts no mesmo horário, nunca fora da lista.
 
-1. **Repositório público?** `gh api repos/raulvlb/meus-videos --jq .private` deve dar `false`. Se der `true`, não tente outro caminho (não use URL com token, não use Flashloop/Drive): registre em `videos/ERROS.md` que o envio ficou pendente porque o repositório está privado, com o link raw que deve ser usado, faça commit/push e encerre.
-2. **URLs** (só depois do push): `RAW=https://raw.githubusercontent.com/raulvlb/meus-videos/main/videos/<pasta>`; vídeo = `$RAW/<slug>.mp4`, capa = `$RAW/thumb-vertical.jpg`. Confira com `curl -sI` que respondem 200 (o raw pode levar alguns segundos para refletir o push; espere e confira de novo).
-3. **Conta:** `vidiq_social_account_list` com platform `YOUTUBE`: use @historiasembloco (platformAccountId `UC7V4I5XiXa2vejf2Rr6sqCA`) e confira `canPublish: true`. Se não for, registre em `ERROS.md` e encerre.
-4. **Importar:** `vidiq_video_upload` com `url` = link raw do MP4 e `title` = título do vídeo. Deve voltar `status: ready` e um `uploadId` (se vier `processing`, chame de novo com o `uploadId`). Grátis. Se falhar, tente uma vez de novo; se falhar outra vez, registre em `ERROS.md` e encerre.
-5. **Rascunho:** `vidiq_social_post_draft_create` com `media` = `[{type: video, id: <uploadId>}]`, `text` = descrição do `info.md`, e um único destino YOUTUBE com `title` = título do YouTube (até 100 caracteres, com #roblox #shorts), `tags` do `info.md` (até 30), `categoryId: 24` e **`privacyStatus: "private"`**, sem `publishAt` e sem `thumbnailImageId`. Se o destino voltar recusado, corrija com `vidiq_social_post_draft_update` no mesmo `postId` (nunca crie outro rascunho). Não aplique as edições pagas que o vidIQ oferece (legendas, cortar pausas).
-6. **Enviar:** `vidiq_social_post_publish` com `postId` e `revision`. Depois `vidiq_social_post_status` a cada ~30–60 s até `finished: true`; guarde o `postUrl` (https://www.youtube.com/watch?v=ID). Se falhar, registre em `ERROS.md`. O plano gratuito permite 3 envios ao YouTube por dia (zera às 5h de Brasília); se o limite estourar, registre em `ERROS.md`.
-7. **Thumbnail:** `vidiq_update_video_thumbnail` com `channelId` `UC7V4I5XiXa2vejf2Rr6sqCA`, `videoId` = ID do `postUrl` e `thumbnail` = link raw do `thumb-vertical.jpg`. **Custa 5 créditos do vidIQ** (envio e rascunho são grátis). Sem créditos, não insista: anote no `info.md` que a capa ficou para ser posta manualmente no Studio e siga.
-8. **Registro:** no `info.md`, linha "**YouTube:** Enviado como privado em <data e hora de Brasília> — <postUrl>" e se a thumbnail foi aplicada. Commit/push.
-9. Termine com um resumo de 3 linhas: título, duração e se o envio privado (e a capa) deu certo, com o link.
+O vidIQ **não consegue** ler o arquivo local deste ambiente, então o vídeo vai pelo **link raw do GitHub**, que só funciona com o repositório **público**.
+
+1. **Repositório público?** `gh api repos/raulvlb/meus-videos --jq .private` deve dar `false`. Se der `true`, registre em `videos/ERROS.md` que o envio ficou pendente (com o link raw), faça commit/push e encerre.
+2. **URLs** (só depois do push): `RAW=https://raw.githubusercontent.com/raulvlb/meus-videos/main/videos/<pasta>`; vídeo = `$RAW/<slug>.mp4`, capa = `$RAW/thumb-vertical.jpg`. Confira com `curl -sI` que respondem 200 (espere alguns segundos e confira de novo se precisar).
+3. **Conta:** `vidiq_social_account_list` com platform `YOUTUBE`: @historiasembloco (platformAccountId `UC7V4I5XiXa2vejf2Rr6sqCA`) com `canPublish: true`. Se não, registre em `ERROS.md` e encerre.
+4. **Importar:** `vidiq_video_upload` com `url` = link raw do MP4 e `title` = título. Deve voltar `status: ready` e um `uploadId` (se vier `processing`, chame de novo com o `uploadId`). Se falhar duas vezes, registre em `ERROS.md` e encerre.
+5. **Capa:** `vidiq_upload_image` com o link raw de `thumb-vertical.jpg` → `imageId`.
+6. **Rascunho:** `vidiq_social_post_draft_create` com `media` = `[{type: video, id: <uploadId>}]`, `text` = descrição do `info.md` (formato de duas partes: frase de like + inscrição e hashtags) e um único destino YOUTUBE com:
+   - `title` = título do YouTube (até 100 caracteres, com #roblox #shorts);
+   - `categoryId: 20` (Jogos);
+   - `thumbnailImageId` = `imageId` do passo 5;
+   - `privacyStatus: "public"` e `publishAt` no horário escolhido (ISO 8601 com `-03:00`);
+   - **sem o campo `tags`** (nunca envie tags; o vídeo fica só com as tags padrão do canal).
+   Se o destino voltar recusado, corrija com `vidiq_social_post_draft_update` no mesmo `postId` (nunca crie outro rascunho). Não aplique as edições pagas que o vidIQ oferece.
+7. **Enviar:** `vidiq_social_post_publish` com `postId` e `revision`. Depois `vidiq_social_post_status` a cada ~30–60 s até `finished: true`; guarde o `postUrl`. Se falhar (inclusive por limite diário ou falta de créditos), registre em `ERROS.md`.
+8. **Jogo Roblox (2006):** a API não define o jogo do vídeo. Anote no `info.md` "Jogo: definir Roblox (2006) no Studio" para o ajuste manual ou por navegador.
+9. **Registro:** no `info.md`, linha "**YouTube:** Agendado para <data e hora de Brasília> — <postUrl>" e se a capa foi aplicada. Commit/push.
+10. Termine com um resumo de 4 linhas: título, duração, horário agendado e se o envio (e a capa) deu certo, com o link.

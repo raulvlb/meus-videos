@@ -331,6 +331,11 @@ O vidIQ **não consegue** ler o arquivo local deste ambiente, então o vídeo va
    - **sem o campo `tags`** (nunca envie tags; o vídeo fica só com as tags padrão do canal).
    Se o destino voltar recusado, corrija com `vidiq_social_post_draft_update` no mesmo `postId` (nunca crie outro rascunho). Não aplique as edições pagas que o vidIQ oferece.
 7. **Enviar:** `vidiq_social_post_publish` com `postId` e `revision`. Depois `vidiq_social_post_status` a cada ~30–60 s até `finished: true`; guarde o `postUrl`. Se falhar (inclusive por limite diário ou falta de créditos), registre em `ERROS.md`.
-8. **Jogo Roblox (2006):** a API não define o jogo do vídeo. Anote no `info.md` "Jogo: definir Roblox (2006) no Studio" para o ajuste manual ou por navegador.
-9. **Registro:** no `info.md`, linha "**YouTube:** Agendado para <data e hora de Brasília> — <postUrl>" e se a capa foi aplicada. Commit/push.
-10. Termine com um resumo de 4 linhas: título, duração, horário agendado e se o envio (e a capa) deu certo, com o link.
+8. **Vídeo relacionado (instrução permanente do dono do canal):** todo Short tem como "Vídeo relacionado" o vídeo LONGO mais recente do canal. A API não define esse campo, então ele é posto pelo navegador embutido do app Claude (ferramentas `Claude_Browser`, que só existem quando a tarefa roda com o computador do dono; carregue antes a skill do navegador embutido, se listada):
+   a) `vidiq_user_videos` com channelId `UC7V4I5XiXa2vejf2Rr6sqCA`, videoType `["long"]`, privacyStatus `["public"]`, order `newest`, limit 1 → título do vídeo longo mais recente.
+   b) Abra `https://studio.youtube.com/video/<videoId do Short>/edit`, ache "Vídeo relacionado" (find "Vídeo relacionado" e role até ele), clique no lápis, digite parte do título do vídeo longo na busca da janela "Escolha um vídeo específico", clique no card dele e clique em "Salvar". Confirme "Alterações salvas" e o título certo no campo. Não mexa em nenhum outro campo.
+   c) Na mesma passada, confira os Shorts dos últimos 3 dias (`vidiq_user_videos` videoType `["short"]`, privacyStatus `["public","private"]`) e faça o mesmo nos que estiverem com "Nenhum" ou com outro vídeo no campo.
+   d) Se as ferramentas `Claude_Browser` não existirem nesta sessão, o Studio pedir login, mostrar "você não tem permissão" ou o navegador não responder: não tente entrar em conta nenhuma; anote no `info.md` "Vídeo relacionado: pendente (<motivo>)" e siga. A execução seguinte pega os que ficaram para trás pelo item c.
+9. **Jogo Roblox (2006):** a API não define o jogo do vídeo. Anote no `info.md` "Jogo: definir Roblox (2006) no Studio" para o ajuste manual ou por navegador.
+10. **Registro:** no `info.md`, linha "**YouTube:** Agendado para <data e hora de Brasília> — <postUrl>" e se a capa foi aplicada. Commit/push.
+11. Termine com um resumo de 5 linhas: título, duração, horário agendado, se o envio (e a capa) deu certo, com o link, e se o vídeo relacionado foi posto.

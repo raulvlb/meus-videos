@@ -20,3 +20,8 @@
 Deixa o like antes que a escada da vovó ganhe mais um degrau… e se inscreve, porque hoje eu vou contar de novo! 🔔
 
 #roblox #historiaroblox #shorts #robloxbrasil #terror #suspense #plottwist #escadadavovo
+
+**YouTube:** Agendado para 14/12/2026 19:00 (Brasília, -03:00) — https://www.youtube.com/watch?v=cRmnrSoEskI
+- vidIQ: uploadId `24cd5176-4d55-4211-ac8e-7f4a3b611802`, postId `3a781366-30e4-4018-bbc5-a4f70b0f8aa0`, publicationId `6845a5c8-957e-494c-b77e-c2376938ae87`; público, categoria 20 (Jogos), tags padrão do canal. Último dos 3 envios grátis de hoje (zera 15/12 às 05:00 de Brasília).
+
+- Capa, vídeo relacionado e jogo: pendentes (execução na nuvem sem as ferramentas Claude_Browser do navegador embutido)

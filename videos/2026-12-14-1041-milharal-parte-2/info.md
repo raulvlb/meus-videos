@@ -23,3 +23,7 @@ Deixa o like antes que o milho bata na sua janela… e se inscreve, porque essa 
 **YouTube:** Agendado para 14/12/2026 14:00 (Brasília, -03:00) — https://www.youtube.com/watch?v=0JCH-fbOX-I
 - vidIQ: uploadId `eb2d7fa4-432c-4036-98e3-c3bb3ac6b67f`, postId `65a5de8f-c9c2-451d-b773-4e93e588249e`, publicationId `a4cff407-3958-4908-8afb-b3fef62dcd32`; público, categoria 20 (Jogos), sem tags.
 - Thumbnail: `thumb-vertical.jpg` enviada como thumbnailImageId `a7280f5d-b2f5-4755-a694-cfc4b930b5c4` (o vidIQ não informou recusa). Restam 2 envios grátis ao YouTube hoje.
+
+- Capa no Studio: aplicada (14/12/2026, manual pelo Claude)
+- Vídeo relacionado: COMPILADO de COMÉDIA Roblox 🤣
+- Jogo: Roblox 2006 (aplicado no Studio)

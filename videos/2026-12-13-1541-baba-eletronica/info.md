@@ -28,3 +28,6 @@ Tags: babá eletrônica, monitor de bebê, canção de ninar, três da manhã, i
 **YouTube:** Enviado em 13/12/2026 ~16:15 (Brasília) como público agendado para **13/12/2026 19:00 (-03:00)** — https://www.youtube.com/watch?v=xlaicxDYIZc
 - vidIQ: uploadId `0757a6ce-0c0c-4ce9-adc0-df98903aa002`, postId `d4fd4693-113e-4d32-9490-bda34f81d588`, publicationId `e89ce224-a6ba-4ba2-ae5b-1d76b1877f01`
 - Thumbnail: `thumb-vertical.jpg` enviada como thumbnailImageId `dd0a06c7-da4b-43ee-946f-40c1be404414` no rascunho (o vidIQ não informou recusa). Resta 1 envio grátis ao YouTube hoje.
+
+- Capa no Studio: aplicada (14/12/2026, manual pelo Claude)
+- Vídeo relacionado: COMPILADO de COMÉDIA Roblox 🤣 (14/12/2026)
